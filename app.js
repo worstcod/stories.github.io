@@ -300,6 +300,21 @@ function showPlaceholder() {
   `;
 }
 
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function formatSourceBookLink(source) {
+  const safeUrl = source && source.url && /^https?:\/\//i.test(source.url) ? escapeHtml(source.url) : "";
+  const book = escapeHtml(source && source.book ? source.book : "");
+  return safeUrl ? `<a href="${safeUrl}" target="_blank" rel="noopener noreferrer">${book}</a>` : book;
+}
+
 function loadStory(storyId) {
   state.activeStoryId = storyId;
 
@@ -313,14 +328,25 @@ function loadStory(storyId) {
   const wordCount = storyObj.content.trim().split(/\s+/).filter(Boolean).length;
   const readTime = Math.max(1, Math.ceil(wordCount / 200));
 
+  let sourceHtml = "";
+  if (storyObj.source && storyObj.source.book) {
+    const s = storyObj.source;
+    const bookLabel = formatSourceBookLink(s);
+    const details = [s.storyRef, s.translator || s.authorOrCompiler, s.copyright]
+      .filter(Boolean)
+      .map(escapeHtml)
+      .join(" • ");
+    sourceHtml = `<div class="story-source-credit"><strong>Source:</strong> ${bookLabel}${details ? " — " + details : ""}</div>`;
+  }
+
   // Set the reading panel content
   const pane = document.getElementById("reading-pane");
   pane.innerHTML = `
     <div class="reading-content-wrapper">
       <div class="story-meta">
-        <h2>${storyObj.title}</h2>
+        <h2>${escapeHtml(storyObj.title)}</h2>
         <div class="story-details">
-          <span>By: ${storyObj.author}</span>
+          <span>By: ${escapeHtml(storyObj.author)}</span>
           <span>•</span>
           <span>🕒 ${readTime} min read</span>
           <span>•</span>
@@ -328,6 +354,7 @@ function loadStory(storyId) {
         </div>
       </div>
       <div class="story-body" id="story-text-body"></div>
+      ${sourceHtml}
       
       <!-- Story Navigation Buttons -->
       <div class="story-navigation">
@@ -498,11 +525,25 @@ function initSubmissionForm() {
     };
     
     // Target author script file suggestion
-    const filename = finalAuthor.toLowerCase().includes("osho") ? "osho.js" :
-                     finalAuthor.toLowerCase().includes("zen") ? "zen.js" :
-                     finalAuthor.toLowerCase().includes("sadhguru") ? "sadhguru.js" :
-                     finalAuthor.toLowerCase().includes("aesop") ? "aesop.js" :
-                     finalAuthor.toLowerCase().includes("krishnamurti") || finalAuthor.toLowerCase().includes("jk") ? "jk.js" : "custom.js";
+    const authorLower = finalAuthor.toLowerCase();
+    const filename = authorLower.includes("osho") ? "osho.js" :
+                     authorLower.includes("zen") ? "zen.js" :
+                     authorLower.includes("sadhguru") ? "sadhguru.js" :
+                     authorLower.includes("aesop") ? "aesop.js" :
+                     authorLower.includes("nasruddin") ? "nasruddin.js" :
+                     authorLower.includes("jataka") ? "jataka.js" :
+                     authorLower.includes("panchatantra") ? "panchatantra.js" :
+                     authorLower.includes("vikram") ? "vikram-betal.js" :
+                     authorLower.includes("sufi") ? "sufi.js" :
+                     authorLower.includes("taoist") ? "taoist.js" :
+                     authorLower.includes("african") ? "african.js" :
+                     authorLower.includes("japanese") ? "japanese.js" :
+                     authorLower.includes("hasidic") ? "hasidic.js" :
+                     authorLower.includes("bible") || authorLower.includes("torah") ? "bible-torah.js" :
+                     authorLower.includes("mahabharata") ? "mahabharata.js" :
+                     authorLower.includes("ramayana") ? "ramayana.js" :
+                     authorLower.includes("upanishad") ? "upanishad.js" :
+                     authorLower.includes("krishnamurti") || authorLower.includes("jk") ? "jk.js" : "custom.js";
 
     const formattedCode = `// Copy and add this block inside the square brackets [ ... ] of stories/${filename}:\n{\n  "id": "${storyId}",\n  "title": "${title}",\n  "author": "${finalAuthor}",\n  "category": "${autoCategory}",\n  "content": ${JSON.stringify(content)}\n},`;
     
@@ -748,8 +789,35 @@ function handleSwipeGesture() {
   }
 }
 
+// --- Render Per-Story Source Credits in Sources Overlay ---
+function renderCollectionStoryCredits() {
+  const containers = document.querySelectorAll(".collection-story-credits[data-collection]");
+  containers.forEach(container => {
+    const collectionName = container.getAttribute("data-collection");
+    const items = (typeof STORIES_INDEX !== "undefined" ? STORIES_INDEX : []).filter(
+      s => s.author === collectionName && s.source
+    );
+    if (!items.length) return;
+
+    const listItems = items.map(item => {
+      const s = item.source;
+      const refLink = formatSourceBookLink(s);
+      const who = [s.authorOrCompiler, s.translator].filter(Boolean).map(escapeHtml).join("; trans./ed.: ");
+      return `<li><strong>${escapeHtml(item.title)}</strong> — ${refLink}${s.storyRef ? ` (${escapeHtml(s.storyRef)})` : ""}${who ? ` • ${who}` : ""}${s.attributionNote ? ` — ${escapeHtml(s.attributionNote)}` : ""}</li>`;
+    }).join("");
+
+    container.innerHTML = `
+      <details class="story-credits-details">
+        <summary>VIEW INDIVIDUAL STORY CREDITS (${items.length} STORIES)</summary>
+        <ol class="story-credits-list">${listItems}</ol>
+      </details>
+    `;
+  });
+}
+
 // --- Sources Overlay Toggle ---
 function initSourcesOverlay() {
+  renderCollectionStoryCredits();
   const overlay = document.getElementById("sources-overlay");
   const openBtn = document.getElementById("open-sources-btn");
   const closeBtn = document.getElementById("close-sources-btn");

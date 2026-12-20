@@ -617,13 +617,13 @@ footer.app-footer {
   color: #ffffff;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   z-index: 2000;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.25s ease;
   overflow-y: auto;
-  padding: 2rem 1rem;
+  padding: 2.5rem 1.25rem;
 }
 
 .sources-overlay.active {
@@ -632,8 +632,9 @@ footer.app-footer {
 }
 
 .sources-content {
-  max-width: 650px;
+  max-width: 780px;
   width: 100%;
+  margin: auto;
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -706,4 +707,116 @@ footer.app-footer {
     font-size: 0.8rem;
     max-width: 100%;
   }
+}
+
+/* Extended Source Directory & Story Attribution (Strict Monochrome E-Ink) */
+.sources-group-heading {
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-pixel);
+  font-size: 1.25rem;
+  letter-spacing: 2px;
+  color: #ffffff;
+  border-bottom: 1px solid #ffffff;
+  padding-bottom: 0.4rem;
+  margin: 2rem 0 0.75rem;
+}
+
+.sources-collection-block {
+  width: 100%;
+  text-align: left;
+  border-bottom: 1px dashed #444444;
+  padding: 1.1rem 0;
+}
+
+.sources-collection-block:last-of-type {
+  border-bottom: none;
+}
+
+.source-collection-title {
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  color: #ffffff;
+  margin-bottom: 0.35rem;
+}
+
+.source-edition-item {
+  margin: 0.55rem 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #e0e0e0;
+}
+
+.source-edition-item a {
+  color: #ffffff;
+  text-decoration: underline;
+  word-break: break-word;
+}
+
+.source-edition-item a:hover {
+  color: #999999;
+}
+
+.source-meta-line {
+  display: block;
+  font-size: 0.82rem;
+  color: #b0b0b0;
+  margin-top: 0.15rem;
+}
+
+.story-credits-details {
+  margin-top: 0.7rem;
+  border: 1px dashed #555555;
+  padding: 0.5rem 0.75rem;
+}
+
+.story-credits-details summary {
+  cursor: pointer;
+  font-family: var(--font-pixel);
+  font-size: 0.95rem;
+  color: #cccccc;
+  letter-spacing: 0.5px;
+  user-select: none;
+}
+
+.story-credits-details summary:hover {
+  color: #ffffff;
+}
+
+.story-credits-list {
+  margin: 0.65rem 0 0.2rem 1.35rem;
+  padding: 0;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: #d4d4d4;
+}
+
+.story-credits-list li {
+  padding: 0.25rem 0;
+  border-bottom: 1px dotted #333333;
+}
+
+.story-credits-list li:last-child {
+  border-bottom: none;
+}
+
+.story-credits-list a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.story-source-credit {
+  margin-top: 2.25rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border-color);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  opacity: 0.82;
+}
+
+.story-source-credit a {
+  color: inherit;
+  text-decoration: underline;
+  word-break: break-word;
 }
