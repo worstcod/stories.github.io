@@ -43,11 +43,17 @@ function hasActiveFilters() {
 
 function syncFilterUI() {
   state.activeCategory = state.activeLengths.length === 0 ? "all" : state.activeLengths[0];
+  const availability = computeFacetAvailability();
 
   document.querySelectorAll(".group-card").forEach(btn => {
-    const isActive = state.activeGroups.includes(btn.dataset.group);
+    const grp = btn.dataset.group;
+    const isActive = state.activeGroups.includes(grp);
+    const cnt = availability.groups[grp] || 0;
     btn.classList.toggle("active", isActive);
+    btn.disabled = !isActive && cnt === 0;
     btn.setAttribute("aria-pressed", String(isActive));
+    btn.setAttribute("aria-disabled", String(btn.disabled));
+    btn.title = btn.disabled ? "No stories match this group under current active filters" : `${cnt} matching ${cnt === 1 ? "story" : "stories"}`;
   });
 
   document.querySelectorAll(".categories-bar .cat-tab").forEach(tab => {
@@ -55,41 +61,98 @@ function syncFilterUI() {
     const isActive = cat === "all"
       ? state.activeLengths.length === 0
       : state.activeLengths.includes(cat);
+    const cnt = cat === "all" ? availability.allCount : (availability.lengths[cat] || 0);
     tab.classList.toggle("active", isActive);
+    tab.disabled = cat !== "all" && !isActive && cnt === 0;
     tab.setAttribute("aria-pressed", String(isActive));
+    tab.setAttribute("aria-disabled", String(tab.disabled));
+    tab.title = cat === "all" ? "Show all lengths" : `${cnt} matching ${cnt === 1 ? "story" : "stories"}`;
   });
 
   document.querySelectorAll("#discovery-pills [data-view]").forEach(btn => {
     const view = btn.dataset.view;
     let isActive = false;
+    let cnt = availability.allCount;
     if (view === "all") {
       isActive = state.activeViews.length === 0 && !state.unreadOnly;
     } else if (view === "unread") {
       isActive = state.unreadOnly;
+      cnt = availability.unread;
     } else {
       isActive = state.activeViews.includes(view);
+      cnt = availability.views[view] || 0;
     }
     btn.classList.toggle("active", isActive);
+    // Keep bookmarks pill always clickable so empty-bookmarks guidance remains reachable
+    const lockable = view !== "all" && view !== "bookmarks";
+    btn.disabled = lockable && !isActive && cnt === 0;
     btn.setAttribute("aria-pressed", String(isActive));
+    btn.setAttribute("aria-disabled", String(btn.disabled));
   });
+
+  const facetCountMaps = {
+    activeTraditions: availability.traditions,
+    activeRegions: availability.regions,
+    activeReadTimes: availability.readTimes,
+    activeThemes: availability.themes,
+    activeMoods: availability.moods,
+    activeAuthorTypes: availability.authorTypes
+  };
 
   document.querySelectorAll("#dropdown-filters-bar .filter-dropdown").forEach(dd => {
     const facet = dd.dataset.facet;
     const selected = Array.isArray(state[facet]) ? state[facet] : [];
+    const countsMap = facetCountMaps[facet] || Object.create(null);
     const trigger = dd.querySelector(".dropdown-trigger");
+
+    let availableOptionsCount = 0;
+    let hiddenOptionsCount = 0;
+
+    dd.querySelectorAll(".dropdown-option").forEach(opt => {
+      const val = opt.dataset.value;
+      const isSelected = selected.includes(val);
+      const cnt = countsMap[val] || 0;
+      const isCompatible = cnt > 0;
+
+      // Hide incompatible 0-match choices so selecting Africa makes Jataka/India strictly unselectable
+      opt.hidden = !isCompatible && !isSelected;
+      opt.disabled = !isCompatible && !isSelected;
+      opt.classList.toggle("active", isSelected);
+      opt.classList.toggle("is-zero-selected", isSelected && !isCompatible);
+      opt.setAttribute("aria-pressed", String(isSelected));
+
+      if (opt.hidden) {
+        hiddenOptionsCount++;
+      } else {
+        availableOptionsCount++;
+      }
+
+      const countSpan = opt.querySelector(".dd-count");
+      if (countSpan) countSpan.textContent = `(${cnt})`;
+      const checkSpan = opt.querySelector(".dd-check");
+      if (checkSpan) checkSpan.textContent = isSelected ? "✓" : "";
+    });
+
+    const emptyNote = dd.querySelector(".dropdown-empty-note");
+    if (emptyNote) {
+      if (availableOptionsCount === 0) {
+        emptyNote.hidden = false;
+        emptyNote.textContent = "No compatible options left";
+      } else if (hiddenOptionsCount > 0) {
+        emptyNote.hidden = false;
+        emptyNote.textContent = `${hiddenOptionsCount} incompatible option${hiddenOptionsCount === 1 ? "" : "s"} hidden`;
+      } else {
+        emptyNote.hidden = true;
+        emptyNote.textContent = "";
+      }
+    }
+
     if (trigger) {
       const base = DROPDOWN_BASE_LABELS[facet] || facet;
       trigger.textContent = selected.length > 0 ? `${base} (${selected.length}) ▾` : `${base} ▾`;
       trigger.classList.toggle("has-selection", selected.length > 0);
+      trigger.disabled = availableOptionsCount === 0 && selected.length === 0;
     }
-    dd.querySelectorAll(".dropdown-option").forEach(opt => {
-      const val = opt.dataset.value;
-      const isSelected = selected.includes(val);
-      opt.classList.toggle("active", isSelected);
-      opt.setAttribute("aria-pressed", String(isSelected));
-      const checkSpan = opt.querySelector(".dd-check");
-      if (checkSpan) checkSpan.textContent = isSelected ? "✓" : "";
-    });
   });
 
   const sortBtn = document.getElementById("sort-order-btn");
@@ -144,7 +207,55 @@ function closeAllDropdowns(exceptDropdown = null) {
   });
 }
 
-function applyFiltersAndRefresh(toastMsg, syncReadingPane = false) {
+function pruneConflictingSelections(preserveFacet = null) {
+  if (state.searchQuery && state.searchQuery.length > 0) return;
+
+  const filterByMap = (arr, map) => {
+    if (!Array.isArray(arr) || arr.length === 0) return arr;
+    return arr.filter(v => (map[v] || 0) > 0);
+  };
+
+  // Pass 1: if total matches dropped to 0 due to clicking preserveFacet, clear only conflicting OTHER facets first
+  if (preserveFacet && getFilteredStories({ skipSort: true }).length === 0) {
+    const facets = [
+      "activeGroups", "activeLengths", "activeTraditions",
+      "activeRegions", "activeReadTimes", "activeThemes",
+      "activeMoods", "activeAuthorTypes"
+    ];
+    for (const f of facets) {
+      if (f === preserveFacet || !Array.isArray(state[f]) || state[f].length === 0) continue;
+      state[f] = filterByMap(state[f], computeFacetAvailability()[
+        f === "activeGroups" ? "groups" :
+        f === "activeLengths" ? "lengths" :
+        f === "activeTraditions" ? "traditions" :
+        f === "activeRegions" ? "regions" :
+        f === "activeReadTimes" ? "readTimes" :
+        f === "activeThemes" ? "themes" :
+        f === "activeMoods" ? "moods" : "authorTypes"
+      ]);
+      if (getFilteredStories({ skipSort: true }).length > 0) break;
+    }
+    if (getFilteredStories({ skipSort: true }).length === 0 && state.unreadOnly) {
+      state.unreadOnly = false;
+    }
+  }
+
+  // Pass 2: trim any individual 0-match sub-items inside multi-select arrays while preserving non-empty match sets
+  const avail = computeFacetAvailability();
+  if (preserveFacet !== "activeGroups") state.activeGroups = filterByMap(state.activeGroups, avail.groups);
+  if (preserveFacet !== "activeLengths") state.activeLengths = filterByMap(state.activeLengths, avail.lengths);
+  if (preserveFacet !== "activeTraditions") state.activeTraditions = filterByMap(state.activeTraditions, avail.traditions);
+  if (preserveFacet !== "activeRegions") state.activeRegions = filterByMap(state.activeRegions, avail.regions);
+  if (preserveFacet !== "activeReadTimes") state.activeReadTimes = filterByMap(state.activeReadTimes, avail.readTimes);
+  if (preserveFacet !== "activeThemes") state.activeThemes = filterByMap(state.activeThemes, avail.themes);
+  if (preserveFacet !== "activeMoods") state.activeMoods = filterByMap(state.activeMoods, avail.moods);
+  if (preserveFacet !== "activeAuthorTypes") state.activeAuthorTypes = filterByMap(state.activeAuthorTypes, avail.authorTypes);
+}
+
+function applyFiltersAndRefresh(toastMsg, syncReadingPane = false, preserveFacet = null, wasRemoved = false) {
+  if (wasRemoved || getFilteredStories({ skipSort: true }).length === 0) {
+    pruneConflictingSelections(preserveFacet);
+  }
   syncFilterUI();
   renderAccordionIndex();
   if (syncReadingPane) {
@@ -198,8 +309,10 @@ function initMobileChrome() {
 function initExploreGroups() {
   document.querySelectorAll(".group-card").forEach(card => {
     card.addEventListener("click", () => {
+      if (card.disabled) return;
+      const wasRemoved = state.activeGroups.includes(card.dataset.group);
       toggleArrayFilter(state.activeGroups, card.dataset.group);
-      applyFiltersAndRefresh(null, true);
+      applyFiltersAndRefresh(null, true, "activeGroups", wasRemoved);
     });
   });
 }
@@ -211,7 +324,9 @@ function initCategoryTabs() {
 
   tabs.forEach(tab => {
     tab.addEventListener("click", () => {
+      if (tab.disabled) return;
       const cat = tab.dataset.category;
+      const wasChangedFromActive = state.activeLengths.length > 0;
       if (cat === "all") {
         state.activeLengths = [];
         state.sortOrder = "default";
@@ -220,7 +335,7 @@ function initCategoryTabs() {
         state.sortOrder = cat === "deep" ? "words-desc" : "words-asc";
       }
       const label = state.activeLengths.length === 0 ? "ALL" : state.activeLengths[0].toUpperCase();
-      applyFiltersAndRefresh(`Length: ${label}`, true);
+      applyFiltersAndRefresh(`Length: ${label}`, true, "activeLengths", wasChangedFromActive);
     });
   });
 
@@ -296,18 +411,31 @@ function initDropdownFilters() {
 
       const labelEl = document.createElement("span");
       labelEl.textContent = item.label;
+      const metaRight = document.createElement("span");
+      metaRight.className = "dropdown-opt-meta";
+      const countEl = document.createElement("span");
+      countEl.className = "dd-count";
       const checkEl = document.createElement("span");
       checkEl.className = "dd-check";
+      metaRight.appendChild(countEl);
+      metaRight.appendChild(checkEl);
       opt.appendChild(labelEl);
-      opt.appendChild(checkEl);
+      opt.appendChild(metaRight);
 
       opt.addEventListener("click", (e) => {
         e.stopPropagation();
+        if (opt.disabled) return;
+        const wasRemoved = state[group.facet].includes(item.value);
         toggleArrayFilter(state[group.facet], item.value);
-        applyFiltersAndRefresh(null, true);
+        applyFiltersAndRefresh(null, true, group.facet, wasRemoved);
       });
       menu.appendChild(opt);
     });
+
+    const emptyNote = document.createElement("div");
+    emptyNote.className = "dropdown-empty-note";
+    emptyNote.hidden = true;
+    menu.appendChild(emptyNote);
 
     trigger.addEventListener("click", (e) => {
       e.stopPropagation();
@@ -411,15 +539,24 @@ function formatReadTime(wordCount, compact = false) {
   return compact ? `${mins}m` : `${mins} min read`;
 }
 
-function getFilteredStories() {
-  const groupsList = typeof STORY_GROUPS !== "undefined" ? STORY_GROUPS : [];
-  const activeGroupObjects = state.activeGroups.length > 0
-    ? groupsList.filter(g => state.activeGroups.includes(g.id))
+function getFilteredStories(options = {}) {
+  const excludeFacet = options.excludeFacet || null;
+  const storiesList = options.stories || (typeof STORIES_INDEX !== "undefined" ? STORIES_INDEX : []);
+  const metaIndex = options.metaMap || (typeof STORY_META !== "undefined" ? STORY_META : {});
+  const curState = options.stateObj || state;
+  const groupsList = options.groupsList || (typeof STORY_GROUPS !== "undefined" ? STORY_GROUPS : []);
+  const checkRead = options.isReadFn || (typeof isStoryRead === "function" ? isStoryRead : () => false);
+  const checkSaved = options.isBookmarkedFn || (typeof isStoryBookmarked === "function" ? isStoryBookmarked : () => false);
+
+  const activeGroupObjects = excludeFacet !== "activeGroups" && curState.activeGroups.length > 0
+    ? groupsList.filter(g => curState.activeGroups.includes(g.id))
     : [];
 
-  const results = STORIES_INDEX.filter(story => {
-    const meta = STORY_META[story.id];
-    const wordCount = getStoryWordCount(story);
+  const results = storiesList.filter(story => {
+    const meta = metaIndex[story.id];
+    const wordCount = (meta && typeof meta.wordCount === "number")
+      ? meta.wordCount
+      : getStoryWordCount(story);
     const category = getWordLengthCategory(wordCount);
 
     if (activeGroupObjects.length > 0) {
@@ -427,45 +564,45 @@ function getFilteredStories() {
       if (!inAnyGroup) return false;
     }
 
-    if (state.activeLengths.length > 0 && !state.activeLengths.includes(category)) {
+    if (excludeFacet !== "activeLengths" && curState.activeLengths.length > 0 && !curState.activeLengths.includes(category)) {
       return false;
     }
 
-    if (state.activeTraditions.length > 0 && !state.activeTraditions.includes(story.author)) {
+    if (excludeFacet !== "activeTraditions" && curState.activeTraditions.length > 0 && !curState.activeTraditions.includes(story.author)) {
       return false;
     }
 
     if (meta) {
-      if (state.activeRegions.length > 0 && !state.activeRegions.includes(meta.region)) {
+      if (excludeFacet !== "activeRegions" && curState.activeRegions.length > 0 && !curState.activeRegions.includes(meta.region)) {
         return false;
       }
-      if (state.activeReadTimes.length > 0 && !state.activeReadTimes.includes(meta.readTimeBucket)) {
+      if (excludeFacet !== "activeReadTimes" && curState.activeReadTimes.length > 0 && !curState.activeReadTimes.includes(meta.readTimeBucket)) {
         return false;
       }
-      if (state.activeThemes.length > 0 && !state.activeThemes.some(t => meta.themes.includes(t))) {
+      if (excludeFacet !== "activeThemes" && curState.activeThemes.length > 0 && !curState.activeThemes.some(t => meta.themes.includes(t))) {
         return false;
       }
-      if (state.activeMoods.length > 0 && !state.activeMoods.some(m => meta.moods.includes(m))) {
+      if (excludeFacet !== "activeMoods" && curState.activeMoods.length > 0 && !curState.activeMoods.some(m => meta.moods.includes(m))) {
         return false;
       }
-      if (state.activeAuthorTypes.length > 0 && !state.activeAuthorTypes.includes(meta.authorType)) {
+      if (excludeFacet !== "activeAuthorTypes" && curState.activeAuthorTypes.length > 0 && !curState.activeAuthorTypes.includes(meta.authorType)) {
         return false;
       }
     }
 
-    if (state.activeViews.length > 0) {
-      const matchesRecent = state.activeViews.includes("recent") && Boolean(meta && meta.addedDate);
-      const matchesReadHistory = state.activeViews.includes("read-history") && isStoryRead(story.id);
-      const matchesBookmark = state.activeViews.includes("bookmarks") && isStoryBookmarked(story.id);
+    if (excludeFacet !== "activeViews" && curState.activeViews.length > 0) {
+      const matchesRecent = curState.activeViews.includes("recent") && Boolean(meta && meta.addedDate);
+      const matchesReadHistory = curState.activeViews.includes("read-history") && checkRead(story.id);
+      const matchesBookmark = curState.activeViews.includes("bookmarks") && checkSaved(story.id);
       if (!matchesRecent && !matchesReadHistory && !matchesBookmark) return false;
     }
 
-    if (state.unreadOnly && isStoryRead(story.id)) {
+    if (excludeFacet !== "unreadOnly" && curState.unreadOnly && checkRead(story.id)) {
       return false;
     }
 
-    if (state.searchQuery.length > 0) {
-      const q = state.searchQuery;
+    if (curState.searchQuery && curState.searchQuery.length > 0) {
+      const q = curState.searchQuery;
       const matchesMeta = meta
         ? (meta.region.toLowerCase().includes(q) ||
            meta.themes.some(t => t.toLowerCase().includes(q)) ||
@@ -482,30 +619,138 @@ function getFilteredStories() {
     return true;
   });
 
-  if (state.activeViews.includes("read-history")) {
+  if (options.skipSort) return results;
+
+  if (curState.activeViews.includes("read-history")) {
     results.sort((a, b) => {
-      const ta = (state.readingHistory[a.id] && state.readingHistory[a.id].readAt) || "";
-      const tb = (state.readingHistory[b.id] && state.readingHistory[b.id].readAt) || "";
+      const ta = (curState.readingHistory[a.id] && curState.readingHistory[a.id].readAt) || "";
+      const tb = (curState.readingHistory[b.id] && curState.readingHistory[b.id].readAt) || "";
       return tb.localeCompare(ta);
     });
-  } else if (state.activeViews.includes("recent")) {
+  } else if (curState.activeViews.includes("recent")) {
     results.sort((a, b) => {
-      const da = (STORY_META[a.id] && STORY_META[a.id].addedDate) || "";
-      const db = (STORY_META[b.id] && STORY_META[b.id].addedDate) || "";
+      const da = (metaIndex[a.id] && metaIndex[a.id].addedDate) || "";
+      const db = (metaIndex[b.id] && metaIndex[b.id].addedDate) || "";
       return db.localeCompare(da);
     });
-  } else if (state.sortOrder === "words-asc") {
+  } else if (curState.sortOrder === "words-asc") {
     results.sort((a, b) => getStoryWordCount(a) - getStoryWordCount(b));
-  } else if (state.sortOrder === "words-desc") {
+  } else if (curState.sortOrder === "words-desc") {
     results.sort((a, b) => getStoryWordCount(b) - getStoryWordCount(a));
   }
 
   return results;
 }
 
+// Compute disjunctive compatible option counts for every filter dimension
+function computeFacetAvailability(ctx = {}) {
+  const metaIndex = ctx.metaMap || (typeof STORY_META !== "undefined" ? STORY_META : {});
+  const groupsList = ctx.groupsList || (typeof STORY_GROUPS !== "undefined" ? STORY_GROUPS : []);
+  const checkRead = ctx.isReadFn || (typeof isStoryRead === "function" ? isStoryRead : () => false);
+  const checkSaved = ctx.isBookmarkedFn || (typeof isStoryBookmarked === "function" ? isStoryBookmarked : () => false);
+  const wordCountOf = (st) => {
+    const m = metaIndex[st.id];
+    return (m && typeof m.wordCount === "number") ? m.wordCount : (st.content || "").trim().split(/\s+/).filter(Boolean).length;
+  };
+
+  const poolAll = getFilteredStories({ ...ctx, skipSort: true });
+  const poolGroups = getFilteredStories({ ...ctx, excludeFacet: "activeGroups", skipSort: true });
+  const poolLengths = getFilteredStories({ ...ctx, excludeFacet: "activeLengths", skipSort: true });
+  const poolTraditions = getFilteredStories({ ...ctx, excludeFacet: "activeTraditions", skipSort: true });
+  const poolRegions = getFilteredStories({ ...ctx, excludeFacet: "activeRegions", skipSort: true });
+  const poolTimes = getFilteredStories({ ...ctx, excludeFacet: "activeReadTimes", skipSort: true });
+  const poolThemes = getFilteredStories({ ...ctx, excludeFacet: "activeThemes", skipSort: true });
+  const poolMoods = getFilteredStories({ ...ctx, excludeFacet: "activeMoods", skipSort: true });
+  const poolAuthors = getFilteredStories({ ...ctx, excludeFacet: "activeAuthorTypes", skipSort: true });
+  const poolViews = getFilteredStories({ ...ctx, excludeFacet: "activeViews", skipSort: true });
+  const poolUnread = getFilteredStories({ ...ctx, excludeFacet: "unreadOnly", skipSort: true });
+
+  const groups = Object.create(null);
+  groupsList.forEach(g => { groups[g.id] = 0; });
+  poolGroups.forEach(st => {
+    groupsList.forEach(g => {
+      if (g.collections.has(st.author)) groups[g.id]++;
+    });
+  });
+
+  const lengths = { flash: 0, mid: 0, deep: 0 };
+  poolLengths.forEach(st => {
+    const cat = getWordLengthCategory(wordCountOf(st));
+    lengths[cat]++;
+  });
+
+  const traditions = Object.create(null);
+  poolTraditions.forEach(st => {
+    traditions[st.author] = (traditions[st.author] || 0) + 1;
+  });
+
+  const regions = Object.create(null);
+  poolRegions.forEach(st => {
+    const m = metaIndex[st.id];
+    if (m && m.region) regions[m.region] = (regions[m.region] || 0) + 1;
+  });
+
+  const readTimes = Object.create(null);
+  poolTimes.forEach(st => {
+    const m = metaIndex[st.id];
+    if (m && m.readTimeBucket) readTimes[m.readTimeBucket] = (readTimes[m.readTimeBucket] || 0) + 1;
+  });
+
+  const themes = Object.create(null);
+  poolThemes.forEach(st => {
+    const m = metaIndex[st.id];
+    if (m && Array.isArray(m.themes)) {
+      m.themes.forEach(t => { themes[t] = (themes[t] || 0) + 1; });
+    }
+  });
+
+  const moods = Object.create(null);
+  poolMoods.forEach(st => {
+    const m = metaIndex[st.id];
+    if (m && Array.isArray(m.moods)) {
+      m.moods.forEach(md => { moods[md] = (moods[md] || 0) + 1; });
+    }
+  });
+
+  const authorTypes = Object.create(null);
+  poolAuthors.forEach(st => {
+    const m = metaIndex[st.id];
+    if (m && m.authorType) authorTypes[m.authorType] = (authorTypes[m.authorType] || 0) + 1;
+  });
+
+  const views = { recent: 0, "read-history": 0, bookmarks: 0 };
+  poolViews.forEach(st => {
+    const m = metaIndex[st.id];
+    if (m && m.addedDate) views.recent++;
+    if (checkRead(st.id)) views["read-history"]++;
+    if (checkSaved(st.id)) views.bookmarks++;
+  });
+
+  let unread = 0;
+  poolUnread.forEach(st => {
+    if (!checkRead(st.id)) unread++;
+  });
+
+  return {
+    allCount: poolAll.length,
+    groups,
+    lengths,
+    traditions,
+    regions,
+    readTimes,
+    themes,
+    moods,
+    authorTypes,
+    views,
+    unread
+  };
+}
+
 if (typeof module !== "undefined" && module.exports) {
   module.exports = {
     getWordLengthCategory,
-    formatReadTime
+    formatReadTime,
+    getFilteredStories,
+    computeFacetAvailability
   };
 }

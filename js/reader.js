@@ -393,9 +393,26 @@ function renderStoryObject(storyObj, options = {}) {
     btn.dataset.value = tag.value;
     btn.textContent = tag.label;
     btn.addEventListener("click", () => {
+      const wasActive = state[tag.facet].includes(tag.value);
       toggleArrayFilter(state[tag.facet], tag.value);
-      btn.classList.toggle("active", state[tag.facet].includes(tag.value));
-      applyFiltersAndRefresh(`Filter: ${tag.label}`);
+      if (!wasActive && getFilteredStories().length === 0) {
+        // Prevent conflicting cross-facet trap (e.g. clicking Jataka pill while Region: Africa is selected)
+        state.activeGroups = [];
+        state.activeLengths = [];
+        state.activeTraditions = [];
+        state.activeRegions = [];
+        state.activeReadTimes = [];
+        state.activeThemes = [];
+        state.activeMoods = [];
+        state.activeAuthorTypes = [];
+        state.activeViews = [];
+        state.unreadOnly = false;
+        state[tag.facet] = [tag.value];
+        applyFiltersAndRefresh(`Switched filter to: ${tag.label}`);
+      } else {
+        btn.classList.toggle("active", state[tag.facet].includes(tag.value));
+        applyFiltersAndRefresh(`Filter: ${tag.label}`);
+      }
     });
     bottomTagsEl.appendChild(btn);
   });

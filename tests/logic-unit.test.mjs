@@ -17,7 +17,9 @@ const {
 
 const {
   getWordLengthCategory,
-  formatReadTime
+  formatReadTime,
+  getFilteredStories,
+  computeFacetAvailability
 } = require(path.join(root, "js", "filters.js"));
 
 const {
@@ -95,4 +97,90 @@ test("story-meta metadata engine normalizes manifest items cleanly", () => {
   assert.equal(idx.s1.addedDate, null);
   assert.equal(idx.s2.region, "India");
   assert.equal(idx.s2.readTimeBucket, "3");
+});
+
+test("Faceted filter soundness: mutually exclusive across disjoint domains, mutually inclusive within compatible options", () => {
+  const manifestCode = fs.readFileSync(path.join(root, "data", "stories-manifest.js"), "utf8");
+  const metaCode = fs.readFileSync(path.join(root, "story-meta.js"), "utf8");
+  const ctx = { console };
+  vm.createContext(ctx);
+  vm.runInContext(
+    manifestCode + "\n" + metaCode + "\nthis.__D = { STORIES_INDEX, STORY_GROUPS, meta: buildStoryMetadataIndex(STORIES_INDEX) };",
+    ctx
+  );
+  const { STORIES_INDEX, STORY_GROUPS, meta } = ctx.__D;
+
+  const baseState = () => ({
+    activeGroups: [],
+    activeLengths: [],
+    activeTraditions: [],
+    activeRegions: [],
+    activeReadTimes: [],
+    activeThemes: [],
+    activeMoods: [],
+    activeAuthorTypes: [],
+    activeViews: [],
+    unreadOnly: false,
+    sortOrder: "default",
+    readingHistory: {},
+    searchQuery: ""
+  });
+
+  // 1. Selecting Region = Africa must make Indian stories/traditions (e.g. Jataka Tales, Indian Wisdom) unavailable (count = 0)
+  const stAfrica = baseState();
+  stAfrica.activeRegions = ["Africa"];
+  const avAfrica = computeFacetAvailability({
+    stories: STORIES_INDEX,
+    metaMap: meta,
+    stateObj: stAfrica,
+    groupsList: STORY_GROUPS
+  });
+  assert.equal(avAfrica.allCount, 50);
+  assert.equal(avAfrica.traditions["African Folktales"], 50);
+  assert.equal(avAfrica.traditions["Jataka Tales"] || 0, 0);
+  assert.equal(avAfrica.traditions["Mahabharata Stories"] || 0, 0);
+  assert.equal(avAfrica.groups["indian-wisdom"], 0);
+  assert.equal(avAfrica.groups["zen-taoism"], 0);
+  assert.equal(avAfrica.groups["ancient-scriptures"], 0);
+  assert.equal(avAfrica.groups["world-folklore"], 50);
+
+  // Within Region itself (disjunctive), India remains selectable so user can do Africa OR India cleanly
+  assert.ok(avAfrica.regions["India"] > 0);
+  const stAfricaOrIndia = baseState();
+  stAfricaOrIndia.activeRegions = ["Africa", "India"];
+  const avBoth = computeFacetAvailability({
+    stories: STORIES_INDEX,
+    metaMap: meta,
+    stateObj: stAfricaOrIndia,
+    groupsList: STORY_GROUPS
+  });
+  assert.equal(avBoth.traditions["African Folktales"], 50);
+  assert.equal(avBoth.traditions["Jataka Tales"], 50);
+
+  // 2. Selecting Tradition = African Folktales excludes India/Japan/China & Indian Wisdom group
+  const stAfTrad = baseState();
+  stAfTrad.activeTraditions = ["African Folktales"];
+  const avAfTrad = computeFacetAvailability({
+    stories: STORIES_INDEX,
+    metaMap: meta,
+    stateObj: stAfTrad,
+    groupsList: STORY_GROUPS
+  });
+  assert.equal(avAfTrad.regions["Africa"], 50);
+  assert.equal(avAfTrad.regions["India"] || 0, 0);
+  assert.equal(avAfTrad.groups["indian-wisdom"], 0);
+
+  // 3. Selecting Mulla Nasruddin (all 100-101w undated) locks out MID, DEEP, and RECENTLY ADDED
+  const stNasruddin = baseState();
+  stNasruddin.activeTraditions = ["Mulla Nasruddin"];
+  const avNas = computeFacetAvailability({
+    stories: STORIES_INDEX,
+    metaMap: meta,
+    stateObj: stNasruddin,
+    groupsList: STORY_GROUPS
+  });
+  assert.equal(avNas.lengths.flash, 150);
+  assert.equal(avNas.lengths.mid, 0);
+  assert.equal(avNas.lengths.deep, 0);
+  assert.equal(avNas.views.recent, 0);
 });

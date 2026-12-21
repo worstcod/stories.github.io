@@ -248,14 +248,24 @@ function renderAccordionIndex() {
   const authors = Object.keys(currentFilteredGroupsMap).sort();
 
   if (authors.length === 0) {
+    const emptyWrap = document.createElement("div");
+    emptyWrap.className = "empty-filter-msg";
     const emptyP = document.createElement("p");
-    emptyP.className = "empty-filter-msg";
     if (state.activeViews.includes("bookmarks") && state.bookmarks.length === 0) {
       emptyP.textContent = "No bookmarked stories yet. Click [ BOOKMARK ] in any story to save it here.";
     } else {
-      emptyP.textContent = "No stories match current filters";
+      emptyP.textContent = "No stories match current search & filters.";
     }
-    container.appendChild(emptyP);
+    emptyWrap.appendChild(emptyP);
+    if (hasActiveFilters()) {
+      const resetBtn = document.createElement("button");
+      resetBtn.type = "button";
+      resetBtn.className = "pixel-btn small empty-reset-btn";
+      resetBtn.textContent = "[ CLEAR FILTERS ]";
+      resetBtn.addEventListener("click", clearAllFilters);
+      emptyWrap.appendChild(resetBtn);
+    }
+    container.appendChild(emptyWrap);
     return;
   }
 

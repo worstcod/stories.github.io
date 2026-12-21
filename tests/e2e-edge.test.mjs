@@ -171,7 +171,46 @@ test("Full E2E browser acceptance across Edge Chromium", async (t) => {
     const afterFwdId = await evalJS(`state.activeStoryId`);
     assert.equal(afterFwdId, idB, "Browser Forward advances back to second story");
 
-    // 5. Test Full-Text Lazy Search Hydration & Filter Combinations
+    // 5. Test Sound Mutually Exclusive / Inclusive Filtering + Full-Text Lazy Search
+    const facetSoundCheck = await evalJS(`(() => {
+      // Pick Region: Africa
+      const africaOpt = document.querySelector('#dropdown-filters-bar [data-facet="activeRegions"] [data-value="Africa"]');
+      africaOpt.click();
+      const jatakaOpt = document.querySelector('#dropdown-filters-bar [data-facet="activeTraditions"] [data-value="Jataka Tales"]');
+      const africanOpt = document.querySelector('#dropdown-filters-bar [data-facet="activeTraditions"] [data-value="African Folktales"]');
+      const indianGroupBtn = document.querySelector('.group-card[data-group="indian-wisdom"]');
+      const worldGroupBtn = document.querySelector('.group-card[data-group="world-folklore"]');
+
+      const jatakaHiddenWhenAfrica = jatakaOpt.hidden && jatakaOpt.disabled;
+      const africanVisibleWhenAfrica = !africanOpt.hidden && !africanOpt.disabled;
+      const indianDisabledWhenAfrica = indianGroupBtn.disabled;
+      const worldEnabledWhenAfrica = !worldGroupBtn.disabled;
+
+      // Mutually inclusive within Region: select India alongside Africa -> Jataka re-appears!
+      const indiaOpt = document.querySelector('#dropdown-filters-bar [data-facet="activeRegions"] [data-value="India"]');
+      const indiaAvailableToo = !indiaOpt.disabled && !indiaOpt.hidden;
+      indiaOpt.click();
+      const jatakaRestored = !jatakaOpt.hidden && !jatakaOpt.disabled;
+
+      // Pick BOTH Africa + India, then select African Folktales AND Jataka Tales (OR inside both facets),
+      // then uncheck India -> stale Jataka auto-pruned cleanly!
+      africanOpt.click();
+      jatakaOpt.click();
+      const bothTraditionsActive = state.activeTraditions.includes("African Folktales") && state.activeTraditions.includes("Jataka Tales");
+      indiaOpt.click(); // unchecks India -> only Africa remains, so stale Jataka must auto-prune
+      const stalePruned = bothTraditionsActive && !state.activeTraditions.includes("Jataka Tales") && state.activeTraditions.includes("African Folktales") && getFilteredStories().length === 50;
+
+      clearAllFilters();
+      return { jatakaHiddenWhenAfrica, africanVisibleWhenAfrica, indianDisabledWhenAfrica, worldEnabledWhenAfrica, indiaAvailableToo, jatakaRestored, stalePruned };
+    })()`);
+    assert.equal(facetSoundCheck.jatakaHiddenWhenAfrica, true, "Jataka Tales must be excluded when Region: Africa is selected");
+    assert.equal(facetSoundCheck.africanVisibleWhenAfrica, true, "African Folktales stays selectable under Africa");
+    assert.equal(facetSoundCheck.indianDisabledWhenAfrica, true, "Indian Wisdom group card disabled under Africa");
+    assert.equal(facetSoundCheck.worldEnabledWhenAfrica, true, "World Folklore group card stays enabled under Africa");
+    assert.equal(facetSoundCheck.indiaAvailableToo, true, "Other Regions remain combinable (OR within Region)");
+    assert.equal(facetSoundCheck.jatakaRestored, true, "Adding India via OR re-enables Jataka Tales cleanly");
+    assert.equal(facetSoundCheck.stalePruned, true, "Unchecking India prunes conflicting Jataka Tales cleanly without hitting 0 dead end");
+
     await evalJS(`ensureAllCollectionsLoadedForSearch()`);
     const searchCount = await evalJS(`(() => {
       state.searchQuery = "butterfly";
