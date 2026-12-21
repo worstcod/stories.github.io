@@ -822,7 +822,9 @@ function buildStoryMetadataIndex(stories) {
   const map = Object.create(null);
 
   stories.forEach(st => {
-    const wordCount = (st.content || "").trim().split(/\s+/).filter(Boolean).length;
+    const wordCount = typeof st.wordCount === "number"
+      ? st.wordCount
+      : (st.content || "").trim().split(/\s+/).filter(Boolean).length;
     const lengthCategory = st.category || (wordCount < 150 ? "flash" : wordCount <= 500 ? "mid" : "deep");
     const addedDate = resolveAddedDate(st);
 

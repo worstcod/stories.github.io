@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; base-uri 'self'; form-action 'self' https://api.web3forms.com https://github.com; object-src 'none';">
   <meta name="theme-color" content="#faf8f5">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -12,17 +13,39 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <meta name="description" content="RetroStories: a calm monochrome e-ink archive of 1,055 timeless short stories spanning Zen, Osho, Sadhguru, Aesop, Mulla Nasruddin, Jataka, Panchatantra, Sufi, Taoist, African, Japanese, Hasidic, Bible & Torah, Mahabharata, Ramayana, and Upanishad traditions.">
+  <link rel="canonical" href="https://worstcod.github.io/stories.github.io/">
   <meta property="og:title" content="RetroStories | An E-Ink Archive of Timeless Short Stories">
   <meta property="og:description" content="Read 1,055 curated short stories and wisdom tales across 18 spiritual and world folklore traditions in a distraction-free e-ink reader.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://worstcod.github.io/stories.github.io/">
+  <meta property="og:site_name" content="RetroStories">
+  <meta property="og:image" content="https://worstcod.github.io/stories.github.io/icons/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="RetroStories | An E-Ink Archive of Timeless Short Stories">
+  <meta name="twitter:description" content="1,055 curated short stories across 18 spiritual and world folklore traditions.">
+  <meta name="twitter:image" content="https://worstcod.github.io/stories.github.io/icons/icon-512.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "RetroStories — Elder Wisdom Archive",
+    "description": "A calm monochrome e-ink digital library of 1,055 timeless short stories across 18 traditions.",
+    "url": "https://worstcod.github.io/stories.github.io/",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "numberOfItems": 1055
+  }
+  </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Crect x='5' y='6' width='22' height='20' fill='%23faf8f5'/%3E%3Cline x1='16' y1='6' x2='16' y2='26' stroke='%231a1a1a' stroke-width='2'/%3E%3Cline x1='8' y1='11' x2='14' y2='11' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Cline x1='8' y1='15' x2='14' y2='15' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Cline x1='18' y1='11' x2='24' y2='11' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Cline x1='18' y1='15' x2='24' y2='15' stroke='%231a1a1a' stroke-width='1.5'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=VT323&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="preload" href="fonts/vt323-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/courier-prime-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/eb-garamond-normal-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
   <title>RetroStories | An E-Ink Story Archive</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#reading-pane" class="skip-link">[ SKIP TO STORY ]</a>
 
   <!-- App Header -->
   <header class="app-header">
@@ -31,82 +54,115 @@
       <p>ELDER WISDOM ARCHIVE // B&amp;W EDITION</p>
     </div>
     <div class="header-controls">
-      <button class="pixel-btn small" id="theme-toggle" title="Cycle reading mode: Light, Yellow Ambient, Dark">[ THEME: LIGHT ]</button>
-      <button class="pixel-btn small" id="open-sources-btn" title="View story sources">[ SOURCES ]</button>
-      <button class="pixel-btn small" id="font-cycle-btn" title="Cycle font style: Serif, Sans, Mono">[ FONT: SERIF ]</button>
-      <button class="pixel-btn small" id="fullscreen-toggle-btn" title="Toggle full-screen reading mode (F)" aria-pressed="false">[ FULL SCREEN ]</button>
-      <button class="pixel-btn small" id="open-submit-btn" title="Submit a new story">[ ADD STORY ]</button>
-      <button class="pixel-btn small" id="subscribe-notify-btn" title="Subscribe to daily stories">[ DAILY STORY ]</button>
+      <button class="pixel-btn small" type="button" id="theme-toggle" title="Cycle reading mode: Light, Yellow Ambient, Dark">[ THEME: LIGHT ]</button>
+      <button class="pixel-btn small" type="button" id="open-sources-btn" title="View story sources">[ SOURCES ]</button>
+      <button class="pixel-btn small" type="button" id="font-cycle-btn" title="Cycle font style: Serif, Sans, Mono">[ FONT: SERIF ]</button>
+      <button class="pixel-btn small" type="button" id="font-dec-btn" title="Decrease reading font size" aria-label="Decrease reading font size">[ A- ]</button>
+      <button class="pixel-btn small" type="button" id="font-inc-btn" title="Increase reading font size" aria-label="Increase reading font size">[ A+ ]</button>
+      <button class="pixel-btn small" type="button" id="fullscreen-toggle-btn" title="Toggle full-screen reading mode (F)" aria-pressed="false">[ FULL SCREEN ]</button>
+      <button class="pixel-btn small" type="button" id="open-submit-btn" title="Submit a new story">[ ADD STORY ]</button>
+      <button class="pixel-btn small" type="button" id="subscribe-notify-btn" title="Subscribe to daily stories">[ DAILY STORY ]</button>
     </div>
   </header>
 
-  <!-- Category Groups (Single or Multi-Select) -->
-  <section class="explore-groups-bar" aria-label="Category groups">
-    <div class="explore-groups-grid" id="explore-groups-grid">
-      <button class="group-card" type="button" data-group="indian-wisdom" aria-pressed="false">
-        <span class="group-title">Indian Wisdom</span>
-        <span class="group-sub">Jataka · Panchatantra · Epics</span>
-      </button>
-      <button class="group-card" type="button" data-group="zen-taoism" aria-pressed="false">
-        <span class="group-title">Zen &amp; Taoism</span>
-        <span class="group-sub">Koans · Parables · Philosophy</span>
-      </button>
-      <button class="group-card" type="button" data-group="world-folklore" aria-pressed="false">
-        <span class="group-title">World Folklore</span>
-        <span class="group-sub">African · Japanese · Sufi</span>
-      </button>
-      <button class="group-card" type="button" data-group="ancient-scriptures" aria-pressed="false">
-        <span class="group-title">Ancient Scriptures</span>
-        <span class="group-sub">Upanishads · Bible · Torah</span>
-      </button>
+  <div class="archive-controls" id="archive-controls">
+    <!-- Mobile Quick Browse & Filters Toggle Bar (Hidden on desktop) -->
+    <div class="mobile-browse-bar" id="mobile-browse-bar">
+      <button class="pixel-btn small" type="button" id="mobile-filters-toggle-btn" aria-expanded="false" aria-controls="mobile-collapsible-controls">[ + BROWSE &amp; FILTERS ]</button>
+      <button class="pixel-btn small" type="button" id="mobile-quick-random-btn" title="Open a random unread story">[ RANDOM STORY ]</button>
     </div>
-  </section>
 
-  <!-- Length Categories & Word-Count Sort Bar -->
-  <div class="categories-bar">
-    <span class="cat-label">LENGTH:</span>
-    <div class="category-tabs">
-      <button class="cat-tab active" type="button" data-category="all" aria-pressed="true">ALL</button>
-      <button class="cat-tab" type="button" data-category="flash" aria-pressed="false">FLASH (&lt; 1 MIN)</button>
-      <button class="cat-tab" type="button" data-category="mid" aria-pressed="false">MID (1-3 MINS)</button>
-      <button class="cat-tab" type="button" data-category="deep" aria-pressed="false">DEEP (3+ MINS)</button>
-    </div>
-    <div class="filter-controls-inline">
-      <button class="pixel-btn small" type="button" id="sort-order-btn" title="Sort stories by word count">[ SORT: DEFAULT ]</button>
-      <button class="pixel-btn small" type="button" id="clear-filters-btn" hidden>[ CLEAR ALL ]</button>
-    </div>
-  </div>
+    <div class="mobile-collapsible-controls" id="mobile-collapsible-controls">
+      <!-- Category Groups (Single or Multi-Select) -->
+      <section class="explore-groups-bar" aria-label="Category groups">
+        <div class="explore-groups-grid" id="explore-groups-grid">
+          <button class="group-card" type="button" data-group="indian-wisdom" aria-pressed="false">
+            <span class="group-title">Indian Wisdom</span>
+            <span class="group-sub">Jataka · Panchatantra · Epics</span>
+          </button>
+          <button class="group-card" type="button" data-group="zen-taoism" aria-pressed="false">
+            <span class="group-title">Zen &amp; Taoism</span>
+            <span class="group-sub">Koans · Parables · Philosophy</span>
+          </button>
+          <button class="group-card" type="button" data-group="world-folklore" aria-pressed="false">
+            <span class="group-title">World Folklore</span>
+            <span class="group-sub">African · Japanese · Sufi</span>
+          </button>
+          <button class="group-card" type="button" data-group="ancient-scriptures" aria-pressed="false">
+            <span class="group-title">Ancient Scriptures</span>
+            <span class="group-sub">Upanishads · Bible · Torah</span>
+          </button>
+        </div>
+      </section>
 
-  <!-- Dropdown Filters Bar (Tradition, Region, Time, Theme, Mood, Author) -->
-  <section class="dropdown-filters-bar" id="dropdown-filters-bar" aria-label="Story dropdown filters"></section>
+      <!-- Length Categories & Word-Count Sort Bar -->
+      <nav class="categories-bar" aria-label="Length filter and sorting">
+        <span class="cat-label">LENGTH:</span>
+        <div class="category-tabs">
+          <button class="cat-tab active" type="button" data-category="all" aria-pressed="true">ALL</button>
+          <button class="cat-tab" type="button" data-category="flash" aria-pressed="false">FLASH (&lt; 1 MIN)</button>
+          <button class="cat-tab" type="button" data-category="mid" aria-pressed="false">MID (1-3 MINS)</button>
+          <button class="cat-tab" type="button" data-category="deep" aria-pressed="false">DEEP (3+ MINS)</button>
+        </div>
+        <div class="filter-controls-inline">
+          <button class="pixel-btn small" type="button" id="sort-order-btn" title="Sort stories by word count">[ SORT: DEFAULT ]</button>
+          <button class="pixel-btn small" type="button" id="clear-filters-btn" hidden>[ CLEAR ALL ]</button>
+        </div>
+      </nav>
 
-  <!-- Discovery & Random Action Bar -->
-  <div class="random-action-bar">
-    <div class="random-actions-left">
-      <button class="pixel-btn" type="button" id="random-story-btn">[ READ RANDOM STORY ]</button>
-      <button class="pixel-btn small" type="button" id="surprise-me-btn" title="Pick a meaningful unread story avoiding recent picks">[ SURPRISE ME ]</button>
-      <button class="pixel-btn small" type="button" id="daily-wisdom-btn" title="Open today's deterministic Wisdom of the Day">[ WISDOM OF THE DAY ]</button>
-      <button class="pixel-btn small" type="button" id="balanced-toggle-btn" aria-pressed="true" title="Balance random picks evenly across eligible traditions">[ BALANCE: ON ]</button>
-    </div>
-    <div class="discovery-pills" id="discovery-pills" aria-label="Discovery views">
-      <button class="cat-tab active" type="button" data-view="all" aria-pressed="true">ALL STORIES</button>
-      <button class="cat-tab" type="button" data-view="recent" aria-pressed="false">RECENTLY ADDED</button>
-      <button class="cat-tab" type="button" data-view="unread" aria-pressed="false">UNREAD</button>
-      <button class="cat-tab" type="button" data-view="read-history" aria-pressed="false">RECENTLY READ</button>
+      <!-- Dropdown Filters Bar (Pre-seeded layout height prevents CLS on hydration) -->
+      <nav class="dropdown-filters-bar" id="dropdown-filters-bar" aria-label="Story attribute filters">
+        <div class="dropdown-filters-row" aria-hidden="true">
+          <span class="dropdown-filter-label">FILTERS:</span>
+          <span class="dropdown-trigger">Tradition ▾</span>
+          <span class="dropdown-trigger">Region ▾</span>
+          <span class="dropdown-trigger">Time ▾</span>
+          <span class="dropdown-trigger">Theme ▾</span>
+          <span class="dropdown-trigger">Mood ▾</span>
+          <span class="dropdown-trigger">Author ▾</span>
+        </div>
+      </nav>
+
+      <!-- Discovery & Random Action Bar -->
+      <nav class="random-action-bar" aria-label="Story discovery actions">
+        <div class="random-actions-left">
+          <button class="pixel-btn" type="button" id="random-story-btn">[ READ RANDOM STORY ]</button>
+          <button class="pixel-btn small" type="button" id="surprise-me-btn" title="Pick a meaningful unread story avoiding recent picks">[ SURPRISE ME ]</button>
+          <button class="pixel-btn small" type="button" id="daily-wisdom-btn" title="Open today's deterministic Wisdom of the Day">[ WISDOM OF THE DAY ]</button>
+          <button class="pixel-btn small" type="button" id="balanced-toggle-btn" aria-pressed="true" title="Balance random picks evenly across eligible traditions">[ BALANCE: ON ]</button>
+        </div>
+        <div class="discovery-pills" id="discovery-pills" aria-label="Discovery views">
+          <button class="cat-tab active" type="button" data-view="all" aria-pressed="true">ALL STORIES</button>
+          <button class="cat-tab" type="button" data-view="recent" aria-pressed="false">RECENTLY ADDED</button>
+          <button class="cat-tab" type="button" data-view="unread" aria-pressed="false">UNREAD</button>
+          <button class="cat-tab" type="button" data-view="read-history" aria-pressed="false">RECENTLY READ</button>
+          <button class="cat-tab" type="button" data-view="bookmarks" aria-pressed="false">BOOKMARKS</button>
+        </div>
+      </nav>
     </div>
   </div>
 
   <!-- Main Workspace Layout -->
   <main class="main-layout">
+    <div class="reading-progress-track" aria-hidden="true">
+      <div class="reading-progress-bar" id="reading-progress-bar"></div>
+    </div>
     <button class="pixel-btn small exit-fullscreen-btn" type="button" id="exit-fullscreen-btn" hidden title="Exit full-screen reading mode (Esc)">[ EXIT FULL SCREEN ]</button>
     
     <!-- Left Reading Panel -->
-    <section class="reading-panel" id="reading-pane">
-      <!-- Story content loaded here -->
+    <section class="reading-panel" id="reading-pane" aria-label="Story reader" tabindex="-1">
+      <div class="reading-content-wrapper">
+        <div class="story-placeholder">
+          <h2>LOADING STORY ARCHIVE...</h2>
+          <p>Preparing 1,055 timeless stories for reading.</p>
+        </div>
+      </div>
     </section>
 
+    <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
     <!-- Right Sidebar (Filter by Author / Accordion Index) -->
-    <aside class="sidebar" id="sidebar">
+    <aside class="sidebar" id="sidebar" aria-label="Story index and search">
       <div class="sidebar-header">
         <h2>STORY INDEX</h2>
         <input type="text" id="search-box" class="search-box" aria-label="Search story titles or text" placeholder="Search title or text...">
@@ -133,17 +189,18 @@
   <button id="mobile-sidebar-toggle" class="pixel-btn mobile-sidebar-toggle" aria-expanded="false" aria-controls="sidebar">[ OPEN INDEX ]</button>
 
   <!-- Submit Story Modal Dialog -->
-  <div class="modal-overlay" id="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-heading">
+  <div class="modal-overlay" id="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-heading" aria-hidden="true" inert>
     <div class="modal-box">
       <div class="modal-header">
         <h2 id="submit-modal-heading">SUBMIT STORY</h2>
-        <button class="modal-close" id="close-submit-btn" aria-label="Close submission dialog">X</button>
+        <button class="modal-close" type="button" id="close-submit-btn" aria-label="Close submission dialog">[ X ]</button>
       </div>
       <div class="modal-body">
-        <p style="font-size: 0.85rem; margin-bottom: 1rem; opacity: 0.8; font-style: italic;">
+        <p class="modal-intro">
           Add a story here. Clicking submit will format an email to the owner or create a GitHub Issue for review. Once approved, the story will be published!
         </p>
         <form id="story-submit-form">
+          <input type="checkbox" name="botcheck" id="story-botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-group">
             <label for="story-title">Story Title*</label>
             <input type="text" id="story-title" class="form-control" placeholder="e.g. The Empty Boat" required>
@@ -172,7 +229,7 @@
               <option value="Other">Other (Specify below)</option>
             </select>
           </div>
-          <div class="form-group" id="custom-author-group" style="display: none;">
+          <div class="form-group is-hidden-field" id="custom-author-group">
             <label for="story-author-custom">Custom Author Name*</label>
             <input type="text" id="story-author-custom" class="form-control" placeholder="e.g. Rabindranath Tagore">
           </div>
@@ -180,7 +237,7 @@
             <label for="story-content">Story Text Content*</label>
             <textarea id="story-content" class="form-control" placeholder="Write or paste your story here..." required></textarea>
           </div>
-          <div class="form-actions" style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+          <div class="form-actions submit-form-actions">
             <button type="submit" class="pixel-btn" id="submit-btn-direct">[ SUBMIT STORY ]</button>
             <button type="submit" class="pixel-btn" id="submit-btn-github">[ SUBMIT ON GITHUB ]</button>
           </div>
@@ -193,32 +250,35 @@
   </div>
 
   <!-- Notification Success Modal -->
-  <div class="modal-overlay" id="notify-modal" role="dialog" aria-modal="true" aria-labelledby="notify-modal-heading">
+  <div class="modal-overlay" id="notify-modal" role="dialog" aria-modal="true" aria-labelledby="notify-modal-heading" aria-hidden="true" inert>
     <div class="modal-box">
       <div class="modal-header">
         <h2 id="notify-modal-heading">DAILY STORIES</h2>
-        <button class="modal-close" id="close-notify-btn" aria-label="Close notifications dialog">X</button>
+        <button class="modal-close" type="button" id="close-notify-btn" aria-label="Close notifications dialog">[ X ]</button>
       </div>
-      <div class="modal-body" style="text-align: center;">
-        <p style="font-size: 1.5rem; font-family: var(--font-pixel); margin-bottom: 1rem;">SUBSCRIBED SUCCESSFULLY!</p>
-        <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">
-          You will receive one unread story notification per day whenever RetroStories is open or revisited in this browser.
+      <div class="modal-body notify-body">
+        <p class="notify-heading">SUBSCRIBED SUCCESSFULLY!</p>
+        <p class="notify-lead">
+          You will receive one unread story notification per day whenever RetroStories is open or revisited in this browser (note: static web apps do not send background push while closed).
         </p>
-        <div style="border: 2px dashed var(--border-color); padding: 1rem; margin-bottom: 1.5rem; background-color: var(--active-bg);">
-          <p style="font-size: 0.85rem; font-style: italic;">
+        <div class="notify-callout">
+          <p class="notify-callout-text">
             Want to test desktop notifications right now? Click below to preview a story alert.
           </p>
         </div>
-        <button class="pixel-btn" id="test-notify-btn">[ TRIGGER TEST NOTIFICATION ]</button>
+        <button class="pixel-btn" type="button" id="test-notify-btn">[ TRIGGER TEST NOTIFICATION ]</button>
       </div>
     </div>
   </div>
 
   <!-- Sources Overlay Page -->
-  <div class="sources-overlay" id="sources-overlay" role="dialog" aria-modal="true" aria-label="Story Source Directory">
+  <div class="sources-overlay" id="sources-overlay" role="dialog" aria-modal="true" aria-labelledby="sources-modal-heading" aria-hidden="true" inert>
     <div class="sources-content">
-      <h2>STORY SOURCE DIRECTORY</h2>
-      <p style="font-size: 0.95rem; margin-bottom: 1.5rem; opacity: 0.8; font-style: italic; max-width: 650px; margin-left: auto; margin-right: auto; line-height: 1.6;">
+      <div class="sources-sticky-header">
+        <h2 id="sources-modal-heading">STORY SOURCE DIRECTORY</h2>
+        <button class="pixel-btn small sources-top-close-btn" type="button" id="close-sources-top-btn" aria-label="Close source directory">[ CLOSE (ESC) ]</button>
+      </div>
+      <p class="sources-lead">
         Out of respect for authors, translators, compilers, oral traditions, and digital archives, every story in RetroStories is traced to its edition and reuse terms below.
       </p>
 
@@ -441,7 +501,7 @@
         <div class="collection-story-credits" data-collection="Upanishad Stories"></div>
       </div>
 
-      <button class="pixel-btn" id="close-sources-btn" style="margin-top: 2.5rem;">[ CLOSE ]</button>
+      <button class="pixel-btn sources-footer-close" type="button" id="close-sources-btn">[ CLOSE ]</button>
     </div>
   </div>
 
@@ -450,27 +510,15 @@
     <p>RETROSTORIES © 2026 // MINIMALIST E-INK DIGITAL LIBRARY // DESIGNED FOR DISTRACTION-FREE READING</p>
   </footer>
 
-  <!-- Include stories scripts first, then stories index, then core app code -->
-  <script src="stories/osho.js"></script>
-  <script src="stories/zen.js"></script>
-  <script src="stories/jk.js"></script>
-  <script src="stories/sadhguru.js"></script>
-  <script src="stories/aesop.js"></script>
-  <script src="stories/nasruddin.js"></script>
-  <script src="stories/jataka.js"></script>
-  <script src="stories/panchatantra.js"></script>
-  <script src="stories/vikram-betal.js"></script>
-  <script src="stories/sufi.js"></script>
-  <script src="stories/taoist.js"></script>
-  <script src="stories/hasidic.js"></script>
-  <script src="stories/african.js"></script>
-  <script src="stories/japanese.js"></script>
-  <script src="stories/bible-torah.js"></script>
-  <script src="stories/mahabharata.js"></script>
-  <script src="stories/ramayana.js"></script>
-  <script src="stories/upanishad.js"></script>
-  <script src="stories-index.js"></script>
+  <!-- Include lightweight story manifest (full story prose loads lazily per collection) -->
+  <script src="data/stories-manifest.js"></script>
   <script src="story-meta.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/loader.js"></script>
+  <script src="js/modals.js"></script>
+  <script src="js/discovery.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/reader.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

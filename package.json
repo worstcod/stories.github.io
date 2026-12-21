@@ -1,0 +1,15 @@
+{
+  "name": "retrostories-archive",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Zero-runtime-dependency static e-ink short story archive for GitHub Pages with offline PWA support.",
+  "scripts": {
+    "build:data": "node scripts/build-collections.cjs",
+    "build:seo": "node scripts/generate-seo.cjs",
+    "build:rights": "node scripts/analyze-content-rights.cjs",
+    "build": "node scripts/build-collections.cjs && node scripts/generate-seo.cjs && node scripts/analyze-content-rights.cjs",
+    "test:unit": "node --test tests/validate-stories.test.mjs tests/logic-unit.test.mjs tests/seo-and-sw.test.mjs",
+    "test:e2e": "node tests/e2e-edge.test.mjs",
+    "test": "node --test tests/validate-stories.test.mjs tests/logic-unit.test.mjs tests/seo-and-sw.test.mjs"
+  }
+}

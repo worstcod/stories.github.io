@@ -1,52 +1,81 @@
 // RetroStories Service Worker — Offline-First E-Ink Archive
 
-const CACHE_NAME = "retrostories-pwa-v5";
+const CACHE_NAME = "retrostories-pwa-v6";
 
 const NETWORK_FIRST_PATHS = new Set([
   "/",
   "/index.html",
+  "/fonts.css",
   "/style.css",
   "/app.js",
   "/story-meta.js",
-  "/manifest.webmanifest"
+  "/manifest.webmanifest",
+  "/data/stories-manifest.js",
+  "/js/storage.js",
+  "/js/loader.js",
+  "/js/modals.js",
+  "/js/discovery.js",
+  "/js/filters.js",
+  "/js/reader.js"
 ]);
 
 const CORE_ASSETS = [
   "./",
   "./index.html",
+  "./fonts.css",
   "./style.css",
   "./app.js",
-  "./stories-index.js",
   "./story-meta.js",
   "./manifest.webmanifest",
+  "./data/stories-manifest.js",
+  "./js/storage.js",
+  "./js/loader.js",
+  "./js/modals.js",
+  "./js/discovery.js",
+  "./js/filters.js",
+  "./js/reader.js",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
-  "./stories/osho.js",
-  "./stories/zen.js",
-  "./stories/jk.js",
-  "./stories/sadhguru.js",
-  "./stories/aesop.js",
-  "./stories/nasruddin.js",
-  "./stories/jataka.js",
-  "./stories/panchatantra.js",
-  "./stories/vikram-betal.js",
-  "./stories/sufi.js",
-  "./stories/taoist.js",
-  "./stories/hasidic.js",
-  "./stories/african.js",
-  "./stories/japanese.js",
-  "./stories/bible-torah.js",
-  "./stories/mahabharata.js",
-  "./stories/ramayana.js",
-  "./stories/upanishad.js"
+  "./fonts/vt323-normal-400-latin.woff2",
+  "./fonts/courier-prime-normal-400-latin.woff2",
+  "./fonts/courier-prime-normal-700-latin.woff2",
+  "./fonts/courier-prime-italic-400-latin.woff2",
+  "./fonts/eb-garamond-normal-400-800-latin.woff2",
+  "./fonts/eb-garamond-italic-400-800-latin.woff2",
+  "./fonts/inter-normal-400-latin.woff2"
+];
+
+const COLLECTION_DATA_ASSETS = [
+  "./data/collections/osho.json",
+  "./data/collections/zen.json",
+  "./data/collections/jk.json",
+  "./data/collections/sadhguru.json",
+  "./data/collections/aesop.json",
+  "./data/collections/nasruddin.json",
+  "./data/collections/jataka.json",
+  "./data/collections/panchatantra.json",
+  "./data/collections/vikram-betal.json",
+  "./data/collections/sufi.json",
+  "./data/collections/taoist.json",
+  "./data/collections/hasidic.json",
+  "./data/collections/african.json",
+  "./data/collections/japanese.json",
+  "./data/collections/bible-torah.json",
+  "./data/collections/mahabharata.json",
+  "./data/collections/ramayana.json",
+  "./data/collections/upanishad.json"
 ];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then((cache) => cache.addAll(CORE_ASSETS))
+      .then(() => {
+        // Warm offline story JSON archive asynchronously after core app shell is cached
+        return caches.open(CACHE_NAME).then((cache) => cache.addAll(COLLECTION_DATA_ASSETS).catch(() => {}));
+      })
       .then(() => self.skipWaiting())
   );
 });
@@ -80,7 +109,7 @@ function staleWhileRevalidate(event, cacheKeyRequest) {
   const key = cacheKeyRequest || event.request;
   const networkUpdate = fetch(event.request)
     .then((networkRes) => {
-      if (networkRes && (networkRes.ok || networkRes.type === "opaque")) {
+      if (networkRes && networkRes.ok) {
         const clone = networkRes.clone();
         return caches.open(CACHE_NAME)
           .then((cache) => cache.put(key, clone))
@@ -101,19 +130,17 @@ self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
 
   const url = new URL(event.request.url);
-  const isSameOrigin = url.origin === self.location.origin;
-  const isGoogleFonts =
-    url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com";
+  if (url.origin !== self.location.origin) return;
 
-  if (!isSameOrigin && !isGoogleFonts) return;
-
+  const normalizedPath = url.pathname.replace(/^\/stories\.github\.io/, "");
   if (event.request.mode === "navigate") {
-    event.respondWith(networkFirst(event, "./index.html"));
+    // Allow static SEO story pages (/stories/<col>/<slug>/) to serve independently while falling back to cached shell offline
+    const fallbackUrl = normalizedPath.startsWith("/stories/") ? event.request : "./index.html";
+    event.respondWith(networkFirst(event, fallbackUrl));
     return;
   }
 
-  const normalizedPath = url.pathname.replace(/^\/stories\.github\.io/, "");
-  if (isSameOrigin && NETWORK_FIRST_PATHS.has(normalizedPath)) {
+  if (NETWORK_FIRST_PATHS.has(normalizedPath)) {
     event.respondWith(networkFirst(event));
     return;
   }

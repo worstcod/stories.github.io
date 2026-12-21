@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /audit/
+
+Sitemap: https://worstcod.github.io/stories.github.io/sitemap.xml
