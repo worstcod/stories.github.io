@@ -40,10 +40,16 @@ body {
   font-family: var(--font-ui);
   line-height: 1.6;
   min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
   overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 2px solid var(--text-color);
+  outline-offset: 2px;
 }
 
 h1, h2, h3, h4 {
@@ -207,8 +213,16 @@ header.app-header {
   font-family: var(--font-active-reading);
   font-size: 1.4rem;
   line-height: 1.75;
-  white-space: pre-line;
   word-wrap: break-word;
+}
+
+.story-body p {
+  white-space: pre-line;
+  margin-bottom: 1.15em;
+}
+
+.story-body p:last-child {
+  margin-bottom: 0;
 }
 
 .story-placeholder {
@@ -263,6 +277,20 @@ header.app-header {
   background-color: var(--card-bg);
 }
 
+.search-box:focus-visible {
+  outline: 2px solid var(--text-color);
+  outline-offset: 1px;
+}
+
+.search-count {
+  display: block;
+  font-family: var(--font-pixel);
+  font-size: 0.9rem;
+  opacity: 0.72;
+  margin-top: 0.35rem;
+  letter-spacing: 0.04em;
+}
+
 /* Accordion Component */
 .accordion-container {
   flex: 1;
@@ -300,16 +328,13 @@ header.app-header {
 }
 
 .accordion-content {
-  max-height: 0;
-  overflow: hidden;
+  display: none;
   list-style: none;
   background-color: var(--bg-color);
-  transition: max-height 0.2s ease-out;
 }
 
 .accordion-item.active .accordion-content {
-  max-height: 500px; /* high enough to show story lists */
-  overflow-y: auto;
+  display: block;
 }
 
 .accordion-story-link {
@@ -444,6 +469,11 @@ header.app-header {
   background-color: var(--card-bg);
 }
 
+.form-control:focus-visible {
+  outline: 2px solid var(--text-color);
+  outline-offset: 1px;
+}
+
 textarea.form-control {
   resize: vertical;
   min-height: 120px;
@@ -541,7 +571,9 @@ footer.app-footer {
 
   .reading-panel {
     padding: 1.5rem 1rem;
-    height: calc(100vh - 220px);
+    flex: 1;
+    height: auto;
+    min-height: 0;
   }
   
   .story-meta h2 {
@@ -819,4 +851,46 @@ footer.app-footer {
   color: inherit;
   text-decoration: underline;
   word-break: break-word;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .header-controls,
+  .categories-bar,
+  .random-action-bar,
+  .sidebar,
+  .mobile-sidebar-toggle,
+  .story-navigation,
+  .toast-msg,
+  .modal-overlay,
+  .sources-overlay,
+  footer.app-footer {
+    display: none !important;
+  }
+  header.app-header {
+    border-bottom: 1px solid #000000;
+    padding: 0 0 0.5rem 0;
+  }
+  .reading-panel {
+    padding: 1rem 0 !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+  .reading-content-wrapper {
+    max-width: none;
+  }
+  .story-body {
+    font-size: 12pt;
+    line-height: 1.6;
+  }
 }

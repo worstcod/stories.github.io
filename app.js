@@ -31,16 +31,29 @@ document.addEventListener("DOMContentLoaded", () => {
   initSubmissionForm();
   initNotifications();
   initSwipeGestures();
+  initKeyboardShortcuts();
   initSourcesOverlay();
   
   // Set initial layout
   renderAccordionIndex();
   
-  // Load default story or show placeholder
+  // Sync with browser back/forward history
+  window.addEventListener("popstate", () => {
+    const id = new URLSearchParams(window.location.search).get("story");
+    if (id && STORIES_INDEX.some(s => s.id === id)) {
+      loadStory(id, { skipHistory: true });
+    }
+  });
+
+  // Load story from URL -> last-read story -> first story in archive
   const urlParams = new URLSearchParams(window.location.search);
   const storyIdFromUrl = urlParams.get("story");
+  let lastSavedId = null;
+  try { lastSavedId = localStorage.getItem("retro_last_story"); } catch (e) {}
   if (storyIdFromUrl && STORIES_INDEX.some(s => s.id === storyIdFromUrl)) {
-    loadStory(storyIdFromUrl);
+    loadStory(storyIdFromUrl, { skipHistory: true });
+  } else if (lastSavedId && STORIES_INDEX.some(s => s.id === lastSavedId)) {
+    loadStory(lastSavedId);
   } else if (STORIES_INDEX.length > 0) {
     // Load first story in list
     loadStory(STORIES_INDEX[0].id);
@@ -158,24 +171,36 @@ function initSidebar() {
   const sidebar = document.getElementById("sidebar");
   let debounceTimer;
   
-  // Search box input with debounce
+  // Search box input with debounce & Escape-to-clear
   searchBox.addEventListener("input", (e) => {
     clearTimeout(debounceTimer);
     debounceTimer = setTimeout(() => {
       state.searchQuery = e.target.value.toLowerCase();
       renderAccordionIndex();
-    }, 300);
+    }, 250);
+  });
+  searchBox.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && searchBox.value) {
+      e.stopPropagation();
+      searchBox.value = "";
+      state.searchQuery = "";
+      renderAccordionIndex();
+    }
   });
 
   // Mobile drawer toggle
   sidebarToggle.addEventListener("click", () => {
     sidebar.classList.toggle("mobile-open");
-    if (sidebar.classList.contains("mobile-open")) {
-      sidebarToggle.textContent = "[ CLOSE INDEX ]";
-    } else {
-      sidebarToggle.textContent = "[ OPEN INDEX ]";
-    }
+    const isOpen = sidebar.classList.contains("mobile-open");
+    sidebarToggle.textContent = isOpen ? "[ CLOSE INDEX ]" : "[ OPEN INDEX ]";
+    sidebarToggle.setAttribute("aria-expanded", String(isOpen));
   });
+}
+
+function formatReadTime(wordCount, compact = false) {
+  if (wordCount < 150) return compact ? "< 1m" : "< 1 min read";
+  const mins = Math.max(1, Math.ceil(wordCount / 200));
+  return compact ? `${mins}m` : `${mins} min read`;
 }
 
 // Helper to filter stories by search query & category
@@ -205,6 +230,12 @@ function renderAccordionIndex() {
   container.innerHTML = "";
   
   const filteredStories = getFilteredStories();
+  const countEl = document.getElementById("search-count");
+  if (countEl) {
+    countEl.textContent = state.searchQuery.length > 0 || state.activeCategory !== "all"
+      ? `${filteredStories.length} ${filteredStories.length === 1 ? "STORY" : "STORIES"} SHOWN`
+      : "";
+  }
   
   // Group stories by author
   const authorGroups = {};
@@ -226,22 +257,28 @@ function renderAccordionIndex() {
     const authorStories = authorGroups[author];
     const itemDiv = document.createElement("div");
     itemDiv.className = "accordion-item";
+    itemDiv.dataset.author = author;
     
     // Check if search query is active to auto-expand
     const isSearching = state.searchQuery.length > 0;
-    const isExpanded = isSearching || state.expandedAuthors[author];
+    const isExpanded = Boolean(isSearching || state.expandedAuthors[author]);
     
     if (isExpanded) {
       itemDiv.classList.add("active");
     }
     
-    // Header
+    // Header (pure DOM + textContent: XSS-safe & zero innerHTML parsing cost)
     const headerBtn = document.createElement("button");
     headerBtn.className = "accordion-header";
-    headerBtn.innerHTML = `
-      <span>${author.toUpperCase()} (${authorStories.length})</span>
-      <span class="accordion-icon">${isExpanded ? "−" : "+"}</span>
-    `;
+    headerBtn.type = "button";
+    headerBtn.setAttribute("aria-expanded", String(isExpanded));
+    const hdrTitleSpan = document.createElement("span");
+    hdrTitleSpan.textContent = `${author.toUpperCase()} (${authorStories.length})`;
+    const hdrIconSpan = document.createElement("span");
+    hdrIconSpan.className = "accordion-icon";
+    hdrIconSpan.textContent = isExpanded ? "−" : "+";
+    headerBtn.appendChild(hdrTitleSpan);
+    headerBtn.appendChild(hdrIconSpan);
     
     // Content story list
     const contentUl = document.createElement("ul");
@@ -252,16 +289,27 @@ function renderAccordionIndex() {
       const isActive = story.id === state.activeStoryId;
       
       const wordCount = story.content.trim().split(/\s+/).filter(Boolean).length;
-      const readTime = Math.max(1, Math.ceil(wordCount / 200));
+      const readTime = formatReadTime(wordCount, true);
 
       const li = document.createElement("li");
       li.className = `accordion-story-link ${isActive ? "active" : ""}`;
-      li.innerHTML = `
-        <span>${story.title}<span class="sidebar-read-time">(${readTime}m)</span></span>
-        <span class="story-read-mark">${isRead ? "✓" : ""}</span>
-      `;
+      li.dataset.storyId = story.id;
+      li.setAttribute("data-story-id", story.id);
+      li.setAttribute("tabindex", "0");
+      li.setAttribute("role", "button");
+      const liLeft = document.createElement("span");
+      liLeft.textContent = story.title;
+      const rtSpan = document.createElement("span");
+      rtSpan.className = "sidebar-read-time";
+      rtSpan.textContent = `(${readTime})`;
+      liLeft.appendChild(rtSpan);
+      const markSpan = document.createElement("span");
+      markSpan.className = "story-read-mark";
+      markSpan.textContent = isRead ? "✓" : "";
+      li.appendChild(liLeft);
+      li.appendChild(markSpan);
       
-      li.addEventListener("click", () => {
+      const openFromSidebar = () => {
         loadStory(story.id);
         
         // Mobile auto-close drawer
@@ -270,6 +318,14 @@ function renderAccordionIndex() {
         if (sidebar.classList.contains("mobile-open")) {
           sidebar.classList.remove("mobile-open");
           sidebarToggle.textContent = "[ OPEN INDEX ]";
+          sidebarToggle.setAttribute("aria-expanded", "false");
+        }
+      };
+      li.addEventListener("click", openFromSidebar);
+      li.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openFromSidebar();
         }
       });
       
@@ -280,12 +336,40 @@ function renderAccordionIndex() {
     headerBtn.addEventListener("click", () => {
       const isOpen = itemDiv.classList.toggle("active");
       state.expandedAuthors[author] = isOpen;
+      headerBtn.setAttribute("aria-expanded", String(isOpen));
       headerBtn.querySelector(".accordion-icon").textContent = isOpen ? "−" : "+";
     });
     
     itemDiv.appendChild(headerBtn);
     itemDiv.appendChild(contentUl);
     container.appendChild(itemDiv);
+  });
+}
+
+// Fast O(N_li) in-place update on story change without rebuilding all 1,055 nodes
+function updateSidebarActiveState(storyId, authorName) {
+  const container = document.getElementById("accordion-list");
+  if (!container) return;
+  container.querySelectorAll(".accordion-story-link").forEach(li => {
+    const id = li.getAttribute("data-story-id") || li.dataset.storyId;
+    if (id === storyId) {
+      li.classList.add("active");
+      const mark = li.querySelector(".story-read-mark");
+      if (mark) mark.textContent = "✓";
+    } else {
+      li.classList.remove("active");
+    }
+  });
+  container.querySelectorAll(".accordion-item").forEach(item => {
+    const hdr = item.querySelector(".accordion-header");
+    if ((item.dataset.author === authorName || (hdr && hdr.textContent.toUpperCase().includes(authorName.toUpperCase() + " ("))) && !item.classList.contains("active")) {
+      item.classList.add("active");
+      if (hdr) {
+        hdr.setAttribute("aria-expanded", "true");
+        const ico = hdr.querySelector(".accordion-icon");
+        if (ico) ico.textContent = "−";
+      }
+    }
   });
 }
 
@@ -315,7 +399,7 @@ function formatSourceBookLink(source) {
   return safeUrl ? `<a href="${safeUrl}" target="_blank" rel="noopener noreferrer">${book}</a>` : book;
 }
 
-function loadStory(storyId) {
+function loadStory(storyId, options = {}) {
   state.activeStoryId = storyId;
 
   // Retrieve story directly from preloaded STORIES_INDEX array (NO FETCH / CORS errors!)
@@ -325,8 +409,17 @@ function loadStory(storyId) {
     return;
   }
 
+  try {
+    localStorage.setItem("retro_last_story", storyId);
+    if (!options.skipHistory && window.history && typeof window.history.replaceState === "function" && window.location && window.location.protocol !== "file:") {
+      const url = new URL(window.location.href);
+      url.searchParams.set("story", storyId);
+      window.history.replaceState({ storyId }, "", url.toString());
+    }
+  } catch (e) {}
+
   const wordCount = storyObj.content.trim().split(/\s+/).filter(Boolean).length;
-  const readTime = Math.max(1, Math.ceil(wordCount / 200));
+  const readTimeLabel = formatReadTime(wordCount, false);
 
   let sourceHtml = "";
   if (storyObj.source && storyObj.source.book) {
@@ -348,7 +441,7 @@ function loadStory(storyId) {
         <div class="story-details">
           <span>By: ${escapeHtml(storyObj.author)}</span>
           <span>•</span>
-          <span>🕒 ${readTime} min read</span>
+          <span>${readTimeLabel}</span>
           <span>•</span>
           <span>${wordCount} words</span>
         </div>
@@ -365,8 +458,18 @@ function loadStory(storyId) {
     </div>
   `;
 
-  // Render the preloaded story content instantly
-  document.getElementById("story-text-body").textContent = storyObj.content;
+  // Render paragraphs safely inside #story-text-body
+  const bodyEl = document.getElementById("story-text-body");
+  const paragraphs = storyObj.content.trim().split(/\n\s*\n/).filter(Boolean);
+  if (paragraphs.length > 0 && typeof document.createElement === "function") {
+    paragraphs.forEach(p => {
+      const pEl = document.createElement("p");
+      pEl.textContent = p.trim();
+      bodyEl.appendChild(pEl);
+    });
+  } else {
+    bodyEl.textContent = storyObj.content;
+  }
   
   // Bind navigation and share buttons
   const prevBtn = document.getElementById("prev-story-btn");
@@ -420,11 +523,9 @@ function loadStory(storyId) {
   // Auto-scroll pane to top
   pane.scrollTop = 0;
 
-  // Keep accordion parent expanded for loaded story
+  // Keep accordion parent expanded & highlight in-place without destroying 1,055 nodes
   state.expandedAuthors[storyObj.author] = true;
-
-  // Re-render sidebar to update active item highlights and read checkmarks
-  renderAccordionIndex();
+  updateSidebarActiveState(storyId, storyObj.author);
 }
 
 function markStoryAsRead(storyId) {
@@ -567,7 +668,7 @@ function initSubmissionForm() {
       // Prefill and open GitHub Issue url
       const issueTitle = encodeURIComponent(`New Story: ${title} by ${finalAuthor}`);
       const issueBody = encodeURIComponent(
-        `### New Story Submission\n\n- **Title**: ${title}\n- **Author**: ${finalAuthor}\n- **Category**: ${autoCategory}\n- **Story ID**: ${storyId}\n\n#### Story Text\n\`\`\`text\n${content}\n\`\`\`\n\n#### Config Entry (Paste into stories/${filename})\n\`\`\`javascript\n{\n  id: "${storyId}",\n  title: "${title}",\n  author: "${finalAuthor}",\n  category: "${autoCategory}",\n  content: \`[Paste Text Here]\`\n},\n\`\`\``
+        `### New Story Submission\n\n- **Title**: ${title}\n- **Author**: ${finalAuthor}\n- **Category**: ${autoCategory}\n- **Story ID**: ${storyId}\n\n#### Story Text\n\`\`\`text\n${content}\n\`\`\`\n\n#### Config Entry (Paste into stories/${filename})\n\`\`\`javascript\n${formattedCode}\n\`\`\``
       );
       
       const githubUrl = `https://github.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repo}/issues/new?title=${issueTitle}&body=${issueBody}`;
@@ -652,7 +753,16 @@ function initSubmissionForm() {
   });
 }
 
-// --- Push Notifications Simulation ---
+// --- Push Notifications (Daily Check + Manual Trigger) ---
+function checkDailyStoryNotification() {
+  if (!("Notification" in window) || Notification.permission !== "granted") return;
+  if (localStorage.getItem("retro_notify_enabled") !== "true") return;
+  const today = new Date().toISOString().slice(0, 10);
+  if (localStorage.getItem("retro_last_daily_date") === today) return;
+  localStorage.setItem("retro_last_daily_date", today);
+  triggerSimulatedNotification(true);
+}
+
 function initNotifications() {
   const notifyBtn = document.getElementById("subscribe-notify-btn");
   const modal = document.getElementById("notify-modal");
@@ -666,18 +776,26 @@ function initNotifications() {
     }
     
     if (Notification.permission === "granted") {
+      localStorage.setItem("retro_notify_enabled", "true");
       modal.classList.add("active");
     } else if (Notification.permission !== "denied") {
       Notification.requestPermission().then(permission => {
         if (permission === "granted") {
+          localStorage.setItem("retro_notify_enabled", "true");
           modal.classList.add("active");
           showToast("Subscribed to Daily Story Notifications!");
+          checkDailyStoryNotification();
         }
       });
     } else {
       alert("Notification access is blocked. Please enable it in browser settings.");
     }
   });
+
+  if (localStorage.getItem("retro_notify_enabled") === "true") {
+    checkDailyStoryNotification();
+    setInterval(checkDailyStoryNotification, 3600000);
+  }
 
   closeBtn.addEventListener("click", () => {
     modal.classList.remove("active");
@@ -695,11 +813,12 @@ function initNotifications() {
   });
 }
 
-function triggerSimulatedNotification() {
+function triggerSimulatedNotification(silent = false) {
   if (Notification.permission !== "granted") return;
-  
-  // Pick a random story
-  const randomStory = STORIES_INDEX[Math.floor(Math.random() * STORIES_INDEX.length)];
+
+  const pool = STORIES_INDEX.filter(s => !state.readStories.includes(s.id));
+  const candidates = pool.length > 0 ? pool : STORIES_INDEX;
+  const randomStory = candidates[Math.floor(Math.random() * candidates.length)];
   
   const options = {
     body: `Daily Story: "${randomStory.title}" by ${randomStory.author}. Click to open and read!`,
@@ -707,7 +826,7 @@ function triggerSimulatedNotification() {
     requireInteraction: true
   };
   
-  const notification = new Notification("📜 RetroStories Daily Story", options);
+  const notification = new Notification("RetroStories Daily Story", options);
   
   notification.onclick = function(event) {
     event.preventDefault();
@@ -716,7 +835,59 @@ function triggerSimulatedNotification() {
     notification.close();
   };
 
-  showToast("Simulated notification sent!");
+  if (!silent) {
+    showToast("Notification sent!");
+  }
+}
+
+// --- Keyboard Shortcuts (Esc for Modals/Overlay, Arrow Left/Right for Stories) ---
+function initKeyboardShortcuts() {
+  document.addEventListener("keydown", (e) => {
+    const submitModal = document.getElementById("submit-modal");
+    const notifyModal = document.getElementById("notify-modal");
+    const sourcesOverlay = document.getElementById("sources-overlay");
+    const sidebar = document.getElementById("sidebar");
+    const sidebarToggle = document.getElementById("mobile-sidebar-toggle");
+
+    if (e.key === "Escape") {
+      if (submitModal && submitModal.classList.contains("active")) {
+        submitModal.classList.remove("active");
+        return;
+      }
+      if (notifyModal && notifyModal.classList.contains("active")) {
+        notifyModal.classList.remove("active");
+        return;
+      }
+      if (sourcesOverlay && sourcesOverlay.classList.contains("active")) {
+        sourcesOverlay.classList.remove("active");
+        return;
+      }
+      if (sidebar && sidebar.classList.contains("mobile-open")) {
+        sidebar.classList.remove("mobile-open");
+        if (sidebarToggle) {
+          sidebarToggle.textContent = "[ OPEN INDEX ]";
+          sidebarToggle.setAttribute("aria-expanded", "false");
+        }
+        return;
+      }
+    }
+
+    const activeTag = document.activeElement ? document.activeElement.tagName : "";
+    if (["INPUT", "TEXTAREA", "SELECT"].includes(activeTag)) return;
+    if ((submitModal && submitModal.classList.contains("active")) ||
+        (notifyModal && notifyModal.classList.contains("active")) ||
+        (sourcesOverlay && sourcesOverlay.classList.contains("active"))) {
+      return;
+    }
+
+    if (e.key === "ArrowLeft") {
+      const prevBtn = document.getElementById("prev-story-btn");
+      if (prevBtn && prevBtn.style.display !== "none") prevBtn.click();
+    } else if (e.key === "ArrowRight") {
+      const nextBtn = document.getElementById("next-story-btn");
+      if (nextBtn && nextBtn.style.display !== "none") nextBtn.click();
+    }
+  });
 }
 
 // --- Helper UI Utilities ---

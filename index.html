@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A simple pixelated, e-ink monochrome stories archive featuring Osho, Zen, Sadhguru, Aesop, and J. Krishnamurti. Designed to be extremely easy on the eyes.">
+  <meta name="theme-color" content="#faf8f5">
+  <meta name="description" content="RetroStories: a calm monochrome e-ink archive of 1,055 timeless short stories spanning Zen, Osho, Sadhguru, Aesop, Mulla Nasruddin, Jataka, Panchatantra, Sufi, Taoist, African, Japanese, Hasidic, Bible & Torah, Mahabharata, Ramayana, and Upanishad traditions.">
+  <meta property="og:title" content="RetroStories | An E-Ink Archive of Timeless Short Stories">
+  <meta property="og:description" content="Read 1,055 curated short stories and wisdom tales across 18 spiritual and world folklore traditions in a distraction-free e-ink reader.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Crect x='5' y='6' width='22' height='20' fill='%23faf8f5'/%3E%3Cline x1='16' y1='6' x2='16' y2='26' stroke='%231a1a1a' stroke-width='2'/%3E%3Cline x1='8' y1='11' x2='14' y2='11' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Cline x1='8' y1='15' x2='14' y2='15' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Cline x1='18' y1='11' x2='24' y2='11' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Cline x1='18' y1='15' x2='24' y2='15' stroke='%231a1a1a' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <title>RetroStories | An E-Ink Story Archive</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -53,7 +60,8 @@
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-header">
         <h2>STORY INDEX</h2>
-        <input type="text" id="search-box" class="search-box" placeholder="Search title or text...">
+        <input type="text" id="search-box" class="search-box" aria-label="Search story titles or text" placeholder="Search title or text...">
+        <span id="search-count" class="search-count" aria-live="polite"></span>
       </div>
       
       <!-- Accordion list of Authors -->
@@ -65,14 +73,14 @@
   </main>
 
   <!-- Mobile Sidebar Floating Toggle -->
-  <button id="mobile-sidebar-toggle" class="pixel-btn mobile-sidebar-toggle">[ OPEN INDEX ]</button>
+  <button id="mobile-sidebar-toggle" class="pixel-btn mobile-sidebar-toggle" aria-expanded="false" aria-controls="sidebar">[ OPEN INDEX ]</button>
 
   <!-- Submit Story Modal Dialog -->
-  <div class="modal-overlay" id="submit-modal">
+  <div class="modal-overlay" id="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-heading">
     <div class="modal-box">
       <div class="modal-header">
-        <h2>SUBMIT STORY</h2>
-        <button class="modal-close" id="close-submit-btn">X</button>
+        <h2 id="submit-modal-heading">SUBMIT STORY</h2>
+        <button class="modal-close" id="close-submit-btn" aria-label="Close submission dialog">X</button>
       </div>
       <div class="modal-body">
         <p style="font-size: 0.85rem; margin-bottom: 1rem; opacity: 0.8; font-style: italic;">
@@ -128,20 +136,20 @@
   </div>
 
   <!-- Notification Success Modal -->
-  <div class="modal-overlay" id="notify-modal">
+  <div class="modal-overlay" id="notify-modal" role="dialog" aria-modal="true" aria-labelledby="notify-modal-heading">
     <div class="modal-box">
       <div class="modal-header">
-        <h2>DAILY STORIES</h2>
-        <button class="modal-close" id="close-notify-btn">X</button>
+        <h2 id="notify-modal-heading">DAILY STORIES</h2>
+        <button class="modal-close" id="close-notify-btn" aria-label="Close notifications dialog">X</button>
       </div>
       <div class="modal-body" style="text-align: center;">
         <p style="font-size: 1.5rem; font-family: var(--font-pixel); margin-bottom: 1rem;">SUBSCRIBED SUCCESSFULLY!</p>
         <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">
-          You will now receive a daily wisdom story notification on your device. Keep this browser tab open to stay connected.
+          You will receive one unread story notification per day whenever RetroStories is open or revisited in this browser.
         </p>
         <div style="border: 2px dashed var(--border-color); padding: 1rem; margin-bottom: 1.5rem; background-color: var(--active-bg);">
           <p style="font-size: 0.85rem; font-style: italic;">
-            Want to test if notifications are working correctly on your system? Click the button below to trigger an immediate test notification.
+            Want to test desktop notifications right now? Click below to preview a story alert.
           </p>
         </div>
         <button class="pixel-btn" id="test-notify-btn">[ TRIGGER TEST NOTIFICATION ]</button>
@@ -150,7 +158,7 @@
   </div>
 
   <!-- Sources Overlay Page -->
-  <div class="sources-overlay" id="sources-overlay">
+  <div class="sources-overlay" id="sources-overlay" role="dialog" aria-modal="true" aria-label="Story Source Directory">
     <div class="sources-content">
       <h2>STORY SOURCE DIRECTORY</h2>
       <p style="font-size: 0.95rem; margin-bottom: 1.5rem; opacity: 0.8; font-style: italic; max-width: 650px; margin-left: auto; margin-right: auto; line-height: 1.6;">
