@@ -1,6 +1,6 @@
 // RetroStories Service Worker — Offline-First E-Ink Archive
 
-const CACHE_NAME = "retrostories-pwa-v2";
+const CACHE_NAME = "retrostories-pwa-v3";
 
 const CORE_ASSETS = [
   "./",

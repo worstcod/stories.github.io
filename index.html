@@ -82,14 +82,17 @@
   <div class="random-action-bar">
     <div class="random-actions-left">
       <button class="pixel-btn" type="button" id="random-story-btn">[ READ RANDOM STORY ]</button>
-      <button class="pixel-btn small" type="button" id="surprise-me-btn" title="Pick a meaningful unread story from highlighted wisdom tales">[ SURPRISE ME ]</button>
+      <button class="pixel-btn small" type="button" id="surprise-me-btn" title="Pick a meaningful unread story avoiding recent picks">[ SURPRISE ME ]</button>
+      <button class="pixel-btn small" type="button" id="daily-wisdom-btn" title="Open today's deterministic Wisdom of the Day">[ WISDOM OF THE DAY ]</button>
+      <button class="pixel-btn small" type="button" id="balanced-toggle-btn" aria-pressed="true" title="Balance random picks evenly across eligible traditions">[ BALANCE: ON ]</button>
     </div>
     <div class="discovery-pills" id="discovery-pills" aria-label="Discovery views">
       <button class="cat-tab active" type="button" data-view="all" aria-pressed="true">ALL STORIES</button>
-      <button class="cat-tab" type="button" data-view="popular" aria-pressed="false">MOST POPULAR</button>
+      <button class="cat-tab" type="button" data-view="featured" aria-pressed="false">FEATURED STORIES</button>
       <button class="cat-tab" type="button" data-view="recent" aria-pressed="false">RECENTLY ADDED</button>
       <button class="cat-tab" type="button" data-view="picks" aria-pressed="false">EDITOR'S PICKS</button>
       <button class="cat-tab" type="button" data-view="unread" aria-pressed="false">UNREAD</button>
+      <button class="cat-tab" type="button" data-view="read-history" aria-pressed="false">RECENTLY READ</button>
     </div>
   </div>
 
@@ -107,7 +110,15 @@
       <div class="sidebar-header">
         <h2>STORY INDEX</h2>
         <input type="text" id="search-box" class="search-box" aria-label="Search story titles or text" placeholder="Search title or text...">
-        <span id="search-count" class="search-count" aria-live="polite"></span>
+        <div class="sidebar-stats-row">
+          <span id="search-count" class="search-count" aria-live="polite"></span>
+          <span id="history-count" class="search-count"></span>
+        </div>
+        <div class="history-actions-row" id="history-actions-row" hidden>
+          <button class="pixel-btn small" type="button" id="clear-history-btn">[ CLEAR HISTORY ]</button>
+          <button class="pixel-btn small" type="button" id="confirm-clear-history-btn" hidden>[ CONFIRM CLEAR? ]</button>
+          <button class="pixel-btn small" type="button" id="cancel-clear-history-btn" hidden>[ CANCEL ]</button>
+        </div>
       </div>
       
       <!-- Accordion list of Authors -->

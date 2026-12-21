@@ -10,8 +10,46 @@ const GITHUB_CONFIG = {
 // (Go to https://web3forms.com/ to get a free Access Key for your email address)
 const WEB3FORMS_ACCESS_KEY = "67175eb2-6218-4080-94db-64f039419675";
 
+// Storage Keys (Versioned for safe upgrades & corrupted-storage resilience)
+const STORAGE_KEYS = {
+  THEME: "retro_theme",
+  FONT: "retro_font",
+  READING_HISTORY: "retro_reading_history_v2",
+  LEGACY_READ: "retro_read_stories",
+  RECENT_DISPLAYED: "retro_recent_displayed_v2",
+  BALANCED_RANDOM: "retro_balanced_random_v2",
+  NOTIFY_ENABLED: "retro_notify_enabled",
+  LAST_DAILY_NOTIFY: "retro_last_daily_date"
+};
+const MAX_RECENT_DISPLAYED = 5;
+
+function safeStorageGet(key) {
+  try {
+    return typeof localStorage !== "undefined" ? localStorage.getItem(key) : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function safeStorageSet(key, value) {
+  try {
+    if (typeof localStorage !== "undefined") {
+      localStorage.setItem(key, String(value));
+    }
+  } catch (e) {}
+}
+
+function safeStorageRemove(key) {
+  try {
+    if (typeof localStorage !== "undefined") {
+      localStorage.removeItem(key);
+    }
+  } catch (e) {}
+}
+
 // State Management
 let STORY_META = {};
+let activeReadTimer = null;
 
 let state = {
   activeStoryId: null,
@@ -24,11 +62,14 @@ let state = {
   activeThemes: [],
   activeMoods: [],
   activeAuthorTypes: [],
-  activeViews: [], // "popular", "recent", "picks"
+  activeViews: [], // "featured", "recent", "picks", "read-history"
   unreadOnly: false,
+  balancedRandom: true,
   fullscreen: false,
   searchQuery: "",
-  readStories: [],
+  readingHistory: {}, // { [storyId]: { readAt, method } }
+  readStories: [],    // Synchronized array of read IDs
+  recentStoryIds: [], // Last 5 displayed random/discovery IDs
   theme: "light", // "light", "inverted"
   fontStyle: "serif", // "serif", "sans", "mono"
   expandedAuthors: {} // Tracks which accordions are open
@@ -47,6 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initCategoryTabs();
   initFiltersDrawer();
   initDiscoveryBar();
+  initHistoryControls();
   initFullscreenMode();
   initSidebar();
   initSubmissionForm();
@@ -58,6 +100,7 @@ document.addEventListener("DOMContentLoaded", () => {
   
   // Set initial layout
   syncFilterUI();
+  updateHistoryUI();
   renderAccordionIndex();
   
   // Sync with browser back/forward history
@@ -65,39 +108,100 @@ document.addEventListener("DOMContentLoaded", () => {
     const id = new URLSearchParams(window.location.search).get("story");
     if (id && STORIES_INDEX.some(s => s.id === id)) {
       loadStory(id, { skipHistory: true });
+    } else {
+      const daily = getDailyWisdomStory();
+      if (daily) {
+        loadStory(daily.id, { skipHistory: true, autoPreview: true });
+      }
     }
   });
 
-  // Load story from URL -> last-read story -> first story in archive
+  // Load explicit ?story= deep link, otherwise deterministic Wisdom of the Day (never hardcoded Osho!)
   const urlParams = new URLSearchParams(window.location.search);
   const storyIdFromUrl = urlParams.get("story");
-  let lastSavedId = null;
-  try { lastSavedId = localStorage.getItem("retro_last_story"); } catch (e) {}
   if (storyIdFromUrl && STORIES_INDEX.some(s => s.id === storyIdFromUrl)) {
     loadStory(storyIdFromUrl, { skipHistory: true });
-  } else if (lastSavedId && STORIES_INDEX.some(s => s.id === lastSavedId)) {
-    loadStory(lastSavedId);
-  } else if (STORIES_INDEX.length > 0) {
-    // Load first story in list
-    loadStory(STORIES_INDEX[0].id);
   } else {
-    showPlaceholder();
+    const daily = getDailyWisdomStory();
+    if (daily) {
+      loadStory(daily.id, { skipHistory: true, autoPreview: true });
+    } else {
+      showPlaceholder();
+    }
   }
 });
 
-// --- Theme & Font Settings ---
+// --- Theme, Font & Resilient Reading History Persistence ---
+function isStoryRead(storyId) {
+  return Boolean(storyId && Object.prototype.hasOwnProperty.call(state.readingHistory, storyId));
+}
+
+function syncReadStoriesArray() {
+  state.readStories = Object.keys(state.readingHistory);
+}
+
 function loadStateFromLocalStorage() {
-  if (localStorage.getItem("retro_theme")) {
-    state.theme = localStorage.getItem("retro_theme");
+  const savedTheme = safeStorageGet(STORAGE_KEYS.THEME);
+  if (savedTheme === "light" || savedTheme === "inverted") {
+    state.theme = savedTheme;
   }
-  if (localStorage.getItem("retro_font")) {
-    state.fontStyle = localStorage.getItem("retro_font");
+  const savedFont = safeStorageGet(STORAGE_KEYS.FONT);
+  if (savedFont === "serif" || savedFont === "sans" || savedFont === "mono") {
+    state.fontStyle = savedFont;
   }
-  if (localStorage.getItem("retro_read_stories")) {
+  const savedBalanced = safeStorageGet(STORAGE_KEYS.BALANCED_RANDOM);
+  state.balancedRandom = savedBalanced !== "false";
+
+  let historyMap = {};
+  const rawHistory = safeStorageGet(STORAGE_KEYS.READING_HISTORY);
+  if (rawHistory) {
     try {
-      state.readStories = JSON.parse(localStorage.getItem("retro_read_stories"));
+      const parsed = JSON.parse(rawHistory);
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        Object.keys(parsed).forEach(id => {
+          const entry = parsed[id];
+          if (typeof id === "string" && id.trim() && entry && typeof entry === "object") {
+            historyMap[id] = {
+              readAt: typeof entry.readAt === "string" ? entry.readAt : new Date().toISOString(),
+              method: typeof entry.method === "string" ? entry.method : "manual"
+            };
+          }
+        });
+      }
     } catch (e) {
-      state.readStories = [];
+      historyMap = {};
+    }
+  } else {
+    const rawLegacy = safeStorageGet(STORAGE_KEYS.LEGACY_READ);
+    if (rawLegacy) {
+      try {
+        const legacyArr = JSON.parse(rawLegacy);
+        if (Array.isArray(legacyArr)) {
+          const now = new Date().toISOString();
+          legacyArr.forEach(id => {
+            if (typeof id === "string" && id.trim()) {
+              historyMap[id] = { readAt: now, method: "migrated" };
+            }
+          });
+          safeStorageSet(STORAGE_KEYS.READING_HISTORY, JSON.stringify(historyMap));
+        }
+      } catch (e) {}
+    }
+  }
+  state.readingHistory = historyMap;
+  syncReadStoriesArray();
+
+  const rawRecent = safeStorageGet(STORAGE_KEYS.RECENT_DISPLAYED);
+  if (rawRecent) {
+    try {
+      const arr = JSON.parse(rawRecent);
+      if (Array.isArray(arr)) {
+        state.recentStoryIds = arr
+          .filter(id => typeof id === "string" && id.trim())
+          .slice(-MAX_RECENT_DISPLAYED);
+      }
+    } catch (e) {
+      state.recentStoryIds = [];
     }
   }
 }
@@ -140,7 +244,7 @@ function initThemeAndFont() {
       themeToggle.textContent = "[ DARK MODE ]";
       updateThemeColorMeta(false);
     }
-    localStorage.setItem("retro_theme", state.theme);
+    safeStorageSet(STORAGE_KEYS.THEME, state.theme);
     showToast(`Theme set to ${state.theme} contrast`);
   });
 }
@@ -159,7 +263,7 @@ function initFontCycle() {
     state.fontStyle = fonts[nextIdx];
     cycleBtn.textContent = `[ ${state.fontStyle.toUpperCase()} ]`;
     updateActiveFont();
-    localStorage.setItem("retro_font", state.fontStyle);
+    safeStorageSet(STORAGE_KEYS.FONT, state.fontStyle);
     showToast(`Font switched to ${state.fontStyle}`);
   });
 }
@@ -256,6 +360,13 @@ function syncFilterUI() {
     const prefix = isOpen ? "- FILTERS" : "+ FILTERS";
     toggleBtn.textContent = count > 0 ? `[ ${prefix} (${count}) ]` : `[ ${prefix} ]`;
     toggleBtn.setAttribute("aria-expanded", String(isOpen));
+  }
+
+  const balBtn = document.getElementById("balanced-toggle-btn");
+  if (balBtn) {
+    balBtn.classList.toggle("active", state.balancedRandom);
+    balBtn.setAttribute("aria-pressed", String(state.balancedRandom));
+    balBtn.textContent = state.balancedRandom ? "[ BALANCE: ON ]" : "[ BALANCE: OFF ]";
   }
 
   const clearBtn = document.getElementById("clear-filters-btn");
@@ -416,10 +527,12 @@ function initFiltersDrawer() {
   });
 }
 
-// --- Discovery Views & Random / Surprise Actions ---
+// --- Discovery Views, Balanced Mode & Daily Wisdom ---
 function initDiscoveryBar() {
   const randomBtn = document.getElementById("random-story-btn");
   const surpriseBtn = document.getElementById("surprise-me-btn");
+  const dailyBtn = document.getElementById("daily-wisdom-btn");
+  const balancedBtn = document.getElementById("balanced-toggle-btn");
   const viewButtons = document.querySelectorAll("#discovery-pills [data-view]");
 
   if (randomBtn) {
@@ -431,6 +544,25 @@ function initDiscoveryBar() {
   if (surpriseBtn) {
     surpriseBtn.addEventListener("click", () => {
       surpriseMeStory();
+    });
+  }
+
+  if (dailyBtn) {
+    dailyBtn.addEventListener("click", () => {
+      const daily = getDailyWisdomStory();
+      if (daily) {
+        loadStory(daily.id);
+        showToast(`Wisdom of the Day: ${daily.title}`);
+      }
+    });
+  }
+
+  if (balancedBtn) {
+    balancedBtn.addEventListener("click", () => {
+      state.balancedRandom = !state.balancedRandom;
+      safeStorageSet(STORAGE_KEYS.BALANCED_RANDOM, String(state.balancedRandom));
+      syncFilterUI();
+      showToast(state.balancedRandom ? "Balanced tradition discovery enabled" : "Uniform archive random enabled");
     });
   }
 
@@ -447,6 +579,32 @@ function initDiscoveryBar() {
       }
       applyFiltersAndRefresh();
     });
+  });
+}
+
+function initHistoryControls() {
+  const clearBtn = document.getElementById("clear-history-btn");
+  const confirmBtn = document.getElementById("confirm-clear-history-btn");
+  const cancelBtn = document.getElementById("cancel-clear-history-btn");
+  if (!clearBtn || !confirmBtn || !cancelBtn) return;
+
+  const resetConfirm = () => {
+    clearBtn.hidden = false;
+    confirmBtn.hidden = true;
+    cancelBtn.hidden = true;
+  };
+
+  clearBtn.addEventListener("click", () => {
+    clearBtn.hidden = true;
+    confirmBtn.hidden = false;
+    cancelBtn.hidden = false;
+  });
+
+  cancelBtn.addEventListener("click", resetConfirm);
+
+  confirmBtn.addEventListener("click", () => {
+    clearReadingHistory();
+    resetConfirm();
   });
 }
 
@@ -547,9 +705,9 @@ function getFilteredStories() {
     ? groupsList.filter(g => state.activeGroups.includes(g.id))
     : [];
 
-  return STORIES_INDEX.filter(story => {
+  const results = STORIES_INDEX.filter(story => {
     const meta = STORY_META[story.id];
-    const wordCount = meta ? meta.wordCount : story.content.trim().split(/\s+/).filter(Boolean).length;
+    const wordCount = meta ? meta.wordCount : (story.content || "").trim().split(/\s+/).filter(Boolean).length;
     const category = (meta ? meta.lengthCategory : (story.category || (wordCount < 150 ? "flash" : wordCount <= 500 ? "mid" : "deep"))).toLowerCase();
 
     if (activeGroupObjects.length > 0) {
@@ -583,14 +741,15 @@ function getFilteredStories() {
       }
       if (state.activeViews.length > 0) {
         const matchesView =
-          (state.activeViews.includes("popular") && meta.isPopular) ||
-          (state.activeViews.includes("recent") && meta.isRecent) ||
-          (state.activeViews.includes("picks") && meta.isEditorsPick);
+          (state.activeViews.includes("featured") && meta.isFeatured) ||
+          (state.activeViews.includes("recent") && Boolean(meta.addedDate)) ||
+          (state.activeViews.includes("picks") && meta.isEditorsPick) ||
+          (state.activeViews.includes("read-history") && isStoryRead(story.id));
         if (!matchesView) return false;
       }
     }
 
-    if (state.unreadOnly && state.readStories.includes(story.id)) {
+    if (state.unreadOnly && isStoryRead(story.id)) {
       return false;
     }
 
@@ -611,6 +770,22 @@ function getFilteredStories() {
 
     return true;
   });
+
+  if (state.activeViews.includes("read-history")) {
+    results.sort((a, b) => {
+      const ta = (state.readingHistory[a.id] && state.readingHistory[a.id].readAt) || "";
+      const tb = (state.readingHistory[b.id] && state.readingHistory[b.id].readAt) || "";
+      return tb.localeCompare(ta);
+    });
+  } else if (state.activeViews.includes("recent")) {
+    results.sort((a, b) => {
+      const da = (STORY_META[a.id] && STORY_META[a.id].addedDate) || "";
+      const db = (STORY_META[b.id] && STORY_META[b.id].addedDate) || "";
+      return db.localeCompare(da);
+    });
+  }
+
+  return results;
 }
 
 // Render the sidebar accordion list dynamically
@@ -798,6 +973,10 @@ function formatSourceBookLink(source) {
 
 function loadStory(storyId, options = {}) {
   state.activeStoryId = storyId;
+  if (activeReadTimer) {
+    clearTimeout(activeReadTimer);
+    activeReadTimer = null;
+  }
 
   // Retrieve story directly from preloaded STORIES_INDEX array (NO FETCH / CORS errors!)
   const storyObj = STORIES_INDEX.find(s => s.id === storyId);
@@ -806,23 +985,29 @@ function loadStory(storyId, options = {}) {
     return;
   }
 
-  try {
-    localStorage.setItem("retro_last_story", storyId);
-    if (!options.skipHistory && window.history && typeof window.history.replaceState === "function" && window.location && window.location.protocol !== "file:") {
-      const url = new URL(window.location.href);
-      url.searchParams.set("story", storyId);
-      window.history.replaceState({ storyId }, "", url.toString());
-    }
-  } catch (e) {}
+  recordRecentStory(storyId);
+
+  if (!options.skipHistory) {
+    try {
+      if (window.history && typeof window.history.replaceState === "function" && window.location && window.location.protocol !== "file:") {
+        const url = new URL(window.location.href);
+        url.searchParams.set("story", storyId);
+        window.history.replaceState({ storyId }, "", url.toString());
+      }
+    } catch (e) {}
+  }
 
   const meta = STORY_META[storyObj.id];
-  const wordCount = meta ? meta.wordCount : storyObj.content.trim().split(/\s+/).filter(Boolean).length;
+  const wordCount = meta ? meta.wordCount : (storyObj.content || "").trim().split(/\s+/).filter(Boolean).length;
   const readTimeLabel = formatReadTime(wordCount, false);
+  const dailyStory = getDailyWisdomStory();
+  const isDailyStory = dailyStory && dailyStory.id === storyObj.id;
 
   const tagsList = [];
+  if (isDailyStory) tagsList.push(`WISDOM OF THE DAY · ${getLocalDateKey()}`);
   if (meta) {
     if (meta.isEditorsPick) tagsList.push("EDITOR'S PICK");
-    else if (meta.isPopular) tagsList.push("POPULAR CLASSIC");
+    else if (meta.isFeatured) tagsList.push("FEATURED");
     tagsList.push(meta.region);
     tagsList.push(meta.authorType);
     if (meta.moods.length > 0) tagsList.push(meta.moods[0]);
@@ -842,6 +1027,8 @@ function loadStory(storyId, options = {}) {
       .join(" • ");
     sourceHtml = `<div class="story-source-credit"><strong>Source:</strong> ${bookLabel}${details ? " — " + details : ""}</div>`;
   }
+
+  const alreadyRead = isStoryRead(storyId);
 
   // Set the reading panel content
   const pane = document.getElementById("reading-pane");
@@ -865,6 +1052,7 @@ function loadStory(storyId, options = {}) {
       <div class="story-navigation">
         <button class="pixel-btn" type="button" id="prev-story-btn">[ PREVIOUS STORY ]</button>
         <div class="story-action-group">
+          <button class="pixel-btn small ${alreadyRead ? "active" : ""}" type="button" id="toggle-read-btn" aria-pressed="${alreadyRead}">${alreadyRead ? "[ READ ✓ ]" : "[ MARK AS READ ]"}</button>
           <button class="pixel-btn small" type="button" id="copy-link-btn">[ COPY LINK ]</button>
           <button class="pixel-btn small" type="button" id="share-story-btn">[ SHARE ]</button>
           <button class="pixel-btn small" type="button" id="story-fullscreen-btn">${state.fullscreen ? "[ EXIT FULL SCREEN ]" : "[ FULL SCREEN ]"}</button>
@@ -887,9 +1075,10 @@ function loadStory(storyId, options = {}) {
     bodyEl.textContent = storyObj.content;
   }
   
-  // Bind navigation, copy link, share, and fullscreen buttons
+  // Bind navigation, read toggle, copy link, share, and fullscreen buttons
   const prevBtn = document.getElementById("prev-story-btn");
   const nextBtn = document.getElementById("next-story-btn");
+  const toggleReadBtn = document.getElementById("toggle-read-btn");
   const copyLinkBtn = document.getElementById("copy-link-btn");
   const shareBtn = document.getElementById("share-story-btn");
   const storyFsBtn = document.getElementById("story-fullscreen-btn");
@@ -916,6 +1105,18 @@ function loadStory(storyId, options = {}) {
     });
   }
 
+  if (toggleReadBtn) {
+    toggleReadBtn.addEventListener("click", () => {
+      if (isStoryRead(storyId)) {
+        markStoryAsUnread(storyId);
+        showToast("Marked as unread");
+      } else {
+        markStoryAsRead(storyId, "manual");
+        showToast("Marked as read");
+      }
+    });
+  }
+
   if (copyLinkBtn) {
     copyLinkBtn.addEventListener("click", () => {
       copyToClipboardText(getCanonicalStoryUrl(storyObj.id), "Story link copied!");
@@ -933,7 +1134,9 @@ function loadStory(storyId, options = {}) {
       toggleFullscreenReading();
     });
   }
-  markStoryAsRead(storyId);
+
+  // Schedule sensible reading-interaction threshold (does not mark blind previews read!)
+  scheduleReadTracking(storyId, wordCount, pane, Boolean(options.autoPreview));
   
   // Auto-scroll pane to top
   pane.scrollTop = 0;
@@ -994,67 +1197,256 @@ function shareStory(storyObj) {
   }
 }
 
-function surpriseMeStory() {
-  let pool = getFilteredStories();
-  if (pool.length === 0) pool = STORIES_INDEX;
-
-  let unread = pool.filter(s => !state.readStories.includes(s.id));
-  if (unread.length === 0) unread = pool;
-
-  const meaningful = unread.filter(s => {
-    const m = STORY_META[s.id];
-    if (!m) return true;
-    return (
-      m.isEditorsPick ||
-      m.isPopular ||
-      m.moods.includes("Thought-provoking") ||
-      m.moods.includes("Inspiring") ||
-      m.themes.includes("Wisdom") ||
-      m.themes.includes("Compassion")
-    );
-  });
-
-  const finalCandidates = meaningful.length > 0 ? meaningful : unread;
-  const pick = finalCandidates[Math.floor(Math.random() * finalCandidates.length)];
-  loadStory(pick.id);
-  showToast(`Surprise pick: ${pick.title}`);
+// --- Deterministic Daily Story (Full Multi-Tradition Hash) ---
+function getLocalDateKey(dateObj = new Date()) {
+  const y = dateObj.getFullYear();
+  const m = String(dateObj.getMonth() + 1).padStart(2, "0");
+  const d = String(dateObj.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
 }
 
-function markStoryAsRead(storyId) {
-  if (!state.readStories.includes(storyId)) {
-    state.readStories.push(storyId);
-    localStorage.setItem("retro_read_stories", JSON.stringify(state.readStories));
+function hashDateString(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
   }
+  return h >>> 0;
 }
 
-// --- Non-Repeating Randomizer ---
+function getDailyWisdomStory(dateKey = getLocalDateKey()) {
+  if (!Array.isArray(STORIES_INDEX) || STORIES_INDEX.length === 0) return null;
+  const traditions = [...new Set(STORIES_INDEX.map(s => s.author))].sort();
+  const h1 = hashDateString(`retrostories:daily:tradition:${dateKey}`);
+  const h2 = hashDateString(`retrostories:daily:story:${dateKey}`);
+  const chosenTradition = traditions[h1 % traditions.length];
+  const pool = STORIES_INDEX.filter(s => s.author === chosenTradition);
+  const list = pool.length > 0 ? pool : STORIES_INDEX;
+  return list[h2 % list.length] || STORIES_INDEX[0];
+}
+
+// --- Unbiased Fisher-Yates & Balanced Random Engine ---
+function fisherYatesShuffle(list) {
+  const arr = list.slice();
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = arr[i];
+    arr[i] = arr[j];
+    arr[j] = tmp;
+  }
+  return arr;
+}
+
+function recordRecentStory(storyId) {
+  if (!storyId) return;
+  const filtered = state.recentStoryIds.filter(id => id !== storyId);
+  filtered.push(storyId);
+  state.recentStoryIds = filtered.slice(-MAX_RECENT_DISPLAYED);
+  safeStorageSet(STORAGE_KEYS.RECENT_DISPLAYED, JSON.stringify(state.recentStoryIds));
+}
+
+function pickFromTier(tier, useBalanced) {
+  if (!tier || tier.length === 0) return null;
+  if (!useBalanced) {
+    return fisherYatesShuffle(tier)[0];
+  }
+  // Balanced tradition discovery: pick uniformly among traditions represented in tier, then uniformly within that tradition
+  const byTradition = Object.create(null);
+  tier.forEach(story => {
+    const key = story.author || "Unknown";
+    if (!byTradition[key]) byTradition[key] = [];
+    byTradition[key].push(story);
+  });
+  const eligibleTraditions = fisherYatesShuffle(Object.keys(byTradition));
+  if (eligibleTraditions.length === 0) return null;
+  const pickedTradition = eligibleTraditions[0];
+  return fisherYatesShuffle(byTradition[pickedTradition])[0];
+}
+
+function selectRandomEligibleStory(eligiblePool, options = {}) {
+  if (!Array.isArray(eligiblePool) || eligiblePool.length === 0) return null;
+
+  const recentSet = new Set(state.recentStoryIds);
+  const currentId = state.activeStoryId;
+
+  // Never force artificial tradition balancing if the visitor filtered to a single tradition
+  const singleExplicitTradition = state.activeTraditions.length === 1;
+  const useBalanced = Boolean(options.balanced && !singleExplicitTradition);
+
+  let pool = eligiblePool;
+  if (options.preferMeaningful) {
+    const meaningful = eligiblePool.filter(s => {
+      const m = STORY_META[s.id];
+      if (!m) return true;
+      return (
+        m.isEditorsPick ||
+        m.isFeatured ||
+        m.moods.includes("Thought-provoking") ||
+        m.moods.includes("Inspiring") ||
+        m.themes.includes("Wisdom") ||
+        m.themes.includes("Compassion")
+      );
+    });
+    if (meaningful.length > 0) pool = meaningful;
+  }
+
+  // Tier 1: Unread AND not in recent 5 AND not active story
+  const tier1 = pool.filter(s => !isStoryRead(s.id) && !recentSet.has(s.id) && s.id !== currentId);
+  if (tier1.length > 0) return { story: pickFromTier(tier1, useBalanced), allReadReset: false };
+
+  // Tier 2: Unread (not active story if multiple exist; falls back intelligently when <5 stories exist)
+  const tier2 = pool.filter(s => !isStoryRead(s.id) && (pool.length === 1 || s.id !== currentId));
+  if (tier2.length > 0) return { story: pickFromTier(tier2, useBalanced), allReadReset: false };
+
+  // If meaningful subset exhausted unread while broader pool still has unread stories, broaden before resetting
+  if (options.preferMeaningful && pool !== eligiblePool) {
+    const broaderUnread = eligiblePool.filter(s => !isStoryRead(s.id) && (eligiblePool.length === 1 || s.id !== currentId));
+    if (broaderUnread.length > 0) return { story: pickFromTier(broaderUnread, useBalanced), allReadReset: false };
+  }
+
+  // Tier 3: Previously read eligible stories excluding last 5 recent & active story
+  const tier3 = pool.filter(s => !recentSet.has(s.id) && (pool.length === 1 || s.id !== currentId));
+  if (tier3.length > 0) return { story: pickFromTier(tier3, useBalanced), allReadReset: true };
+
+  // Tier 4: Tiny collection (<5 items): pick oldest in recent ring that differs from active story
+  const nonActive = pool.filter(s => pool.length === 1 || s.id !== currentId);
+  if (nonActive.length > 0) {
+    const sortedByStaleness = nonActive.slice().sort((a, b) => {
+      return state.recentStoryIds.indexOf(a.id) - state.recentStoryIds.indexOf(b.id);
+    });
+    return { story: sortedByStaleness[0], allReadReset: true };
+  }
+
+  return { story: pool[0], allReadReset: true };
+}
+
 function readRandomStory() {
   const filtered = getFilteredStories();
-  
   if (filtered.length === 0) {
-    showToast("No stories available in this category!");
+    showToast("No stories match current filters. Adjust filters to continue.");
     return;
   }
 
-  // Find unread stories in the active category
-  let unread = filtered.filter(story => !state.readStories.includes(story.id));
-
-  // If all stories are read, reset history for the filtered category
-  if (unread.length === 0) {
-    showToast("You have read all stories in this section! Resetting list...");
-    
-    // Remove only filtered story IDs from read storage
-    const filteredIds = filtered.map(s => s.id);
-    state.readStories = state.readStories.filter(id => !filteredIds.includes(id));
-    localStorage.setItem("retro_read_stories", JSON.stringify(state.readStories));
-    
-    unread = filtered;
+  const pick = selectRandomEligibleStory(filtered, { balanced: state.balancedRandom });
+  if (!pick || !pick.story) {
+    showToast("No eligible story found.");
+    return;
   }
 
-  // Load a random story
-  const randomIndex = Math.floor(Math.random() * unread.length);
-  const selectedStory = unread[randomIndex];
-  loadStory(selectedStory.id);
+  if (pick.allReadReset && !state.unreadOnly) {
+    showToast("All matching stories read — revisiting archive selection");
+  }
+  loadStory(pick.story.id);
+}
+
+function surpriseMeStory() {
+  const filtered = getFilteredStories();
+  if (filtered.length === 0) {
+    showToast("No stories match current filters. Adjust filters to continue.");
+    return;
+  }
+
+  const pick = selectRandomEligibleStory(filtered, {
+    balanced: state.balancedRandom,
+    preferMeaningful: true
+  });
+  if (!pick || !pick.story) return;
+
+  loadStory(pick.story.id);
+  showToast(`Surprise pick: ${pick.story.title}`);
+}
+
+// --- Reading History System ---
+function scheduleReadTracking(storyId, wordCount, pane, skipAutoDwell) {
+  pane.onscroll = null;
+  if (isStoryRead(storyId)) return;
+
+  const markOnce = (method) => {
+    if (state.activeStoryId !== storyId || isStoryRead(storyId)) return;
+    markStoryAsRead(storyId, method);
+  };
+
+  if (!skipAutoDwell) {
+    const dwellMs = Math.min(8000, Math.max(2500, wordCount * 12));
+    activeReadTimer = setTimeout(() => {
+      markOnce("interaction");
+    }, dwellMs);
+  }
+
+  pane.onscroll = () => {
+    if (!pane.scrollHeight || pane.scrollHeight <= pane.clientHeight) return;
+    const progress = (pane.scrollTop + pane.clientHeight) / pane.scrollHeight;
+    if (progress >= 0.6) {
+      markOnce("interaction");
+    }
+  };
+}
+
+function updateStoryReadButtonState(storyId) {
+  const btn = document.getElementById("toggle-read-btn");
+  if (!btn || state.activeStoryId !== storyId) return;
+  const read = isStoryRead(storyId);
+  btn.classList.toggle("active", read);
+  btn.setAttribute("aria-pressed", String(read));
+  btn.textContent = read ? "[ READ ✓ ]" : "[ MARK AS READ ]";
+}
+
+function updateHistoryUI() {
+  const countEl = document.getElementById("history-count");
+  const rowEl = document.getElementById("history-actions-row");
+  const totalRead = state.readStories.length;
+  if (countEl) {
+    countEl.textContent = `READ: ${totalRead} / ${STORIES_INDEX.length}`;
+  }
+  if (rowEl) {
+    rowEl.hidden = totalRead === 0;
+  }
+}
+
+function markStoryAsRead(storyId, method = "manual") {
+  if (!storyId) return;
+  state.readingHistory[storyId] = {
+    readAt: new Date().toISOString(),
+    method
+  };
+  syncReadStoriesArray();
+  safeStorageSet(STORAGE_KEYS.READING_HISTORY, JSON.stringify(state.readingHistory));
+  safeStorageSet(STORAGE_KEYS.LEGACY_READ, JSON.stringify(state.readStories));
+  updateSidebarActiveState(state.activeStoryId, (STORIES_INDEX.find(s => s.id === storyId) || {}).author || "");
+  updateStoryReadButtonState(storyId);
+  updateHistoryUI();
+}
+
+function markStoryAsUnread(storyId) {
+  if (!storyId || !isStoryRead(storyId)) return;
+  delete state.readingHistory[storyId];
+  syncReadStoriesArray();
+  safeStorageSet(STORAGE_KEYS.READING_HISTORY, JSON.stringify(state.readingHistory));
+  safeStorageSet(STORAGE_KEYS.LEGACY_READ, JSON.stringify(state.readStories));
+
+  const li = document.querySelector(`.accordion-story-link[data-story-id="${storyId}"]`);
+  if (li) {
+    const mark = li.querySelector(".story-read-mark");
+    if (mark) mark.textContent = "";
+  }
+  updateStoryReadButtonState(storyId);
+  updateHistoryUI();
+  if (state.unreadOnly || state.activeViews.includes("read-history")) {
+    renderAccordionIndex();
+  }
+}
+
+function clearReadingHistory() {
+  state.readingHistory = {};
+  state.readStories = [];
+  state.recentStoryIds = [];
+  safeStorageRemove(STORAGE_KEYS.READING_HISTORY);
+  safeStorageRemove(STORAGE_KEYS.LEGACY_READ);
+  safeStorageRemove(STORAGE_KEYS.RECENT_DISPLAYED);
+  updateStoryReadButtonState(state.activeStoryId);
+  updateHistoryUI();
+  renderAccordionIndex();
+  showToast("Reading history cleared");
 }
 
 // --- Story Submission ---
@@ -1248,10 +1640,10 @@ function initSubmissionForm() {
 // --- Push Notifications (Daily Check + Manual Trigger) ---
 function checkDailyStoryNotification() {
   if (!("Notification" in window) || Notification.permission !== "granted") return;
-  if (localStorage.getItem("retro_notify_enabled") !== "true") return;
-  const today = new Date().toISOString().slice(0, 10);
-  if (localStorage.getItem("retro_last_daily_date") === today) return;
-  localStorage.setItem("retro_last_daily_date", today);
+  if (safeStorageGet(STORAGE_KEYS.NOTIFY_ENABLED) !== "true") return;
+  const today = getLocalDateKey();
+  if (safeStorageGet(STORAGE_KEYS.LAST_DAILY_NOTIFY) === today) return;
+  safeStorageSet(STORAGE_KEYS.LAST_DAILY_NOTIFY, today);
   triggerSimulatedNotification(true);
 }
 
@@ -1268,12 +1660,12 @@ function initNotifications() {
     }
     
     if (Notification.permission === "granted") {
-      localStorage.setItem("retro_notify_enabled", "true");
+      safeStorageSet(STORAGE_KEYS.NOTIFY_ENABLED, "true");
       modal.classList.add("active");
     } else if (Notification.permission !== "denied") {
       Notification.requestPermission().then(permission => {
         if (permission === "granted") {
-          localStorage.setItem("retro_notify_enabled", "true");
+          safeStorageSet(STORAGE_KEYS.NOTIFY_ENABLED, "true");
           modal.classList.add("active");
           showToast("Subscribed to Daily Story Notifications!");
           checkDailyStoryNotification();
@@ -1284,7 +1676,7 @@ function initNotifications() {
     }
   });
 
-  if (localStorage.getItem("retro_notify_enabled") === "true") {
+  if (safeStorageGet(STORAGE_KEYS.NOTIFY_ENABLED) === "true") {
     checkDailyStoryNotification();
     setInterval(checkDailyStoryNotification, 3600000);
   }
@@ -1308,9 +1700,10 @@ function initNotifications() {
 function triggerSimulatedNotification(silent = false) {
   if (Notification.permission !== "granted") return;
 
-  const pool = STORIES_INDEX.filter(s => !state.readStories.includes(s.id));
-  const candidates = pool.length > 0 ? pool : STORIES_INDEX;
-  const randomStory = candidates[Math.floor(Math.random() * candidates.length)];
+  const daily = getDailyWisdomStory();
+  const pickRes = selectRandomEligibleStory(STORIES_INDEX, { balanced: true });
+  const randomStory = (silent && daily) ? daily : (pickRes && pickRes.story) || STORIES_INDEX[0];
+  if (!randomStory) return;
   
   const options = {
     body: `Daily Story: "${randomStory.title}" by ${randomStory.author}. Click to open and read!`,

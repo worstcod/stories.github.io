@@ -471,6 +471,26 @@ body.fullscreen-reading .reading-content-wrapper {
   letter-spacing: 0.04em;
 }
 
+.sidebar-stats-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.history-actions-row {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+  margin-top: 0.45rem;
+}
+
+.pixel-btn.active {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+}
+
 /* Accordion Component */
 .accordion-container {
   flex: 1;
