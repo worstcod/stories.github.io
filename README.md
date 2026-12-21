@@ -16,8 +16,8 @@ Because stories load as local JavaScript data modules via `stories-index.js`, yo
 
 ## Key Features
 
-- **Offline-First PWA & E-Ink Reader:** Installable on desktop and mobile (`manifest.webmanifest` + Service Worker caching all `1,055` stories for full offline reading), light paper and inverted dark-contrast modes, Serif / Sans / Mono typography cycling, `<1m` / `mid` / `deep` length filters, and distraction-free `@media print` output.
-- **Instant Search & Navigation:** Full-text search across titles, traditions, and bodies, keyboard navigation (`ArrowLeft` / `ArrowRight` for stories, `Esc` to close modals/search), URL persistence (`?story=<id>`), and non-repeating random unread selection.
+- **Offline-First PWA & E-Ink Reader:** Installable on desktop and mobile (`manifest.webmanifest` + Service Worker caching all `1,055` stories for full offline reading), light paper and inverted dark-contrast modes, **Full-Screen reading mode (`F`)**, Serif / Sans / Mono typography cycling, multi-select Category Groups (`Indian Wisdom`, `Zen & Taoism`, `World Folklore`, `Ancient Scriptures`), length filters (`<1m` / `mid` / `deep`), faceted multi-filters (Tradition, Country/Region, Reading Time, Theme, Mood, Author Type), Discovery Views (`Most Popular`, `Recently Added`, `Editor's Picks`, `Unread`, `Surprise Me`), Copy Story Link & Share controls, and distraction-free `@media print` output.
+- **Instant Search & Navigation:** Full-text search across titles, traditions, and bodies, keyboard navigation (`ArrowLeft` / `ArrowRight` for stories, `F` for full screen, `Esc` to close modals/search/full screen), URL persistence (`?story=<id>`), and non-repeating random unread selection.
 - **Source Transparency:** Every curated tale links to its historical edition, translator/compiler, and public-domain or Creative Commons license terms.
 
 ---

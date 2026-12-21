@@ -11,22 +11,43 @@ const GITHUB_CONFIG = {
 const WEB3FORMS_ACCESS_KEY = "67175eb2-6218-4080-94db-64f039419675";
 
 // State Management
+let STORY_META = {};
+
 let state = {
   activeStoryId: null,
-  activeCategory: "all", // "all", "Zen", "Wisdom", "Parable", "Fable", "Humor"
+  activeCategory: "all", // Synced summary of length filter ("all", "flash", "mid", "deep", or comma list)
+  activeGroups: [],
+  activeLengths: [],
+  activeTraditions: [],
+  activeRegions: [],
+  activeReadTimes: [],
+  activeThemes: [],
+  activeMoods: [],
+  activeAuthorTypes: [],
+  activeViews: [], // "popular", "recent", "picks"
+  unreadOnly: false,
+  fullscreen: false,
   searchQuery: "",
   readStories: [],
   theme: "light", // "light", "inverted"
-  fontStyle: "serif", // "serif", "mono"
+  fontStyle: "serif", // "serif", "sans", "mono"
   expandedAuthors: {} // Tracks which accordions are open
 };
 
 // Initialize the Application
 document.addEventListener("DOMContentLoaded", () => {
+  STORY_META = typeof buildStoryMetadataIndex === "function"
+    ? buildStoryMetadataIndex(STORIES_INDEX)
+    : {};
+
   loadStateFromLocalStorage();
   initThemeAndFont();
-  initFontCycle(); // New: cycle fonts button
+  initFontCycle();
+  initExploreGroups();
   initCategoryTabs();
+  initFiltersDrawer();
+  initDiscoveryBar();
+  initFullscreenMode();
   initSidebar();
   initSubmissionForm();
   initNotifications();
@@ -36,6 +57,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initServiceWorker();
   
   // Set initial layout
+  syncFilterUI();
   renderAccordionIndex();
   
   // Sync with browser back/forward history
@@ -153,26 +175,329 @@ function updateActiveFont() {
   }
 }
 
-// --- Category Tabs Navigation ---
+// --- Filter State Helpers ---
+function toggleArrayFilter(arr, value) {
+  const idx = arr.indexOf(value);
+  if (idx === -1) {
+    arr.push(value);
+  } else {
+    arr.splice(idx, 1);
+  }
+}
+
+function countAdvancedFilters() {
+  return (
+    state.activeTraditions.length +
+    state.activeRegions.length +
+    state.activeReadTimes.length +
+    state.activeThemes.length +
+    state.activeMoods.length +
+    state.activeAuthorTypes.length
+  );
+}
+
+function hasActiveFilters() {
+  return (
+    state.searchQuery.length > 0 ||
+    state.activeGroups.length > 0 ||
+    state.activeLengths.length > 0 ||
+    state.activeViews.length > 0 ||
+    state.unreadOnly ||
+    countAdvancedFilters() > 0
+  );
+}
+
+function syncFilterUI() {
+  state.activeCategory = state.activeLengths.length === 0 ? "all" : state.activeLengths.join(",");
+
+  document.querySelectorAll(".group-card").forEach(btn => {
+    const isActive = state.activeGroups.includes(btn.dataset.group);
+    btn.classList.toggle("active", isActive);
+    btn.setAttribute("aria-pressed", String(isActive));
+  });
+
+  document.querySelectorAll(".categories-bar .cat-tab").forEach(tab => {
+    const cat = tab.dataset.category;
+    const isActive = cat === "all"
+      ? state.activeLengths.length === 0
+      : state.activeLengths.includes(cat);
+    tab.classList.toggle("active", isActive);
+    tab.setAttribute("aria-pressed", String(isActive));
+  });
+
+  document.querySelectorAll("#discovery-pills [data-view]").forEach(btn => {
+    const view = btn.dataset.view;
+    let isActive = false;
+    if (view === "all") {
+      isActive = state.activeViews.length === 0 && !state.unreadOnly;
+    } else if (view === "unread") {
+      isActive = state.unreadOnly;
+    } else {
+      isActive = state.activeViews.includes(view);
+    }
+    btn.classList.toggle("active", isActive);
+    btn.setAttribute("aria-pressed", String(isActive));
+  });
+
+  document.querySelectorAll("#filters-drawer .filter-chip").forEach(chip => {
+    const facet = chip.dataset.facet;
+    const val = chip.dataset.value;
+    const list = state[facet];
+    const isActive = Array.isArray(list) && list.includes(val);
+    chip.classList.toggle("active", isActive);
+    chip.setAttribute("aria-pressed", String(isActive));
+  });
+
+  const toggleBtn = document.getElementById("toggle-filters-btn");
+  const drawer = document.getElementById("filters-drawer");
+  if (toggleBtn && drawer) {
+    const count = countAdvancedFilters();
+    const isOpen = !drawer.hidden;
+    const prefix = isOpen ? "- FILTERS" : "+ FILTERS";
+    toggleBtn.textContent = count > 0 ? `[ ${prefix} (${count}) ]` : `[ ${prefix} ]`;
+    toggleBtn.setAttribute("aria-expanded", String(isOpen));
+  }
+
+  const clearBtn = document.getElementById("clear-filters-btn");
+  if (clearBtn) {
+    clearBtn.hidden = !hasActiveFilters();
+  }
+}
+
+function applyFiltersAndRefresh(toastMsg) {
+  syncFilterUI();
+  renderAccordionIndex();
+  if (toastMsg) showToast(toastMsg);
+}
+
+function clearAllFilters() {
+  state.activeGroups = [];
+  state.activeLengths = [];
+  state.activeTraditions = [];
+  state.activeRegions = [];
+  state.activeReadTimes = [];
+  state.activeThemes = [];
+  state.activeMoods = [];
+  state.activeAuthorTypes = [];
+  state.activeViews = [];
+  state.unreadOnly = false;
+  state.searchQuery = "";
+  const searchBox = document.getElementById("search-box");
+  if (searchBox) searchBox.value = "";
+  applyFiltersAndRefresh("All filters cleared");
+}
+
+// --- Explore Category Groups (Multi-Select) ---
+function initExploreGroups() {
+  document.querySelectorAll(".group-card").forEach(card => {
+    card.addEventListener("click", () => {
+      toggleArrayFilter(state.activeGroups, card.dataset.group);
+      applyFiltersAndRefresh();
+    });
+  });
+}
+
+// --- Category Tabs Navigation (Single or Multi-Select) ---
 function initCategoryTabs() {
-  const tabs = document.querySelectorAll(".cat-tab");
-  const randomBtn = document.getElementById("random-story-btn");
+  const tabs = document.querySelectorAll(".categories-bar .cat-tab");
+  const toggleFiltersBtn = document.getElementById("toggle-filters-btn");
+  const clearFiltersBtn = document.getElementById("clear-filters-btn");
+  const drawer = document.getElementById("filters-drawer");
 
   tabs.forEach(tab => {
     tab.addEventListener("click", () => {
-      // Remove active from all tabs
-      tabs.forEach(t => t.classList.remove("active"));
-      tab.classList.add("active");
-
-      // Update state and list
-      state.activeCategory = tab.dataset.category;
-      renderAccordionIndex();
-      showToast(`Category set to: ${tab.dataset.category.toUpperCase()}`);
+      const cat = tab.dataset.category;
+      if (cat === "all") {
+        state.activeLengths = [];
+      } else {
+        toggleArrayFilter(state.activeLengths, cat);
+      }
+      const label = state.activeLengths.length === 0
+        ? "ALL"
+        : state.activeLengths.map(c => c.toUpperCase()).join(" + ");
+      applyFiltersAndRefresh(`Category set to: ${label}`);
     });
   });
 
-  randomBtn.addEventListener("click", () => {
-    readRandomStory();
+  if (toggleFiltersBtn && drawer) {
+    toggleFiltersBtn.addEventListener("click", () => {
+      drawer.hidden = !drawer.hidden;
+      syncFilterUI();
+    });
+  }
+
+  if (clearFiltersBtn) {
+    clearFiltersBtn.addEventListener("click", () => {
+      clearAllFilters();
+    });
+  }
+}
+
+// --- Faceted Filters Drawer ---
+function initFiltersDrawer() {
+  const drawer = document.getElementById("filters-drawer");
+  if (!drawer) return;
+
+  const traditions = [...new Set(STORIES_INDEX.map(s => s.author))].sort();
+  const opts = typeof FACET_OPTIONS !== "undefined" ? FACET_OPTIONS : {
+    regions: [],
+    readTimes: [],
+    themes: [],
+    moods: [],
+    authorTypes: []
+  };
+
+  const rows = [
+    {
+      label: "Tradition",
+      facet: "activeTraditions",
+      items: traditions.map(t => ({ value: t, label: t }))
+    },
+    {
+      label: "Country / Region",
+      facet: "activeRegions",
+      items: opts.regions.map(r => ({ value: r, label: r }))
+    },
+    {
+      label: "Reading Time",
+      facet: "activeReadTimes",
+      items: opts.readTimes.map(rt => ({ value: rt.id, label: rt.label, title: rt.hint }))
+    },
+    {
+      label: "Theme",
+      facet: "activeThemes",
+      items: opts.themes.map(th => ({ value: th, label: th }))
+    },
+    {
+      label: "Mood",
+      facet: "activeMoods",
+      items: opts.moods.map(m => ({ value: m, label: m }))
+    },
+    {
+      label: "Author",
+      facet: "activeAuthorTypes",
+      items: opts.authorTypes.map(a => ({ value: a, label: a }))
+    }
+  ];
+
+  drawer.innerHTML = "";
+  rows.forEach(row => {
+    const rowDiv = document.createElement("div");
+    rowDiv.className = "filter-row";
+
+    const labelEl = document.createElement("span");
+    labelEl.className = "filter-row-label";
+    labelEl.textContent = row.label;
+
+    const chipsDiv = document.createElement("div");
+    chipsDiv.className = "filter-chips";
+
+    row.items.forEach(item => {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "filter-chip";
+      chip.dataset.facet = row.facet;
+      chip.dataset.value = item.value;
+      chip.setAttribute("aria-pressed", "false");
+      chip.textContent = item.label;
+      if (item.title) chip.title = item.title;
+
+      chip.addEventListener("click", () => {
+        toggleArrayFilter(state[row.facet], item.value);
+        applyFiltersAndRefresh();
+      });
+
+      chipsDiv.appendChild(chip);
+    });
+
+    rowDiv.appendChild(labelEl);
+    rowDiv.appendChild(chipsDiv);
+    drawer.appendChild(rowDiv);
+  });
+}
+
+// --- Discovery Views & Random / Surprise Actions ---
+function initDiscoveryBar() {
+  const randomBtn = document.getElementById("random-story-btn");
+  const surpriseBtn = document.getElementById("surprise-me-btn");
+  const viewButtons = document.querySelectorAll("#discovery-pills [data-view]");
+
+  if (randomBtn) {
+    randomBtn.addEventListener("click", () => {
+      readRandomStory();
+    });
+  }
+
+  if (surpriseBtn) {
+    surpriseBtn.addEventListener("click", () => {
+      surpriseMeStory();
+    });
+  }
+
+  viewButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const view = btn.dataset.view;
+      if (view === "all") {
+        state.activeViews = [];
+        state.unreadOnly = false;
+      } else if (view === "unread") {
+        state.unreadOnly = !state.unreadOnly;
+      } else {
+        toggleArrayFilter(state.activeViews, view);
+      }
+      applyFiltersAndRefresh();
+    });
+  });
+}
+
+// --- Full-Screen Reading Mode ---
+function toggleFullscreenReading(forceState) {
+  const next = typeof forceState === "boolean" ? forceState : !state.fullscreen;
+  state.fullscreen = next;
+  document.body.classList.toggle("fullscreen-reading", next);
+
+  const exitBtn = document.getElementById("exit-fullscreen-btn");
+  const hdrBtn = document.getElementById("fullscreen-toggle-btn");
+  const storyFsBtn = document.getElementById("story-fullscreen-btn");
+
+  if (exitBtn) exitBtn.hidden = !next;
+  if (hdrBtn) {
+    hdrBtn.setAttribute("aria-pressed", String(next));
+    hdrBtn.textContent = next ? "[ EXIT FULL SCREEN ]" : "[ FULL SCREEN ]";
+  }
+  if (storyFsBtn) {
+    storyFsBtn.textContent = next ? "[ EXIT FULL SCREEN ]" : "[ FULL SCREEN ]";
+  }
+  if (next) {
+    window.scrollTo(0, 0);
+    const pane = document.getElementById("reading-pane");
+    if (pane) pane.scrollTop = 0;
+  }
+
+  try {
+    if (next && !document.fullscreenElement && document.documentElement.requestFullscreen) {
+      document.documentElement.requestFullscreen().catch(() => {});
+    } else if (!next && document.fullscreenElement && document.exitFullscreen) {
+      document.exitFullscreen().catch(() => {});
+    }
+  } catch (e) {}
+}
+
+function initFullscreenMode() {
+  const hdrBtn = document.getElementById("fullscreen-toggle-btn");
+  const exitBtn = document.getElementById("exit-fullscreen-btn");
+
+  if (hdrBtn) {
+    hdrBtn.addEventListener("click", () => toggleFullscreenReading());
+  }
+  if (exitBtn) {
+    exitBtn.addEventListener("click", () => toggleFullscreenReading(false));
+  }
+
+  document.addEventListener("fullscreenchange", () => {
+    if (!document.fullscreenElement && state.fullscreen) {
+      toggleFullscreenReading(false);
+    }
   });
 }
 
@@ -188,7 +513,7 @@ function initSidebar() {
     clearTimeout(debounceTimer);
     debounceTimer = setTimeout(() => {
       state.searchQuery = e.target.value.toLowerCase();
-      renderAccordionIndex();
+      applyFiltersAndRefresh();
     }, 250);
   });
   searchBox.addEventListener("keydown", (e) => {
@@ -196,7 +521,7 @@ function initSidebar() {
       e.stopPropagation();
       searchBox.value = "";
       state.searchQuery = "";
-      renderAccordionIndex();
+      applyFiltersAndRefresh();
     }
   });
 
@@ -215,24 +540,76 @@ function formatReadTime(wordCount, compact = false) {
   return compact ? `${mins}m` : `${mins} min read`;
 }
 
-// Helper to filter stories by search query & category
+// Multi-Facet Filter Engine (Intersection across facets, Union within multi-select options)
 function getFilteredStories() {
+  const groupsList = typeof STORY_GROUPS !== "undefined" ? STORY_GROUPS : [];
+  const activeGroupObjects = state.activeGroups.length > 0
+    ? groupsList.filter(g => state.activeGroups.includes(g.id))
+    : [];
+
   return STORIES_INDEX.filter(story => {
-    const wordCount = story.content.trim().split(/\s+/).filter(Boolean).length;
-    let category = story.category || (wordCount < 150 ? "flash" : wordCount <= 500 ? "mid" : "deep");
-    category = category.toLowerCase();
+    const meta = STORY_META[story.id];
+    const wordCount = meta ? meta.wordCount : story.content.trim().split(/\s+/).filter(Boolean).length;
+    const category = (meta ? meta.lengthCategory : (story.category || (wordCount < 150 ? "flash" : wordCount <= 500 ? "mid" : "deep"))).toLowerCase();
 
-    // Category match
-    const matchesCategory = state.activeCategory === "all" || 
-      category === state.activeCategory.toLowerCase();
-    
-    // Search match
-    const matchesSearch = story.title.toLowerCase().includes(state.searchQuery) ||
-      story.author.toLowerCase().includes(state.searchQuery) ||
-      category.includes(state.searchQuery) ||
-      story.content.toLowerCase().includes(state.searchQuery);
+    if (activeGroupObjects.length > 0) {
+      const inAnyGroup = activeGroupObjects.some(g => g.collections.has(story.author));
+      if (!inAnyGroup) return false;
+    }
 
-    return matchesCategory && matchesSearch;
+    if (state.activeLengths.length > 0 && !state.activeLengths.includes(category)) {
+      return false;
+    }
+
+    if (state.activeTraditions.length > 0 && !state.activeTraditions.includes(story.author)) {
+      return false;
+    }
+
+    if (meta) {
+      if (state.activeRegions.length > 0 && !state.activeRegions.includes(meta.region)) {
+        return false;
+      }
+      if (state.activeReadTimes.length > 0 && !state.activeReadTimes.includes(meta.readTimeBucket)) {
+        return false;
+      }
+      if (state.activeThemes.length > 0 && !state.activeThemes.some(t => meta.themes.includes(t))) {
+        return false;
+      }
+      if (state.activeMoods.length > 0 && !state.activeMoods.some(m => meta.moods.includes(m))) {
+        return false;
+      }
+      if (state.activeAuthorTypes.length > 0 && !state.activeAuthorTypes.includes(meta.authorType)) {
+        return false;
+      }
+      if (state.activeViews.length > 0) {
+        const matchesView =
+          (state.activeViews.includes("popular") && meta.isPopular) ||
+          (state.activeViews.includes("recent") && meta.isRecent) ||
+          (state.activeViews.includes("picks") && meta.isEditorsPick);
+        if (!matchesView) return false;
+      }
+    }
+
+    if (state.unreadOnly && state.readStories.includes(story.id)) {
+      return false;
+    }
+
+    if (state.searchQuery.length > 0) {
+      const q = state.searchQuery;
+      const matchesMeta = meta
+        ? (meta.region.toLowerCase().includes(q) ||
+           meta.themes.some(t => t.toLowerCase().includes(q)) ||
+           meta.moods.some(m => m.toLowerCase().includes(q)))
+        : false;
+      const matchesSearch =
+        story.title.toLowerCase().includes(q) ||
+        story.author.toLowerCase().includes(q) ||
+        story.content.toLowerCase().includes(q) ||
+        matchesMeta;
+      if (!matchesSearch) return false;
+    }
+
+    return true;
   });
 }
 
@@ -244,9 +621,17 @@ function renderAccordionIndex() {
   const filteredStories = getFilteredStories();
   const countEl = document.getElementById("search-count");
   if (countEl) {
-    countEl.textContent = state.searchQuery.length > 0 || state.activeCategory !== "all"
+    countEl.textContent = hasActiveFilters()
       ? `${filteredStories.length} ${filteredStories.length === 1 ? "STORY" : "STORIES"} SHOWN`
       : "";
+  }
+
+  const prevBtn = document.getElementById("prev-story-btn");
+  const nextBtn = document.getElementById("next-story-btn");
+  if (prevBtn && nextBtn) {
+    const hideNav = filteredStories.length <= 1;
+    prevBtn.style.display = hideNav ? "none" : "";
+    nextBtn.style.display = hideNav ? "none" : "";
   }
   
   // Group stories by author
@@ -430,8 +815,22 @@ function loadStory(storyId, options = {}) {
     }
   } catch (e) {}
 
-  const wordCount = storyObj.content.trim().split(/\s+/).filter(Boolean).length;
+  const meta = STORY_META[storyObj.id];
+  const wordCount = meta ? meta.wordCount : storyObj.content.trim().split(/\s+/).filter(Boolean).length;
   const readTimeLabel = formatReadTime(wordCount, false);
+
+  const tagsList = [];
+  if (meta) {
+    if (meta.isEditorsPick) tagsList.push("EDITOR'S PICK");
+    else if (meta.isPopular) tagsList.push("POPULAR CLASSIC");
+    tagsList.push(meta.region);
+    tagsList.push(meta.authorType);
+    if (meta.moods.length > 0) tagsList.push(meta.moods[0]);
+    if (meta.themes.length > 0) tagsList.push(meta.themes[0]);
+  }
+  const tagsHtml = tagsList.length > 0
+    ? `<div class="story-tags">${tagsList.map(t => `<span class="story-tag-pill">${escapeHtml(t)}</span>`).join("")}</div>`
+    : "";
 
   let sourceHtml = "";
   if (storyObj.source && storyObj.source.book) {
@@ -457,15 +856,20 @@ function loadStory(storyId, options = {}) {
           <span>•</span>
           <span>${wordCount} words</span>
         </div>
+        ${tagsHtml}
       </div>
       <div class="story-body" id="story-text-body"></div>
       ${sourceHtml}
       
-      <!-- Story Navigation Buttons -->
+      <!-- Story Navigation & Utility Buttons -->
       <div class="story-navigation">
-        <button class="pixel-btn" id="prev-story-btn">[ PREVIOUS STORY ]</button>
-        <button class="pixel-btn" id="next-story-btn">[ NEXT STORY ]</button>
-        <button class="pixel-btn" id="share-story-btn">[ SHARE STORY ]</button>
+        <button class="pixel-btn" type="button" id="prev-story-btn">[ PREVIOUS STORY ]</button>
+        <div class="story-action-group">
+          <button class="pixel-btn small" type="button" id="copy-link-btn">[ COPY LINK ]</button>
+          <button class="pixel-btn small" type="button" id="share-story-btn">[ SHARE ]</button>
+          <button class="pixel-btn small" type="button" id="story-fullscreen-btn">${state.fullscreen ? "[ EXIT FULL SCREEN ]" : "[ FULL SCREEN ]"}</button>
+        </div>
+        <button class="pixel-btn" type="button" id="next-story-btn">[ NEXT STORY ]</button>
       </div>
     </div>
   `;
@@ -483,51 +887,50 @@ function loadStory(storyId, options = {}) {
     bodyEl.textContent = storyObj.content;
   }
   
-  // Bind navigation and share buttons
+  // Bind navigation, copy link, share, and fullscreen buttons
   const prevBtn = document.getElementById("prev-story-btn");
   const nextBtn = document.getElementById("next-story-btn");
+  const copyLinkBtn = document.getElementById("copy-link-btn");
   const shareBtn = document.getElementById("share-story-btn");
+  const storyFsBtn = document.getElementById("story-fullscreen-btn");
 
   if (prevBtn && nextBtn) {
-    const currentFiltered = getFilteredStories();
-    const currentIndex = currentFiltered.findIndex(s => s.id === storyId);
-
-    if (currentFiltered.length <= 1) {
+    const initialFiltered = getFilteredStories();
+    if (initialFiltered.length <= 1) {
       prevBtn.style.display = "none";
       nextBtn.style.display = "none";
-    } else {
-      prevBtn.addEventListener("click", () => {
-        const prevIdx = (currentIndex - 1 + currentFiltered.length) % currentFiltered.length;
-        loadStory(currentFiltered[prevIdx].id);
-      });
-      nextBtn.addEventListener("click", () => {
-        const nextIdx = (currentIndex + 1) % currentFiltered.length;
-        loadStory(currentFiltered[nextIdx].id);
-      });
     }
+    prevBtn.addEventListener("click", () => {
+      const liveFiltered = getFilteredStories();
+      if (liveFiltered.length === 0) return;
+      const idx = liveFiltered.findIndex(s => s.id === storyId);
+      const prevIdx = idx > 0 ? (idx - 1 + liveFiltered.length) % liveFiltered.length : liveFiltered.length - 1;
+      loadStory(liveFiltered[prevIdx].id);
+    });
+    nextBtn.addEventListener("click", () => {
+      const liveFiltered = getFilteredStories();
+      if (liveFiltered.length === 0) return;
+      const idx = liveFiltered.findIndex(s => s.id === storyId);
+      const nextIdx = idx >= 0 ? (idx + 1) % liveFiltered.length : 0;
+      loadStory(liveFiltered[nextIdx].id);
+    });
   }
 
-  // Share button handling
+  if (copyLinkBtn) {
+    copyLinkBtn.addEventListener("click", () => {
+      copyToClipboardText(getCanonicalStoryUrl(storyObj.id), "Story link copied!");
+    });
+  }
+
   if (shareBtn) {
     shareBtn.addEventListener("click", () => {
-      const shareUrl = `${window.location.origin}${window.location.pathname}?story=${storyObj.id}`;
-      const shareData = {
-        title: storyObj.title,
-        text: storyObj.content.substring(0, 200) + "...",
-        url: shareUrl
-      };
-      if (navigator.share) {
-        navigator.share(shareData).catch(err => {
-          console.error(err);
-          showToast("Sharing failed");
-        });
-      } else {
-        navigator.clipboard.writeText(shareUrl).then(() => {
-          showToast("Story link copied to clipboard");
-        }).catch(() => {
-          showToast("Copy to clipboard failed");
-        });
-      }
+      shareStory(storyObj);
+    });
+  }
+
+  if (storyFsBtn) {
+    storyFsBtn.addEventListener("click", () => {
+      toggleFullscreenReading();
     });
   }
   markStoryAsRead(storyId);
@@ -538,6 +941,83 @@ function loadStory(storyId, options = {}) {
   // Keep accordion parent expanded & highlight in-place without destroying 1,055 nodes
   state.expandedAuthors[storyObj.author] = true;
   updateSidebarActiveState(storyId, storyObj.author);
+}
+
+function getCanonicalStoryUrl(storyId) {
+  if (window.location.protocol === "file:") {
+    return `${window.location.href.split("?")[0]}?story=${encodeURIComponent(storyId)}`;
+  }
+  return `${window.location.origin}${window.location.pathname}?story=${encodeURIComponent(storyId)}`;
+}
+
+function copyToClipboardText(text, successMessage = "Copied to clipboard!") {
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+    navigator.clipboard.writeText(text)
+      .then(() => showToast(successMessage))
+      .catch(() => fallbackCopyText(text, successMessage));
+  } else {
+    fallbackCopyText(text, successMessage);
+  }
+}
+
+function fallbackCopyText(text, successMessage) {
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand && document.execCommand("copy");
+    document.body.removeChild(ta);
+    showToast(ok ? successMessage : "Copy link: " + text);
+  } catch (e) {
+    showToast("Copy to clipboard unavailable");
+  }
+}
+
+function shareStory(storyObj) {
+  const shareUrl = getCanonicalStoryUrl(storyObj.id);
+  const shareData = {
+    title: `${storyObj.title} — RetroStories`,
+    text: `"${storyObj.title}" (${storyObj.author}) — ` + storyObj.content.substring(0, 140) + "...",
+    url: shareUrl
+  };
+  if (navigator.share) {
+    navigator.share(shareData).catch(err => {
+      if (err && err.name === "AbortError") return;
+      copyToClipboardText(shareUrl, "Story link copied!");
+    });
+  } else {
+    copyToClipboardText(shareUrl, "Story link copied to clipboard!");
+  }
+}
+
+function surpriseMeStory() {
+  let pool = getFilteredStories();
+  if (pool.length === 0) pool = STORIES_INDEX;
+
+  let unread = pool.filter(s => !state.readStories.includes(s.id));
+  if (unread.length === 0) unread = pool;
+
+  const meaningful = unread.filter(s => {
+    const m = STORY_META[s.id];
+    if (!m) return true;
+    return (
+      m.isEditorsPick ||
+      m.isPopular ||
+      m.moods.includes("Thought-provoking") ||
+      m.moods.includes("Inspiring") ||
+      m.themes.includes("Wisdom") ||
+      m.themes.includes("Compassion")
+    );
+  });
+
+  const finalCandidates = meaningful.length > 0 ? meaningful : unread;
+  const pick = finalCandidates[Math.floor(Math.random() * finalCandidates.length)];
+  loadStory(pick.id);
+  showToast(`Surprise pick: ${pick.title}`);
 }
 
 function markStoryAsRead(storyId) {
@@ -899,6 +1379,10 @@ function initKeyboardShortcuts() {
     const sidebarToggle = document.getElementById("mobile-sidebar-toggle");
 
     if (e.key === "Escape") {
+      if (state.fullscreen) {
+        toggleFullscreenReading(false);
+        return;
+      }
       if (submitModal && submitModal.classList.contains("active")) {
         submitModal.classList.remove("active");
         return;
@@ -926,6 +1410,12 @@ function initKeyboardShortcuts() {
     if ((submitModal && submitModal.classList.contains("active")) ||
         (notifyModal && notifyModal.classList.contains("active")) ||
         (sourcesOverlay && sourcesOverlay.classList.contains("active"))) {
+      return;
+    }
+
+    if ((e.key === "f" || e.key === "F") && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      toggleFullscreenReading();
       return;
     }
 

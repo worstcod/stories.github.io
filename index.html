@@ -32,30 +32,70 @@
       <button class="pixel-btn small" id="theme-toggle" title="Toggle dark e-ink mode">[ DARK MODE ]</button>
       <button class="pixel-btn small" id="open-sources-btn" title="View story sources">[ SOURCES ]</button>
       <button class="pixel-btn small" id="font-cycle-btn" title="Cycle font style">[ FONT ]</button>
+      <button class="pixel-btn small" id="fullscreen-toggle-btn" title="Toggle full-screen reading mode (F)" aria-pressed="false">[ FULL SCREEN ]</button>
       <button class="pixel-btn small" id="open-submit-btn" title="Submit a new story">[ ADD STORY ]</button>
       <button class="pixel-btn small" id="subscribe-notify-btn" title="Subscribe to daily stories">[ DAILY STORY ]</button>
     </div>
   </header>
 
-  <!-- Categories Bar (Top) -->
+  <!-- Category Groups (Single or Multi-Select) -->
+  <section class="explore-groups-bar" aria-label="Category groups">
+    <div class="explore-groups-grid" id="explore-groups-grid">
+      <button class="group-card" type="button" data-group="indian-wisdom" aria-pressed="false">
+        <span class="group-title">Indian Wisdom</span>
+        <span class="group-sub">Jataka · Panchatantra · Epics</span>
+      </button>
+      <button class="group-card" type="button" data-group="zen-taoism" aria-pressed="false">
+        <span class="group-title">Zen &amp; Taoism</span>
+        <span class="group-sub">Koans · Parables · Philosophy</span>
+      </button>
+      <button class="group-card" type="button" data-group="world-folklore" aria-pressed="false">
+        <span class="group-title">World Folklore</span>
+        <span class="group-sub">African · Japanese · Sufi</span>
+      </button>
+      <button class="group-card" type="button" data-group="ancient-scriptures" aria-pressed="false">
+        <span class="group-title">Ancient Scriptures</span>
+        <span class="group-sub">Upanishads · Bible · Torah</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Categories & Filters Bar -->
   <div class="categories-bar">
     <span class="cat-label">CATEGORIES:</span>
     <div class="category-tabs">
-      <button class="cat-tab active" data-category="all">ALL</button>
-      <button class="cat-tab" data-category="flash">FLASH (&lt; 1 MIN)</button>
-      <button class="cat-tab" data-category="mid">MID (1-3 MINS)</button>
-      <button class="cat-tab" data-category="deep">DEEP (3+ MINS)</button>
+      <button class="cat-tab active" type="button" data-category="all" aria-pressed="true">ALL</button>
+      <button class="cat-tab" type="button" data-category="flash" aria-pressed="false">FLASH (&lt; 1 MIN)</button>
+      <button class="cat-tab" type="button" data-category="mid" aria-pressed="false">MID (1-3 MINS)</button>
+      <button class="cat-tab" type="button" data-category="deep" aria-pressed="false">DEEP (3+ MINS)</button>
+    </div>
+    <div class="filter-controls-inline">
+      <button class="pixel-btn small" type="button" id="toggle-filters-btn" aria-expanded="false" aria-controls="filters-drawer">[ + FILTERS ]</button>
+      <button class="pixel-btn small" type="button" id="clear-filters-btn" hidden>[ CLEAR ALL ]</button>
     </div>
   </div>
 
-  <!-- Random Action Selector Bar -->
+  <!-- Collapsible Faceted Multi-Filter Drawer -->
+  <section class="filters-drawer" id="filters-drawer" aria-label="Story filters" hidden></section>
+
+  <!-- Discovery & Random Action Bar -->
   <div class="random-action-bar">
-    <button class="pixel-btn" id="random-story-btn">[ READ RANDOM STORY ]</button>
-    <span class="random-hint">Gets a random unread story from the active category</span>
+    <div class="random-actions-left">
+      <button class="pixel-btn" type="button" id="random-story-btn">[ READ RANDOM STORY ]</button>
+      <button class="pixel-btn small" type="button" id="surprise-me-btn" title="Pick a meaningful unread story from highlighted wisdom tales">[ SURPRISE ME ]</button>
+    </div>
+    <div class="discovery-pills" id="discovery-pills" aria-label="Discovery views">
+      <button class="cat-tab active" type="button" data-view="all" aria-pressed="true">ALL STORIES</button>
+      <button class="cat-tab" type="button" data-view="popular" aria-pressed="false">MOST POPULAR</button>
+      <button class="cat-tab" type="button" data-view="recent" aria-pressed="false">RECENTLY ADDED</button>
+      <button class="cat-tab" type="button" data-view="picks" aria-pressed="false">EDITOR'S PICKS</button>
+      <button class="cat-tab" type="button" data-view="unread" aria-pressed="false">UNREAD</button>
+    </div>
   </div>
 
   <!-- Main Workspace Layout -->
   <main class="main-layout">
+    <button class="pixel-btn small exit-fullscreen-btn" type="button" id="exit-fullscreen-btn" hidden title="Exit full-screen reading mode (Esc)">[ EXIT FULL SCREEN ]</button>
     
     <!-- Left Reading Panel -->
     <section class="reading-panel" id="reading-pane">
@@ -419,6 +459,7 @@
   <script src="stories/ramayana.js"></script>
   <script src="stories/upanishad.js"></script>
   <script src="stories-index.js"></script>
+  <script src="story-meta.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

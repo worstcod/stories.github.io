@@ -1,6 +1,6 @@
 // RetroStories Service Worker — Offline-First E-Ink Archive
 
-const CACHE_NAME = "retrostories-pwa-v1";
+const CACHE_NAME = "retrostories-pwa-v2";
 
 const CORE_ASSETS = [
   "./",
@@ -8,6 +8,7 @@ const CORE_ASSETS = [
   "./style.css",
   "./app.js",
   "./stories-index.js",
+  "./story-meta.js",
   "./manifest.webmanifest",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
