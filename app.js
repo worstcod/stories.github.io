@@ -53,7 +53,7 @@ let activeReadTimer = null;
 
 let state = {
   activeStoryId: null,
-  activeCategory: "all", // Synced summary of length filter ("all", "flash", "mid", "deep", or comma list)
+  activeCategory: "all", // "all", "flash", "mid", "deep"
   activeGroups: [],
   activeLengths: [],
   activeTraditions: [],
@@ -65,6 +65,7 @@ let state = {
   activeViews: [], // "recent", "read-history"
   unreadOnly: false,
   balancedRandom: true,
+  sortOrder: "default", // "default", "words-asc", "words-desc"
   fullscreen: false,
   searchQuery: "",
   readingHistory: {}, // { [storyId]: { readAt, method } }
@@ -86,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initFontCycle();
   initExploreGroups();
   initCategoryTabs();
-  initFiltersDrawer();
+  initDropdownFilters();
   initDiscoveryBar();
   initHistoryControls();
   initFullscreenMode();
@@ -328,12 +329,22 @@ function hasActiveFilters() {
     state.activeLengths.length > 0 ||
     state.activeViews.length > 0 ||
     state.unreadOnly ||
+    state.sortOrder !== "default" ||
     countAdvancedFilters() > 0
   );
 }
 
+const DROPDOWN_BASE_LABELS = {
+  activeTraditions: "Tradition",
+  activeRegions: "Region",
+  activeReadTimes: "Time",
+  activeThemes: "Theme",
+  activeMoods: "Mood",
+  activeAuthorTypes: "Author"
+};
+
 function syncFilterUI() {
-  state.activeCategory = state.activeLengths.length === 0 ? "all" : state.activeLengths.join(",");
+  state.activeCategory = state.activeLengths.length === 0 ? "all" : state.activeLengths[0];
 
   document.querySelectorAll(".group-card").forEach(btn => {
     const isActive = state.activeGroups.includes(btn.dataset.group);
@@ -364,23 +375,34 @@ function syncFilterUI() {
     btn.setAttribute("aria-pressed", String(isActive));
   });
 
-  document.querySelectorAll("#filters-drawer .filter-chip").forEach(chip => {
-    const facet = chip.dataset.facet;
-    const val = chip.dataset.value;
-    const list = state[facet];
-    const isActive = Array.isArray(list) && list.includes(val);
-    chip.classList.toggle("active", isActive);
-    chip.setAttribute("aria-pressed", String(isActive));
+  document.querySelectorAll("#dropdown-filters-bar .filter-dropdown").forEach(dd => {
+    const facet = dd.dataset.facet;
+    const selected = Array.isArray(state[facet]) ? state[facet] : [];
+    const trigger = dd.querySelector(".dropdown-trigger");
+    if (trigger) {
+      const base = DROPDOWN_BASE_LABELS[facet] || facet;
+      trigger.textContent = selected.length > 0 ? `${base} (${selected.length}) ▾` : `${base} ▾`;
+      trigger.classList.toggle("has-selection", selected.length > 0);
+    }
+    dd.querySelectorAll(".dropdown-option").forEach(opt => {
+      const val = opt.dataset.value;
+      const isSelected = selected.includes(val);
+      opt.classList.toggle("active", isSelected);
+      opt.setAttribute("aria-pressed", String(isSelected));
+      const checkSpan = opt.querySelector(".dd-check");
+      if (checkSpan) checkSpan.textContent = isSelected ? "✓" : "";
+    });
   });
 
-  const toggleBtn = document.getElementById("toggle-filters-btn");
-  const drawer = document.getElementById("filters-drawer");
-  if (toggleBtn && drawer) {
-    const count = countAdvancedFilters();
-    const isOpen = !drawer.hidden;
-    const prefix = isOpen ? "- FILTERS" : "+ FILTERS";
-    toggleBtn.textContent = count > 0 ? `[ ${prefix} (${count}) ]` : `[ ${prefix} ]`;
-    toggleBtn.setAttribute("aria-expanded", String(isOpen));
+  const sortBtn = document.getElementById("sort-order-btn");
+  if (sortBtn) {
+    const sortLabels = {
+      "default": "[ SORT: DEFAULT ]",
+      "words-asc": "[ WORDS: SHORT ↑ ]",
+      "words-desc": "[ WORDS: LONG ↓ ]"
+    };
+    sortBtn.textContent = sortLabels[state.sortOrder] || "[ SORT: DEFAULT ]";
+    sortBtn.classList.toggle("active", state.sortOrder !== "default");
   }
 
   const balBtn = document.getElementById("balanced-toggle-btn");
@@ -396,9 +418,26 @@ function syncFilterUI() {
   }
 }
 
-function applyFiltersAndRefresh(toastMsg) {
+function closeAllDropdowns(exceptDropdown = null) {
+  document.querySelectorAll("#dropdown-filters-bar .filter-dropdown").forEach(dd => {
+    if (exceptDropdown && dd === exceptDropdown) return;
+    dd.classList.remove("open");
+    const menu = dd.querySelector(".dropdown-menu");
+    const trig = dd.querySelector(".dropdown-trigger");
+    if (menu) menu.hidden = true;
+    if (trig) trig.setAttribute("aria-expanded", "false");
+  });
+}
+
+function applyFiltersAndRefresh(toastMsg, syncReadingPane = false) {
   syncFilterUI();
   renderAccordionIndex();
+  if (syncReadingPane) {
+    const filtered = getFilteredStories();
+    if (filtered.length > 0 && !filtered.some(s => s.id === state.activeStoryId)) {
+      loadStory(filtered[0].id, { skipHistory: true, autoPreview: true });
+    }
+  }
   if (toastMsg) showToast(toastMsg);
 }
 
@@ -413,9 +452,11 @@ function clearAllFilters() {
   state.activeAuthorTypes = [];
   state.activeViews = [];
   state.unreadOnly = false;
+  state.sortOrder = "default";
   state.searchQuery = "";
   const searchBox = document.getElementById("search-box");
   if (searchBox) searchBox.value = "";
+  closeAllDropdowns();
   applyFiltersAndRefresh("All filters cleared");
 }
 
@@ -424,37 +465,39 @@ function initExploreGroups() {
   document.querySelectorAll(".group-card").forEach(card => {
     card.addEventListener("click", () => {
       toggleArrayFilter(state.activeGroups, card.dataset.group);
-      applyFiltersAndRefresh();
+      applyFiltersAndRefresh(null, true);
     });
   });
 }
 
-// --- Category Tabs Navigation (Single or Multi-Select) ---
+// --- Length Category Tabs & Word-Count Sorting ---
 function initCategoryTabs() {
   const tabs = document.querySelectorAll(".categories-bar .cat-tab");
-  const toggleFiltersBtn = document.getElementById("toggle-filters-btn");
+  const sortBtn = document.getElementById("sort-order-btn");
   const clearFiltersBtn = document.getElementById("clear-filters-btn");
-  const drawer = document.getElementById("filters-drawer");
 
   tabs.forEach(tab => {
     tab.addEventListener("click", () => {
       const cat = tab.dataset.category;
       if (cat === "all") {
         state.activeLengths = [];
+        state.sortOrder = "default";
       } else {
-        toggleArrayFilter(state.activeLengths, cat);
+        state.activeLengths = [cat];
+        state.sortOrder = cat === "deep" ? "words-desc" : "words-asc";
       }
       const label = state.activeLengths.length === 0
         ? "ALL"
-        : state.activeLengths.map(c => c.toUpperCase()).join(" + ");
-      applyFiltersAndRefresh(`Category set to: ${label}`);
+        : state.activeLengths[0].toUpperCase();
+      applyFiltersAndRefresh(`Length: ${label}`, true);
     });
   });
 
-  if (toggleFiltersBtn && drawer) {
-    toggleFiltersBtn.addEventListener("click", () => {
-      drawer.hidden = !drawer.hidden;
-      syncFilterUI();
+  if (sortBtn) {
+    sortBtn.addEventListener("click", () => {
+      const order = ["default", "words-asc", "words-desc"];
+      state.sortOrder = order[(order.indexOf(state.sortOrder) + 1) % order.length];
+      applyFiltersAndRefresh();
     });
   }
 
@@ -465,10 +508,10 @@ function initCategoryTabs() {
   }
 }
 
-// --- Faceted Filters Drawer ---
-function initFiltersDrawer() {
-  const drawer = document.getElementById("filters-drawer");
-  if (!drawer) return;
+// --- Dropdown Filters Bar (Tradition, Region, Time, Theme, Mood, Author) ---
+function initDropdownFilters() {
+  const bar = document.getElementById("dropdown-filters-bar");
+  if (!bar) return;
 
   const traditions = [...new Set(STORIES_INDEX.map(s => s.author))].sort();
   const opts = typeof FACET_OPTIONS !== "undefined" ? FACET_OPTIONS : {
@@ -479,72 +522,83 @@ function initFiltersDrawer() {
     authorTypes: []
   };
 
-  const rows = [
-    {
-      label: "Tradition",
-      facet: "activeTraditions",
-      items: traditions.map(t => ({ value: t, label: t }))
-    },
-    {
-      label: "Country / Region",
-      facet: "activeRegions",
-      items: opts.regions.map(r => ({ value: r, label: r }))
-    },
-    {
-      label: "Reading Time",
-      facet: "activeReadTimes",
-      items: opts.readTimes.map(rt => ({ value: rt.id, label: rt.label, title: rt.hint }))
-    },
-    {
-      label: "Theme",
-      facet: "activeThemes",
-      items: opts.themes.map(th => ({ value: th, label: th }))
-    },
-    {
-      label: "Mood",
-      facet: "activeMoods",
-      items: opts.moods.map(m => ({ value: m, label: m }))
-    },
-    {
-      label: "Author",
-      facet: "activeAuthorTypes",
-      items: opts.authorTypes.map(a => ({ value: a, label: a }))
-    }
+  const facets = [
+    { label: "Tradition", facet: "activeTraditions", items: traditions.map(t => ({ value: t, label: t })) },
+    { label: "Region", facet: "activeRegions", items: opts.regions.map(r => ({ value: r, label: r })) },
+    { label: "Time", facet: "activeReadTimes", items: opts.readTimes.map(rt => ({ value: rt.id, label: rt.label, title: rt.hint })) },
+    { label: "Theme", facet: "activeThemes", items: opts.themes.map(th => ({ value: th, label: th })) },
+    { label: "Mood", facet: "activeMoods", items: opts.moods.map(m => ({ value: m, label: m })) },
+    { label: "Author", facet: "activeAuthorTypes", items: opts.authorTypes.map(a => ({ value: a, label: a })) }
   ];
 
-  drawer.innerHTML = "";
-  rows.forEach(row => {
-    const rowDiv = document.createElement("div");
-    rowDiv.className = "filter-row";
+  bar.innerHTML = "";
+  const rowDiv = document.createElement("div");
+  rowDiv.className = "dropdown-filters-row";
 
-    const labelEl = document.createElement("span");
-    labelEl.className = "filter-row-label";
-    labelEl.textContent = row.label;
+  const titleSpan = document.createElement("span");
+  titleSpan.className = "dropdown-filter-label";
+  titleSpan.textContent = "FILTERS:";
+  rowDiv.appendChild(titleSpan);
 
-    const chipsDiv = document.createElement("div");
-    chipsDiv.className = "filter-chips";
+  facets.forEach(group => {
+    const dd = document.createElement("div");
+    dd.className = "filter-dropdown";
+    dd.dataset.facet = group.facet;
 
-    row.items.forEach(item => {
-      const chip = document.createElement("button");
-      chip.type = "button";
-      chip.className = "filter-chip";
-      chip.dataset.facet = row.facet;
-      chip.dataset.value = item.value;
-      chip.setAttribute("aria-pressed", "false");
-      chip.textContent = item.label;
-      if (item.title) chip.title = item.title;
+    const trigger = document.createElement("button");
+    trigger.type = "button";
+    trigger.className = "dropdown-trigger";
+    trigger.setAttribute("aria-expanded", "false");
+    trigger.textContent = `${group.label} ▾`;
 
-      chip.addEventListener("click", () => {
-        toggleArrayFilter(state[row.facet], item.value);
-        applyFiltersAndRefresh();
+    const menu = document.createElement("div");
+    menu.className = "dropdown-menu";
+    menu.hidden = true;
+
+    group.items.forEach(item => {
+      const opt = document.createElement("button");
+      opt.type = "button";
+      opt.className = "dropdown-option";
+      opt.dataset.facet = group.facet;
+      opt.dataset.value = item.value;
+      opt.setAttribute("aria-pressed", "false");
+      if (item.title) opt.title = item.title;
+
+      const labelEl = document.createElement("span");
+      labelEl.textContent = item.label;
+      const checkEl = document.createElement("span");
+      checkEl.className = "dd-check";
+      opt.appendChild(labelEl);
+      opt.appendChild(checkEl);
+
+      opt.addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleArrayFilter(state[group.facet], item.value);
+        applyFiltersAndRefresh(null, true);
       });
-
-      chipsDiv.appendChild(chip);
+      menu.appendChild(opt);
     });
 
-    rowDiv.appendChild(labelEl);
-    rowDiv.appendChild(chipsDiv);
-    drawer.appendChild(rowDiv);
+    trigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const willOpen = menu.hidden;
+      closeAllDropdowns(dd);
+      menu.hidden = !willOpen;
+      dd.classList.toggle("open", willOpen);
+      trigger.setAttribute("aria-expanded", String(willOpen));
+    });
+
+    dd.appendChild(trigger);
+    dd.appendChild(menu);
+    rowDiv.appendChild(dd);
+  });
+
+  bar.appendChild(rowDiv);
+
+  document.addEventListener("click", (e) => {
+    if (!bar.contains(e.target)) {
+      closeAllDropdowns();
+    }
   });
 }
 
@@ -713,13 +767,32 @@ function initSidebar() {
   });
 }
 
+function getStoryWordCount(story) {
+  const meta = STORY_META[story.id];
+  if (meta && typeof meta.wordCount === "number") return meta.wordCount;
+  return (story.content || "").trim().split(/\s+/).filter(Boolean).length;
+}
+
+function getWordLengthCategory(wordCount) {
+  if (wordCount < 150) return "flash";
+  if (wordCount <= 500) return "mid";
+  return "deep";
+}
+
 function formatReadTime(wordCount, compact = false) {
   if (wordCount < 150) return compact ? "< 1m" : "< 1 min read";
-  const mins = Math.max(1, Math.ceil(wordCount / 200));
+  if (wordCount <= 500) {
+    const mins = Math.min(3, Math.max(1, Math.ceil(wordCount / 200)));
+    return compact ? `${mins}m` : `${mins} min read`;
+  }
+  if (wordCount <= 600) {
+    return compact ? "3+m" : "3+ min read";
+  }
+  const mins = Math.ceil(wordCount / 200);
   return compact ? `${mins}m` : `${mins} min read`;
 }
 
-// Multi-Facet Filter Engine (Intersection across facets, Union within multi-select options)
+// Multi-Facet Filter Engine + Strict Word-Count Filter & Sorting
 function getFilteredStories() {
   const groupsList = typeof STORY_GROUPS !== "undefined" ? STORY_GROUPS : [];
   const activeGroupObjects = state.activeGroups.length > 0
@@ -728,8 +801,8 @@ function getFilteredStories() {
 
   const results = STORIES_INDEX.filter(story => {
     const meta = STORY_META[story.id];
-    const wordCount = meta ? meta.wordCount : (story.content || "").trim().split(/\s+/).filter(Boolean).length;
-    const category = (meta ? meta.lengthCategory : (story.category || (wordCount < 150 ? "flash" : wordCount <= 500 ? "mid" : "deep"))).toLowerCase();
+    const wordCount = getStoryWordCount(story);
+    const category = getWordLengthCategory(wordCount);
 
     if (activeGroupObjects.length > 0) {
       const inAnyGroup = activeGroupObjects.some(g => g.collections.has(story.author));
@@ -802,6 +875,10 @@ function getFilteredStories() {
       const db = (STORY_META[b.id] && STORY_META[b.id].addedDate) || "";
       return db.localeCompare(da);
     });
+  } else if (state.sortOrder === "words-asc") {
+    results.sort((a, b) => getStoryWordCount(a) - getStoryWordCount(b));
+  } else if (state.sortOrder === "words-desc") {
+    results.sort((a, b) => getStoryWordCount(b) - getStoryWordCount(a));
   }
 
   return results;
@@ -815,9 +892,16 @@ function renderAccordionIndex() {
   const filteredStories = getFilteredStories();
   const countEl = document.getElementById("search-count");
   if (countEl) {
-    countEl.textContent = hasActiveFilters()
-      ? `${filteredStories.length} ${filteredStories.length === 1 ? "STORY" : "STORIES"} SHOWN`
-      : "";
+    if (hasActiveFilters()) {
+      const sortSuffix = state.sortOrder === "words-asc"
+        ? " · SHORTEST FIRST"
+        : state.sortOrder === "words-desc"
+        ? " · LONGEST FIRST"
+        : "";
+      countEl.textContent = `${filteredStories.length} ${filteredStories.length === 1 ? "STORY" : "STORIES"}${sortSuffix}`;
+    } else {
+      countEl.textContent = "";
+    }
   }
 
   const prevBtn = document.getElementById("prev-story-btn");
@@ -846,11 +930,16 @@ function renderAccordionIndex() {
   
   authors.forEach(author => {
     const authorStories = authorGroups[author];
+    if (state.sortOrder === "words-asc") {
+      authorStories.sort((a, b) => getStoryWordCount(a) - getStoryWordCount(b));
+    } else if (state.sortOrder === "words-desc") {
+      authorStories.sort((a, b) => getStoryWordCount(b) - getStoryWordCount(a));
+    }
     const itemDiv = document.createElement("div");
     itemDiv.className = "accordion-item";
     itemDiv.dataset.author = author;
     
-    // Check if search query is active to auto-expand
+    // Auto-expand if searching or actively filtering by word-count/facet
     const isSearching = state.searchQuery.length > 0;
     const isExpanded = Boolean(isSearching || state.expandedAuthors[author]);
     
@@ -879,7 +968,7 @@ function renderAccordionIndex() {
       const isRead = state.readStories.includes(story.id);
       const isActive = story.id === state.activeStoryId;
       
-      const wordCount = story.content.trim().split(/\s+/).filter(Boolean).length;
+      const wordCount = getStoryWordCount(story);
       const readTime = formatReadTime(wordCount, true);
 
       const li = document.createElement("li");
@@ -892,7 +981,7 @@ function renderAccordionIndex() {
       liLeft.textContent = story.title;
       const rtSpan = document.createElement("span");
       rtSpan.className = "sidebar-read-time";
-      rtSpan.textContent = `(${readTime})`;
+      rtSpan.textContent = state.sortOrder !== "default" ? `(${wordCount}w · ${readTime})` : `(${readTime})`;
       liLeft.appendChild(rtSpan);
       const markSpan = document.createElement("span");
       markSpan.className = "story-read-mark";
@@ -1017,22 +1106,24 @@ function loadStory(storyId, options = {}) {
   }
 
   const meta = STORY_META[storyObj.id];
-  const wordCount = meta ? meta.wordCount : (storyObj.content || "").trim().split(/\s+/).filter(Boolean).length;
+  const wordCount = getStoryWordCount(storyObj);
   const readTimeLabel = formatReadTime(wordCount, false);
   const dailyStory = getDailyWisdomStory();
   const isDailyStory = dailyStory && dailyStory.id === storyObj.id;
 
-  const tagsList = [];
-  if (isDailyStory) tagsList.push(`WISDOM OF THE DAY · ${getLocalDateKey()}`);
-  if (meta) {
-    tagsList.push(meta.region);
-    tagsList.push(meta.authorType);
-    if (meta.moods.length > 0) tagsList.push(meta.moods[0]);
-    if (meta.themes.length > 0) tagsList.push(meta.themes[0]);
-  }
-  const tagsHtml = tagsList.length > 0
-    ? `<div class="story-tags">${tagsList.map(t => `<span class="story-tag-pill">${escapeHtml(t)}</span>`).join("")}</div>`
+  // Keep reading header clean & quiet; place full interactive tags cleanly at the bottom
+  const dailyBadgeHtml = isDailyStory
+    ? `<div class="story-tags"><span class="story-tag-pill active">WISDOM OF THE DAY · ${escapeHtml(getLocalDateKey())}</span></div>`
     : "";
+
+  const bottomTagItems = [{ facet: "activeTraditions", value: storyObj.author, label: storyObj.author }];
+  if (meta) {
+    bottomTagItems.push({ facet: "activeRegions", value: meta.region, label: meta.region });
+    bottomTagItems.push({ facet: "activeReadTimes", value: meta.readTimeBucket, label: readTimeLabel });
+    bottomTagItems.push({ facet: "activeAuthorTypes", value: meta.authorType, label: meta.authorType });
+    meta.themes.slice(0, 3).forEach(th => bottomTagItems.push({ facet: "activeThemes", value: th, label: th }));
+    meta.moods.slice(0, 2).forEach(md => bottomTagItems.push({ facet: "activeMoods", value: md, label: md }));
+  }
 
   let sourceHtml = "";
   if (storyObj.source && storyObj.source.book) {
@@ -1060,9 +1151,10 @@ function loadStory(storyId, options = {}) {
           <span>•</span>
           <span>${wordCount} words</span>
         </div>
-        ${tagsHtml}
+        ${dailyBadgeHtml}
       </div>
       <div class="story-body" id="story-text-body"></div>
+      <div class="story-bottom-tags" id="story-bottom-tags"><span class="story-tags-label">TAGS:</span></div>
       ${sourceHtml}
       
       <!-- Story Navigation & Utility Buttons -->
@@ -1090,6 +1182,29 @@ function loadStory(storyId, options = {}) {
     });
   } else {
     bodyEl.textContent = storyObj.content;
+  }
+
+  // Render clickable bottom tags wired directly to the dropdown filter state
+  const bottomTagsEl = document.getElementById("story-bottom-tags");
+  if (bottomTagsEl && typeof document.createElement === "function") {
+    bottomTagItems.forEach(tag => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "story-tag-pill";
+      const list = state[tag.facet];
+      if (Array.isArray(list) && list.includes(tag.value)) {
+        btn.classList.add("active");
+      }
+      btn.dataset.facet = tag.facet;
+      btn.dataset.value = tag.value;
+      btn.textContent = tag.label;
+      btn.addEventListener("click", () => {
+        toggleArrayFilter(state[tag.facet], tag.value);
+        btn.classList.toggle("active", state[tag.facet].includes(tag.value));
+        applyFiltersAndRefresh(`Filter: ${tag.label}`);
+      });
+      bottomTagsEl.appendChild(btn);
+    });
   }
   
   // Bind navigation, read toggle, copy link, share, and fullscreen buttons
@@ -1787,6 +1902,10 @@ function initKeyboardShortcuts() {
     const sidebarToggle = document.getElementById("mobile-sidebar-toggle");
 
     if (e.key === "Escape") {
+      if (document.querySelector("#dropdown-filters-bar .filter-dropdown.open")) {
+        closeAllDropdowns();
+        return;
+      }
       if (state.fullscreen) {
         toggleFullscreenReading(false);
         return;

@@ -62,9 +62,9 @@
     </div>
   </section>
 
-  <!-- Categories & Filters Bar -->
+  <!-- Length Categories & Word-Count Sort Bar -->
   <div class="categories-bar">
-    <span class="cat-label">CATEGORIES:</span>
+    <span class="cat-label">LENGTH:</span>
     <div class="category-tabs">
       <button class="cat-tab active" type="button" data-category="all" aria-pressed="true">ALL</button>
       <button class="cat-tab" type="button" data-category="flash" aria-pressed="false">FLASH (&lt; 1 MIN)</button>
@@ -72,13 +72,13 @@
       <button class="cat-tab" type="button" data-category="deep" aria-pressed="false">DEEP (3+ MINS)</button>
     </div>
     <div class="filter-controls-inline">
-      <button class="pixel-btn small" type="button" id="toggle-filters-btn" aria-expanded="false" aria-controls="filters-drawer">[ + FILTERS ]</button>
+      <button class="pixel-btn small" type="button" id="sort-order-btn" title="Sort stories by word count">[ SORT: DEFAULT ]</button>
       <button class="pixel-btn small" type="button" id="clear-filters-btn" hidden>[ CLEAR ALL ]</button>
     </div>
   </div>
 
-  <!-- Collapsible Faceted Multi-Filter Drawer -->
-  <section class="filters-drawer" id="filters-drawer" aria-label="Story filters" hidden></section>
+  <!-- Dropdown Filters Bar (Tradition, Region, Time, Theme, Mood, Author) -->
+  <section class="dropdown-filters-bar" id="dropdown-filters-bar" aria-label="Story dropdown filters"></section>
 
   <!-- Discovery & Random Action Bar -->
   <div class="random-action-bar">

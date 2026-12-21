@@ -1,6 +1,6 @@
 // RetroStories Service Worker — Offline-First E-Ink Archive
 
-const CACHE_NAME = "retrostories-pwa-v4";
+const CACHE_NAME = "retrostories-pwa-v5";
 
 const NETWORK_FIRST_PATHS = new Set([
   "/",
