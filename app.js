@@ -33,6 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initSwipeGestures();
   initKeyboardShortcuts();
   initSourcesOverlay();
+  initServiceWorker();
   
   // Set initial layout
   renderAccordionIndex();
@@ -79,6 +80,13 @@ function loadStateFromLocalStorage() {
   }
 }
 
+function updateThemeColorMeta(isInverted) {
+  const metaThemeColor = document.querySelector('meta[name="theme-color"]');
+  if (metaThemeColor) {
+    metaThemeColor.setAttribute("content", isInverted ? "#1a1a1a" : "#faf8f5");
+  }
+}
+
 function initThemeAndFont() {
   const body = document.body;
   const themeToggle = document.getElementById("theme-toggle");
@@ -87,9 +95,11 @@ function initThemeAndFont() {
   if (state.theme === "inverted") {
     body.classList.add("inverted-mode");
     themeToggle.textContent = "[ LIGHT MODE ]";
+    updateThemeColorMeta(true);
   } else {
     body.classList.remove("inverted-mode");
     themeToggle.textContent = "[ DARK MODE ]";
+    updateThemeColorMeta(false);
   }
   
   // Apply initial font
@@ -101,10 +111,12 @@ function initThemeAndFont() {
       state.theme = "inverted";
       body.classList.add("inverted-mode");
       themeToggle.textContent = "[ LIGHT MODE ]";
+      updateThemeColorMeta(true);
     } else {
       state.theme = "light";
       body.classList.remove("inverted-mode");
       themeToggle.textContent = "[ DARK MODE ]";
+      updateThemeColorMeta(false);
     }
     localStorage.setItem("retro_theme", state.theme);
     showToast(`Theme set to ${state.theme} contrast`);
@@ -825,18 +837,55 @@ function triggerSimulatedNotification(silent = false) {
     tag: "daily-story",
     requireInteraction: true
   };
-  
-  const notification = new Notification("RetroStories Daily Story", options);
-  
-  notification.onclick = function(event) {
-    event.preventDefault();
-    window.focus();
-    loadStory(randomStory.id);
-    notification.close();
+
+  const showViaWindow = () => {
+    const notification = new Notification("RetroStories Daily Story", options);
+    notification.onclick = function(event) {
+      event.preventDefault();
+      window.focus();
+      loadStory(randomStory.id);
+      notification.close();
+    };
   };
+
+  if ("serviceWorker" in navigator && window.location.protocol !== "file:") {
+    navigator.serviceWorker.getRegistration()
+      .then(reg => {
+        if (reg && reg.active) {
+          return reg.showNotification("RetroStories Daily Story", {
+            ...options,
+            icon: "./icons/icon-192.png",
+            data: { storyId: randomStory.id }
+          });
+        }
+        showViaWindow();
+      })
+      .catch(() => showViaWindow());
+  } else {
+    showViaWindow();
+  }
 
   if (!silent) {
     showToast("Notification sent!");
+  }
+}
+
+// --- Offline PWA Service Worker Registration ---
+function initServiceWorker() {
+  if (!("serviceWorker" in navigator) || window.location.protocol === "file:") return;
+
+  navigator.serviceWorker.addEventListener("message", (event) => {
+    if (event.data && event.data.type === "LOAD_STORY" && event.data.storyId) {
+      loadStory(event.data.storyId);
+    }
+  });
+
+  if (document.readyState === "complete") {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  } else {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
   }
 }
 

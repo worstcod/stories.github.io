@@ -2,7 +2,7 @@
 
 A quiet, distraction-free digital archive of **1,055 short stories and wisdom tales** across **18 spiritual, philosophical, and world folklore traditions**, designed with a minimalist monochrome e-ink aesthetic.
 
-Because stories load as local JavaScript data modules via `stories-index.js`, you can run the archive locally simply by opening `index.html` in any browser—no backend or build step required—or host it directly on GitHub Pages.
+Because stories load as local JavaScript data modules via `stories-index.js`, you can run the archive locally simply by opening `index.html` in any browser, host it directly on GitHub Pages, or install it as an **offline-capable Progressive Web App (PWA)**.
 
 ---
 
@@ -16,7 +16,7 @@ Because stories load as local JavaScript data modules via `stories-index.js`, yo
 
 ## Key Features
 
-- **Monochrome E-Ink Reader:** Light paper and inverted dark-contrast modes (`prefers-color-scheme` aware), Serif / Sans / Mono typography cycling, `<1m` / `mid` / `deep` length filters, and distraction-free `@media print` output.
+- **Offline-First PWA & E-Ink Reader:** Installable on desktop and mobile (`manifest.webmanifest` + Service Worker caching all `1,055` stories for full offline reading), light paper and inverted dark-contrast modes, Serif / Sans / Mono typography cycling, `<1m` / `mid` / `deep` length filters, and distraction-free `@media print` output.
 - **Instant Search & Navigation:** Full-text search across titles, traditions, and bodies, keyboard navigation (`ArrowLeft` / `ArrowRight` for stories, `Esc` to close modals/search), URL persistence (`?story=<id>`), and non-repeating random unread selection.
 - **Source Transparency:** Every curated tale links to its historical edition, translator/compiler, and public-domain or Creative Commons license terms.
 
