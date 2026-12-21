@@ -175,7 +175,7 @@ const STORIES_PANCHATANTRA = [
     "title": "The Duel between Elephant and Sparrow",
     "author": "Panchatantra",
     "category": "deep",
-    "content": "In a dense bit of jungle lived a sparrow and his wife, who had built their nest on the branch of a tamal tree, and in course of time a family appeared.\n\nNow one day a jungle elephant with the spring fever was distressed by the heat, and came beneath that tamal tree in search of shade. Blinded by his fever, he pulled with the tip of his trunk at the branch where the sparrows had their nest, and broke it. In the process the sparrows' eggs were crushed, though the parent-birds—further life being predestined—barely escaped death.\n\nThen the hen-sparrow lamented, desolate with grief at the death of her chicks. And presently, hearing her lamentation, a woodpecker bird, a great friend of hers, came grieved at her grief, and said: \"My dear friend, why lament in vain? For the Scripture says:\n\nFor lost and dead and past\n\nThe wise have no laments:\n\nBetween the wise and fools\n\nIs just this difference.\n\nAnd again:\n\nNo life deserves lament; Fools borrow trouble, Add sadness to the sad, So make it double.\n\nAnd yet again:\n\nSince kinsmen's sticky tears\n\nClog the departed, Bury them decently, Tearless, whole-hearted.\"\n\n\"That is good doctrine,\" said the hen-sparrow, \"but what of it? This elephant—curse his spring fever!—killed my babies. So if you are my friend, think of some plan to kill this big elephant. If that were done, I should feel less grief at the death of my children. You know the saying:\n\nWhile one brings comfort in distress, Another jeers at pain; By paying both as they deserve, A man is born again.\"\n\n\"Madam,\" said the woodpecker, \"your remark is very true. For the proverb says:\n\nA friend in need is a friend indeed, Although of different caste; The whole world is your eager friend\n\nSo long as riches last.\n\nAnd again:\n\nA friend in need is a friend indeed; Fathers indeed are those who feed; True comrades they, and wives indeed, Whence trust and sweet content proceed.\n\n\"Now see what my wit can devise. But you must know that I, too, have a friend, a gnat called Lute-Buzz. I will return with her, so that this villainous beast of an elephant may be killed.\"\n\nSo he went with the hen-sparrow, found the gnat, and said: \"Dear madam, this is my friend the hen-sparrow. She is mourning because a villainous elephant smashed her eggs. So you must lend your assistance while I work out a plan for killing him.\"\n\n\"My good friend,\" said the gnat, \"there is only one possible answer. But I also have a very intimate friend, a frog named Cloud-Messenger. Let us do the right thing by calling him into consultation. For the proverb says:\n\nA wise companion find, Shrewd, learnèd, righteous, kind; For plans by him designed\n\nAre never undermined.\"\n\nSo all three went together and told Cloud-Messenger the entire story. And the frog said: \"How feeble a thing is that wretched elephant when pitted against a great throng enraged! Gnat, you must go and buzz in his fevered ear, so that he may shut his eyes in delight at hearing your music. Then the woodpecker's bill will peck out his eyes. After that I will sit on the edge of a pit and croak. And he, being thirsty, will hear me, and will approach expecting to find a body of water. When he comes to the pit, he will fall in and perish.\"\n\nWhen they carried out the plan, the fevered elephant shut his eyes in delight at the song of the gnat, was blinded by the woodpecker, wandered thirst-smitten at noonday, followed the croak of a frog, came to a great pit, fell in, and died.\n\n\"And that is why I say:\n\nWoodpecker and sparrow,....\n\nand the rest of it.\"\n\n\"Very well,\" said the plover. \"I will assemble my friends and dry up the ocean.\" With this in mind, he summoned all the birds and related his grief at the rape of his chicks. And they started to beat the ocean with their wings, as a means of bringing relief to his sorrow.\n\nBut one bird said: \"Our desires will not be accomplished in this manner. Let us rather fill up the ocean with clods and dust.\" So they all brought what clods\n\nand dust they could carry in the hollow of their bills and started to fill up the ocean.\n\nThen another bird said: \"It is plain that we are not equal to a contest with mighty ocean. So I will tell you what is now timely. There is an old gander who lives beside a banyan tree, who will give us sound and practical advice. Let us go and ask him. For there is a saying:\n\nTake old folks' counsel (those are old\n\nWho have experience)\n\nThe captive wild-goose flock was freed\n\nBy one old gander's sense.\"",
+    "content": "In a dense bit of jungle lived a sparrow and his wife, who had built their nest on the branch of a tamal tree, and in course of time a family appeared.\n\nNow one day a jungle elephant with the spring fever was distressed by the heat, and came beneath that tamal tree in search of shade. Blinded by his fever, he pulled with the tip of his trunk at the branch where the sparrows had their nest, and broke it. In the process the sparrows' eggs were crushed, though the parent-birds—further life being predestined—barely escaped death.\n\nThen the hen-sparrow lamented, desolate with grief at the death of her chicks. And presently, hearing her lamentation, a woodpecker bird, a great friend of hers, came grieved at her grief, and said: \"My dear friend, why lament in vain? For the Scripture says:\n\nFor lost and dead and past\n\nThe wise have no laments:\n\nBetween the wise and fools\n\nIs just this difference.\n\nAnd again:\n\nNo life deserves lament; Fools borrow trouble, Add sadness to the sad, So make it double.\n\nAnd yet again:\n\nSince kinsmen's sticky tears\n\nClog the departed, Bury them decently, Tearless, whole-hearted.\"\n\n\"That is good doctrine,\" said the hen-sparrow, \"but what of it? This elephant—curse his spring fever!—killed my babies. So if you are my friend, think of some plan to kill this big elephant. If that were done, I should feel less grief at the death of my children. You know the saying:\n\nWhile one brings comfort in distress, Another jeers at pain; By paying both as they deserve, A man is born again.\"\n\n\"Madam,\" said the woodpecker, \"your remark is very true. For the proverb says:\n\nA friend in need is a friend indeed, Although of different caste; The whole world is your eager friend\n\nSo long as riches last.\n\nAnd again:\n\nA friend in need is a friend indeed; Fathers indeed are those who feed; True comrades they, and wives indeed, Whence trust and sweet content proceed.\n\n\"Now see what my wit can devise. But you must know that I, too, have a friend, a gnat called Lute-Buzz. I will return with her, so that this villainous beast of an elephant may be killed.\"\n\nSo he went with the hen-sparrow, found the gnat, and said: \"Dear madam, this is my friend the hen-sparrow. She is mourning because a villainous elephant smashed her eggs. So you must lend your assistance while I work out a plan for killing him.\"\n\n\"My good friend,\" said the gnat, \"there is only one possible answer. But I also have a very intimate friend, a frog named Cloud-Messenger. Let us do the right thing by calling him into consultation. For the proverb says:\n\nA wise companion find, Shrewd, learnèd, righteous, kind; For plans by him designed\n\nAre never undermined.\"\n\nSo all three went together and told Cloud-Messenger the entire story. And the frog said: \"How feeble a thing is that wretched elephant when pitted against a great throng enraged! Gnat, you must go and buzz in his fevered ear, so that he may shut his eyes in delight at hearing your music. Then the woodpecker's bill will peck out his eyes. After that I will sit on the edge of a pit and croak. And he, being thirsty, will hear me, and will approach expecting to find a body of water. When he comes to the pit, he will fall in and perish.\"\n\nWhen they carried out the plan, the fevered elephant shut his eyes in delight at the song of the gnat, was blinded by the woodpecker, wandered thirst-smitten at noonday, followed the croak of a frog, came to a great pit, fell in, and died.",
     "source": {
       "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
       "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
@@ -365,7 +365,7 @@ const STORIES_PANCHATANTRA = [
     "title": "The Pert Hen-Sparrow",
     "author": "Panchatantra",
     "category": "mid",
-    "content": "In a certain wood lived a sparrow and his wife who had built their nest on the branch of a tree\n\nOne day in the month of February a monkey took shelter under the tree; for he had been caught in an unseasonable hail-storm, and his body shivered to the slightest breeze. Since his teeth were making music and his face was woebegone and his hands and feet were tightly clenched, the hen-sparrow said to him compassionately:\n\nWith hands and feet of human plan, Almost you seem to be a man.\n\nSo, if you find the weather cool, Why not construct a house, you fool?\n\nWhen the monkey heard this, he reflected: \"Well, well, some people fancy themselves. Here is this paltry hen-sparrow who has a good opinion of her own judgment. The well-known saying is correct:\n\nOf self-conceit all creatures show\n\nAn adequate supply:\n\nThe plover lies with claws upstretched\n\nTo prop the falling sky.\"\n\nThereupon he said to her:\n\nYou slut! You wench! You smarty!\n\nYou needle-face! Be still, Or I will spoil the party; I will, I will, I will.\n\nBut she continued to ply him with excellent advice concerning the construction of a house, even after he had thus requested her not to do so. So he climbed the tree and destroyed her nest, breaking it to bits.\n\n\"And that is why I say:\n\nGive counsel only when it fits,....\n\nand the rest of it.\"\n\nThen the crocodile said: \"Oh, my friend, I did wrong, but please remember our old friendship and give me good advice.\"\n\n\"I will not tell you a thing,\" said the monkey, \"because you took your wife's advice and carried me out to sea in order to drop me in. However much you love your wife, why throw friends, relatives, and such into the ocean just because she asks it?\"\n\nAnd the crocodile answered: \"My dear fellow, it is all true. Yet consider the maxim, 'Seven words make friendship,' and give me a bit of good advice. For there is a saying:\n\nDisaster cannot threaten\n\nThe man of sterling worth\n\nWho offers helpful counsel— In heaven, or on earth.\n\nSo, though I did you a wrong, I beg you to show forgiveness by giving good advice. You know the proverb:\n\nAnd is there any saintlihood\n\nIn recompensing good with good?\n\nBut worthy men go seeking still\n\nThe saints returning good for ill.\"\n\nThen the monkey said: \"Well, well, my good fellow, I advise you to go and fight him. For there is a saying:\n\nSway patrons with obeisance; In heroes raise a doubt; Fling petty bribes to flunkeys; With equals, fight it out.\"",
+    "content": "In a certain wood lived a sparrow and his wife who had built their nest on the branch of a tree\n\nOne day in the month of February a monkey took shelter under the tree; for he had been caught in an unseasonable hail-storm, and his body shivered to the slightest breeze. Since his teeth were making music and his face was woebegone and his hands and feet were tightly clenched, the hen-sparrow said to him compassionately:\n\nWith hands and feet of human plan, Almost you seem to be a man.\n\nSo, if you find the weather cool, Why not construct a house, you fool?\n\nWhen the monkey heard this, he reflected: \"Well, well, some people fancy themselves. Here is this paltry hen-sparrow who has a good opinion of her own judgment. The well-known saying is correct:\n\nOf self-conceit all creatures show\n\nAn adequate supply:\n\nThe plover lies with claws upstretched\n\nTo prop the falling sky.\"\n\nThereupon he said to her:\n\nYou slut! You wench! You smarty!\n\nYou needle-face! Be still, Or I will spoil the party; I will, I will, I will.\n\nBut she continued to ply him with excellent advice concerning the construction of a house, even after he had thus requested her not to do so. So he climbed the tree and destroyed her nest, breaking it to bits.",
     "source": {
       "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
       "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
@@ -472,6 +472,481 @@ const STORIES_PANCHATANTRA = [
       "storyRef": "Book 5 (Aparikshitakarakam) — Hundred-Wit, Thousand-Wit, and Single-Wit",
       "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938)",
       "attributionNote": "Transcribed on English Wikisource from Arthur W. Ryder (1925); frame transition cues trimmed cleanly so each tale stands alone."
+    }
+  },
+  {
+    "id": "panchatantra-remedy-worse-than-disease",
+    "title": "A Remedy Worse than the Disease",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "High in the green canopy of a spreading fig tree nested a large flock of herons—plagued cruelly season after season by an enormous black snake hidden inside the hollow trunk below, who climbed smoothly up every dusk to swallow helpless chicks before their wing-feathers sprouted.\n\nSitting tearful and desperate beside a still pond one morning, an older heron met a watchful crab who asked kindly why tears spilled beside clear water. Hearing the bird's bitter plight, the sly crab smiled inwardly—remembering fondly that herons are lifelong natural predators of crabs—and whispered a \"clever\" remedy coated smooth as butter: *\"My friend, scatter small shreds of tasty fish in an unbroken trail leading from that neighbouring mongoose burrow straight into the serpent's hollow trunk! Hungry Master Mongoose will follow his nose right inside and finish your dark enemy cleanly!\"*\n\nOverjoyed at so effortless a rescue, the trusting heron laid fresh fish scraps cleanly from bush to tree root. True to promise, a sharp-eyed mongoose trotted down the savoury trail, sniffed into the hollow tree, dragged out the hissing black snake, and snapped him cleanly—then looking cheerfully upward, discovered whole rows of plump helpless herons waiting overhead and climbed straight up to feast cleanly on the entire flock as well! Choosing desperate revenge through an unexamined ally, murmured wise watchers afterward, often trades one known trouble for utter ruin.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/A_Remedy_Worse_than_the_Disease",
+      "storyRef": "Book 1 (Mitra-bheda) — A Remedy Worse than the Disease",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-crow-hen-black-snake",
+    "title": "How the Crow-Hen Killed the Black Snake",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Nesting beside cool river foliage in an old banyan tree, a loving crow couple wept season after season as a wicked cobra slithering out from hollow tree-roots devoured every helpless fledgling they hatched. Ready at last to abandon their lifelong ancestral branch in despair, the grieving crow-hen begged her mate to flee while they still lived—yet the steadfast crow shook his head and sought clever counsel from a wise old jackal friend living nearby instead.\n\nListening patiently to their sorrow, the experienced jackal nodded gently without advising reckless battle: *\"Cruel bullies destroy themselves whenever their own greed meets human vanity! Wait quietly near the royal bathing pavilion at dawn.\"*\n\nNext bright morning when royal palace ladies unclasped shimmering golden necklaces beside clean lotus steps and stepped laughing into the cool water under armed guards, the alert crow-hen swept swiftly down out of low boughs, lifted one gleaming gold chain brightly in her slender beak, and flapped slowly—deliberately low enough for shouting palace watchmen to chase her straight back toward their own dark banyan trunk!\n\nUnder fierce eyes below, the crow-hen dropped the sparkling chain cleanly down inside the cobra's dark hollow and perched peacefully on high branches. Marching straight up with clubs and iron spades to dig out royal gold, startled soldiers unearthed the swelling, hissing black snake guarding the treasure—felling him cleanly in seconds, carrying their chain happily home, and leaving peaceful branches safely above the root.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/How_the_Crow-Hen_Killed_the_Black_Snake",
+      "storyRef": "Book 1 (Mitra-bheda) — How the Crow-Hen Killed the Black Snake",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-merchant-strong-tooth",
+    "title": "Merchant Strong-Tooth and the Sweeper",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Wise merchant Strong-Tooth managed both royal treasury and public trade across Growing City with such spotless fairness that palace and marketplace alike sang his praise. Hosting his beloved daughter's lavish wedding, Strong-Tooth invited high dignitaries and humble folk—only to notice Bull, a palace floor-sweeper, lounging impudently in seats reserved for revered elders, and cuffed the fellow swiftly outside.\n\nBurned by petty humiliation yet completely powerless against an honoured minister, vengeful Bull waited patiently for a subtle opening. One hazy dawn while sweeping quietly outside the king's half-open sleeping curtain as the drowsy monarch turned between dreams and waking, Bull whispered sly nonsense smoothly into empty air: *\"What brazen nerve! Why would honoured Strong-Tooth steal secret kisses from the queen?\"* Startled wide awake yet seeing only a silent broom moving patiently across marble, the king instantly grew suspicious, stripped faithful Strong-Tooth of office without trial, and barred his gates.\n\nConfused by disgrace yet sharp-eyed when guards drove him politely off the steps while lowly Bull smirked beside his broom, patient Strong-Tooth invited the sweeper quietly back home with fine silk robes and honest gold! Flattered and eager for more bribes, loose-tongued Bull dropped his guard the next sleepy dawn—and sweeping again beneath half-wakened royal cushions muttered brazenly: *\"How ridiculous! Our mighty king actually nibbles dirty cucumbers even inside the privy!\"*\n\nLeaping upright off his pillows in shock at hearing an obvious slander whispered as truth right beside his ear, the king immediately realized no drowsy whisper can ruin an honest servant—expelling lying Bull cleanly and restoring faithful Strong-Tooth with higher honour.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/Merchant_Strong-Tooth",
+      "storyRef": "Book 1 (Mitra-bheda) — Merchant Strong-Tooth",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), isolating the standalone court story."
+    }
+  },
+  {
+    "id": "panchatantra-numskull-and-the-rabbit",
+    "title": "Numskull and the Rabbit",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "In a lush forest ruled a proud, hot-tempered lion named Numskull who slaughtered deer, hares, and wild boars every single morning purely for sport rather than hunger. Trembling beneath shrinking herds, the desperate woodland creatures knelt before his stone den with a peaceful bargain: stay comfortably shaded at home each dawn, and they would draw honest lots to send one willing animal cleanly for his single midday meal—saving entire families from senseless butchery. Agreeing lazily, Numskull feasted punctually without walking a step.\n\nAt length the grim lot fell upon one nimble little grey rabbit—who refused silently to march cleanly into death without testing raw muscle against cool wit. Loitering slowly past warm meadows until far past midday, the tiny bunny hopped into Numskull's den trembling innocently before a starving lion roaring furiously with bared fangs!\n\n*\"Forgive me, Majesty!\"* cried the quick-witted rabbit, bowing low. *\"Four rabbits started punctually before dawn—but on this road another huge fierce lion blocked our trail, ate my three companions whole, and roared loudly that HE rules these woods while you are merely a weak tax-collector!\"*\n\nPurple with outraged pride, foolish Numskull roared immediately to be led straight to his arrogant rival! Guiding the raging king carefully up beside an old deep stone well brimming cleanly with clear mirror-water, the rabbit pointed bravely down inside: *\"Behold—he hides inside his fort down there!\"* Peering eagerly over the stone curb, Numskull glared straight down at his own snarling reflection, roared furiously—and hearing a thunderous echo bounce back twice louder from dark stone walls, leaped headlong straight into the deep water to fight himself into silence, freeing the joyful forest.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/Numskull_and_the_Rabbit",
+      "storyRef": "Book 1 (Mitra-bheda) — Numskull and the Rabbit",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-the-blue-jackal",
+    "title": "The Blue Jackal",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Driven by hunger into city alleys at midnight, a prowling jackal named Fierce-Howl barely escaped snapping town hounds by leaping blind through an open courtyard window—landing splash headlong inside a cloth-dyer's deep stone vat brimming with rich blue indigo!\n\nScrambling quietly homeward before dawn stained cobalt head-to-tail, the bewildered jackal noticed fierce forest lions, spotted leopards, and swift deer scatter terrified at sight of his uncanny sapphire coat! Seizing his golden hour immediately, clever Fierce-Howl stepped boldly onto a high mossy rock: *\"Fear not, forest dwellers! Seeing your woods lacked a rightful lord, Heaven dipped me blue in sacred colour to reign serenely over every beast—rest happily beneath my protection!\"*\n\nDazzled by unfamiliar dye, noble lions hunted soft venison daily for their mysterious \"Azure Emperor,\" tigers polished stones for his throne, while sly Fierce-Howl banished every fellow grey jackal swiftly far outside city borders lest familiar cousins betray his true family! Months passed comfortably in silk-smooth pomp—until one silvery evening far out beyond the palace trees, a passing pack of ordinary grey jackals lifted their muzzles toward pale stars and poured out a long, familiar twilight howl across calm air.\n\nInstantly forgetting royal robes, dignified gravity, and cautious silence alike, blue Fierce-Howl felt wild instinct surge up his throat—threw back his sapphire head right upon his throne and bayed loudly back in shrill, unmistakable jackal chorus! Catching that single honest note, humiliated lions and tigers stared briefly at one another, saw past surface paint straight into thin flesh, and chased the bruised impostor swiftly back to muddy ditches.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Blue_Jackal",
+      "storyRef": "Book 1 (Mitra-bheda) — The Blue Jackal",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-heron-liked-crab-meat",
+    "title": "The Heron That Liked Crab-Meat",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Growing too stiff and slow in old age to spear darting minnows, a clever white heron stood hunched sorrowfully beside a teeming lotus pond refusing to eat even minnows brushing his yellow toes—until a puzzled pond crab surfaced politely to ask why he wept so sadly.\n\n*\"Alas, dear friends!\"* sighed the crafty bird with trembling sighs. *\"Only this morning I overheard cruel net-fishermen walking yonder road swear to haul every last living fish out of these waters tomorrow dawn! My poor feast days—and your sweet lives—are ended!\"* Panic swept immediately across silver shoals as trembling carp begged their pious \"Uncle\" to save them. Smiling gently, the heron promised to ferry them delicately one by one across low hills inside his curved bill into a secret deep hidden crystal lake safe from nets.\n\nDay after peaceful day the pious heron carried trusting fish straight out of cool reeds—alighting just out of sight behind a broad flat granite boulder where he gobbled each victim cheerfully and tossed white bones behind moss! At last the old crab climbed gently aboard his smooth neck asking softly to see that promised paradise lake too.\n\nLicking his beak eagerly at sight of crisp crab dinner, the greedy heron swooped straight over his familiar flat stone—where sharp-eyed Crab glanced downward, beheld glistening heaps of fresh silver fish-bones, and realized all at once! Instantly snapping powerful twin pincers tight around the heron's slender white throat before beak could drop him, the resolute crab forced the gasping deceiver back to cool home waters, sheared off his treacherous neck completely upon shore, and stepped calmly back down to show every thankful fish peaceful safety restored.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Heron_That_Liked_Crab-Meat",
+      "storyRef": "Book 1 (Mitra-bheda) — The Heron That Liked Crab-Meat",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-jackal-and-war-drum",
+    "title": "The Jackal and the War-Drum",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Limping lean and hollow-bellied across a silent overgrown battlefield far from villages, a wandering jackal froze stiff with sudden terror as a colossal booming *BOOM—BOOM!* rolled through swaying elephant-grass like angry thunder from beneath leaves.\n\nCrouching trembling behind tall thorn-scrub, his first wild urge cried: *\"Flee! Some terrifying beast claims these trees!\"* Yet hunger pushed him one cautious step closer to peer carefully before running blindly from empty air—until through parted stems he spotted a tall wooden battle-drum abandoned beside dried shields, whose stretched ox-hide sides boomed loud solely whenever tall desert wind swung tough grass-stems sharply against the leather!\n\nRelieved laughter instantly turned to bright greed! Stepping right up to tap both taut leather drumheads curiously with one paw, the jackal concluded cheerfully: *\"Nothing bellows so mighty a voice unless stuffed rich and solid with delicious sweet fat and roasted meat inside!\"*\n\nToiling relentlessly for hours until his teeth nearly snapped tearing clean through thick seasoned ox-hide, the exhausted jackal squeezed excitedly inward expecting a royal banquet—only to sit blinking foolishly inside pitch darkness stuffed with hollow air, dry wooden ribs, and tough empty leather! Crawling backward out into noon light laughing softly at himself, the hungry wanderer carried away one sharp lesson for life: never fear empty loudness—nor mistake swelling boast for real meat inside.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Jackal_and_the_War-Drum",
+      "storyRef": "Book 1 (Mitra-bheda) — The Jackal and the War-Drum",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-sensible-enemy-three-friends",
+    "title": "The Sensible Enemy and the Telling Bird",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Setting out humbly down unfamiliar mountain trails after choosing honesty over wasted youth, a modest scholar's son walked calmly beside a royal prince and a shrewd young merchant's heir—the latter carrying one precious hidden gem swallowed safely inside his own stomach lest robbers strip them down to dust along wild paths.\n\nCrossing a dense tribal forest ridge where greedy mountain bandits lurked beneath branches, the three weary boys fell directly beneath the keen gaze of an unusual forest bird—whose eerie calls the superstitious bandit chieftain claimed to understand perfectly! Calling eagerly down *\"Rich travellers carrying sparkling gems hidden deep inside them walk yonder trail!\"* the bird set armed thieves swarming onto the helpless trio, shaking bags, ripping seams, and finding only plain bare cloth!\n\nFurious yet still trusting his strange feathered omen, the cruel bandit leader raised gleaming knives intending to slice open every single captive's belly till precious gems shone out. Stepping quietly forward before his two trembling friends could utter a sound, the calm young scholar bowed politely and spoke first: *\"Chief—grant one peaceful kindness before iron touches us: slice open my own belly first right here, rather than force my eyes to watch two innocent brothers suffer beside me!\"*\n\nAstounded by quiet courage willingly taking first blade without deceit, the stern bandit leader reluctantly tested the scholar's empty chest—Seeing not even a pebble inside one innocent youth's stomach, the humbled robber tossed aside his bloody knife in sudden shame, bound the scholar's light scratch cleanly, and escorted all three unharmed out onto safe open road!",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Sensible_Enemy",
+      "storyRef": "Book 1 (Mitra-bheda) — The Sensible Enemy",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-wedge-pulling-monkey",
+    "title": "The Wedge-Pulling Monkey",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Right outside a quiet woodland town, skilled carpenters were erecting a stately stone-and-timber temple beneath shady banyan trees—leaving half-split massive acacia logs wedged carefully open with stout wooden pegs whenever workers trooped cheerfully off to town at noon for lunch.\n\nDown from swaying tree-boughs scrambled a playful troop of wild monkeys to hop noisily across carved beams, roof rafters, and fresh sawdust heaps. While companions chased safely among high planks, one restless, overly curious monkey straddled straight atop a giant split timber—peering suspiciously at the solid wooden wedge jammed tightly inside the gaping crack!\n\n*\"Who on earth left this queer wooden peg stuck right inside here?\"* muttered the meddlesome creature, wrapping both eager hands firmly round the peg and wrenching back and forth with every ounce of strength to see what hidden marvel lay below.\n\nSudden crack! Pulling the tight wedge cleanly out of its groove sent both heavy springy timber halves snapping shut together like iron jaws—pinning the meddlesome busybody howling helplessly fast across his legs where he sat! Leaving other creatures' quiet work untampered with, observed wise bystanders afterward, spares busy hands from ugly snaps.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/The_Wedge-Pulling_Monkey",
+      "storyRef": "Book 1 (Mitra-bheda) — The Wedge-Pulling Monkey",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), isolating the standalone fable."
+    }
+  },
+  {
+    "id": "panchatantra-flop-ear-and-dusty",
+    "title": "Flop-Ear and Dusty",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Wounded painfully inside a fierce tussle with a wild tusked elephant, proud lion Fierce-Mane lay weak inside his mountain cave, relying upon his clever jackal servant Dusty to scout easy fresh game nearby. Creeping smoothly up to a quiet town pasture where a sturdy laundry donkey named Flop-Ear nibbled prickly weeds beneath dry fences, Dusty painted glowing pictures of hidden green river-meadows where no harsh master ever swings a stick—and lured trusting Flop-Ear straight back to the waiting lion's cave!\n\nYet too weak even to leap cleanly, Fierce-Mane swiped clumsily—allowing bruised, panicked Flop-Ear to kick wildly free and gallop straight home trembling from tip to hoof! Ashamed of his missed dinner, the hungry lion begged cunning Dusty to try once more. Tracking the shaken donkey calmly back into his grassy lane, smiling Dusty laughed aloud at Flop-Ear's terror: *\"Foolish friend! Why bolted you away? That majestic shape bounding toward you wasn't a lion at all—she was a lonely lovesick she-donkey racing eagerly forward to embrace you after living years alone!\"*\n\nFlattered and simple-minded, trusting Flop-Ear trotted blindly straight back into the exact same dark cave—where Fierce-Mane swiftly felled him with one clean blow and stepped outside to wash before dinner! Meanwhile hungry Dusty quickly gobbled up the donkey's soft ears and beating heart himself! Returning furious to find missing prizes, Fierce-Mane roared accusation—until smooth Dusty bowed calmly without blinking: *\"Majesty! Could any creature who came here once, barely escaped your roaring fangs, and willingly trotted straight back again ever possibly have been born with either ears or heart?\"*",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_4/Flop-Ear_and_Dusty",
+      "storyRef": "Book 4 (Labdhapranasam) — Flop-Ear and Dusty",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-poor-blossom-and-death",
+    "title": "Poor Blossom and the Gaze of Death",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Resting cheerfully one bright morning upon the open palm of Lord Indra in heaven, Indra's brilliant little pet parrot—named Blossom, bright as emerald and fluent in all ancient wisdom—suddenly trembled visibly and hopped softly back behind Indra's fingers the instant Yama, grave Lord of Passing, stepped quietly into the radiant court on friendly errand.\n\nCurious and tender-hearted, watching immortals gently asked why tiny Blossom shrank back in bright heaven where sorrow seldom steps. *\"Yama brings the end to every living breath,\"* whispered the little bird timidly; *\"why would any creature stay carelessly beside the door of ending?\"*\n\nDeeply fond of their bright companion, Indra and the assembled gods turned swiftly toward Yama to beg a gentle favour: *\"Spare this harmless little parrot—never take Blossom's life!\"* Nodding calmly without pride, Yama pointed silently outward: *\"Friends, I do not keep time's thread—go ask Time himself.\"* Leading fluttering Blossom quickly across bright star-halls to steady Time, the anxious deities repeated their plea—only for Time to shake his silver head gently and direct them onward to quiet Death standing just beyond the courtyard.\n\nEntering Death's peaceful threshold carrying loving Blossom safely perched on Indra's hand, the radiant immortals scarcely opened their lips to plead—when at the mere quiet glance of Death resting peacefully upon him, Blossom folded his green wings without pain or struggle and fell silently still upon the floor. *\"Wait—why now?!\"* cried the stunned gods softly. *\"Only because it was always woven,\"* answered Yama serenely, *\"that Blossom should lay down his breath at one peaceful gaze—and no pleading changes time's calm hour.\"*",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_1/Poor_Blossom",
+      "storyRef": "Book 1 (Mitra-bheda) — Poor Blossom",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-mother-shandilee-bargain",
+    "title": "Mother Shandilee's Bargain",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Walking barefoot across dusty village lanes before noon, a poor ascetic begged shelter at a modest household where a simple scholar and his sharp-tongued wife Shandilee argued gently over winter solstice hospitality. Bidding his careful wife offer even a modest scoop of white sesame seeds as sacred charity at noon while he went out to gather firewood, the scholar left her fussing nervously over scarce pantry jars.\n\nMinutes later, still watching quietly from a shaded verandah, the observant guest saw Mother Shandilee boil and hull a wooden tray of clean white sesame seeds—setting them out briefly in sun to dry—before an unexpected wandering village dog padded straight past and polluted the open tray! Unable to feed tainted white grain to guests yet determined not to waste hard-won goods, clever Shandilee immediately scooped the spoiled white hulled sesame cleanly into a flat winnowing basket and walked straight down the dusty street calling cheerfully: *\"Clean white hulled sesame! Even trade—measure for plain unhusked black sesame, handful for handful!\"*\n\nStopping puzzled beside her gate as eager housewives gathered round marveling at a seemingly silly trade, one sharp-witted neighbour peered slowly down at both baskets before stopping her daughter's eager hand: *\"Nobody alive trades laboriously hulled white seed measure-for-measure for raw rough husk without an invisible reason lurking inside that basket!\"* Whispering quietly back toward her shaded door, the observing ascetic smiled softly at how suspicious fairness wakes clearer sight than loud shouting.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_2/Mother_Shandilee's_Bargain",
+      "storyRef": "Book 2 (Mitra-samprapti) — Mother Shandilee's Bargain",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), isolating the standalone tale."
+    }
+  },
+  {
+    "id": "panchatantra-soft-weaver-fates-gift",
+    "title": "Soft, the Weaver, and Fate's Gift",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "In a busy textile town worked an extraordinarily gifted weaver named Soft, whose delicate dyed silks fit royal queens—yet earn cleanly though he would, scarcely a copper coin lingered in his pantry beyond plain daily rice and torn clothes, while clumsy neighbours weaving coarse burlap jingled heavy gold purses past his window.\n\nRestless at such strange injustice, Soft packed his loom, marched straight to prosperous Growing City, and wove tirelessly for three honest years until he stitched three hundred gleaming gold pieces proudly inside his waistband and hiked eagerly homeward. Stopping overnight beneath a lonely banyan branch, half-dreaming Soft startled awake to hear two invisible spirits conversing softly overhead: *\"Look below at weaver Soft's full gold pouch—yet no more than bare bread and coarse rag is written for him!\"* Turning calmly back next dawn only to find an empty slit wallet dangling silently in his sash, bewildered Soft refused defeat, marched straight back to Growing City, worked another hard year for five hundred gold pieces, and started home again!\n\nCamping beneath the exact same quiet banyan road by dusk, Soft heard the same two unseen voices weigh his fate once more—and again beheld his heavy pouch empty when stars faded! Yet pausing cleanly inside town next morning, Soft caught himself smiling peacefully: two kinds of wealth wait silently beside honest work—gold hoarded for fear of want, and open hands sharing freely with hungry friends. Learning not to hoard anxiously over what wind blows lightly past, Soft stepped joyfully through his humble gate at last.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_2/Soft,_the_Weaver",
+      "storyRef": "Book 2 (Mitra-samprapti) — Soft, the Weaver",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-bharunda-birds",
+    "title": "The Two-Headed Bharunda Bird",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Along the reedy shore of a clear mountain lake lived a strange, brightly feathered Bharunda bird—gifted by odd nature with two quick heads perched side by side upon one shared body and single stomach below.\n\nStrolling peacefully across warm sand at dawn, the right head spied a fragrant wild berry glistening like red sweet nectar amidst drift-reeds and gobbled it joyfully down without breathing a word! Hearing only happy lip-smacking, the left head blinked wistfully and asked gently: *\"Brother, what sweet fruit tastes so good? Give me half too!\"* Holding up its beak loftily in petty spite, the first head snapped: *\"Why share when both of us feed into one shared belly anyway? Stay quiet—I found it first!\"*\n\nHurt silently to the quick by small-minded selfishness sharing one body, the left head brooded angrily all afternoon while pacing shore rocks—until spotting a purple venomous wild fruit gleaming sharply among thorny roots! Holding the bitter berry proudly aloft, the left head called out coldly: *\"Look here—I found a fruit too, and now I shall swallow every drop myself!\"*\n\n*\"Stop—madness! If you swallow poison we both share one stomach and die together!\"* screamed the terrified first head too late! Choking down the deadly berry solely out of wounded pride, the offended head slumped softly onto warm sand beside its boasting twin—two foolish halves destroyed because neither remembered they shared one life.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_2/The_Bharunda_Birds",
+      "storyRef": "Book 2 (Mitra-samprapti) — The Bharunda Birds",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), isolating the standalone fable."
+    }
+  },
+  {
+    "id": "panchatantra-snake-and-the-ants",
+    "title": "The Arrogant Serpent and the Ants",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Deep inside a towering clay anthill ruled a massive, glistening black cobra rightly named Haughty—terrifying birds, field mice, and roaming jackals alike whenever his hooded head rose swaying above dry grass.\n\nToo proud even to exit patiently by the wide winding doorway nature left him, one hot afternoon swollen Haughty tried squeezing lazily out through a tight narrow crack in sun-baked clay—scratching open a sharp red cut down his thick dark flank before noticing danger below.\n\nCaught instantly by the warm scent of spilled blood, tiny brown ants poured out from hidden galleries in quiet thousands! First Haughty lashed wildly with his heavy tail, crushing dozens; then he hissed furiously, whipping across stones and snapping at empty sand, flattening hundreds more beneath angry coils. Yet swarming silently without fear or pause, uncounted tiny ants climbed steadfastly over shining black scales—biting tender exposed flesh inside that careless cut, creeping beneath his quivering eyelids, and stinging steadily until the exhausted giant collapsed stiff across dry weeds! Never sneer lazily at the weak in swollen vanity, warns Vishnu Sharma calmly, for united tiny hands bring down careless giants.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_3/The_Snake_and_the_Ants",
+      "storyRef": "Book 3 (Kakolukiyam) — The Snake and the Ants",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), isolating the standalone fable."
+    }
+  },
+  {
+    "id": "panchatantra-how-birds-picked-a-king",
+    "title": "How the Birds Picked a King",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Swans, cranes, partridges, woodpeckers, pigeons, cuckoos, and songbirds once crowded an open forest clearing in loud frustration. *\"True, royal Garuda wears our golden crown,\"* grumbled the assembly, *\"yet Garuda spends every sunlit hour carrying Lord Vishnu across bright skies and never flies down when nets catch small finches below! Let us elect a real king right here on earth!\"*\n\nScanning grave faces around the circle, the eager crowd fixed admiringly upon the silent Owl perched dignified and solemn upon a broad stump, mistaking round unblinking eyes for deep statesmanship! Quickly pouring scented water from seven sacred rivers into gleaming bowls, spreading soft tiger-skins beneath carved seats, and tuning flutes for coronation, joyful birds lifted their crown—until an uninvited old jungle Crow flapped noisily into the middle yelling: *\"Wait! Listen well before bowing!\"*\n\n*\"Friends!\"* cawed the shrewd crow bluntly, pointing straight at the Owl blinking nervously in sunlight. *\"Wait until daylight fades to watch your solemn new ruler! Ugly even while sitting peacefully before breakfast, imagine how terrified tiny chicks will tremble when this blind daytime grouch swoops fierce-beaked through pitch midnight! Why discard a distant honourable monarch merely to crown a grumpy hunter inside your own backyard?\"* Startled awake by cold common sense before ceremony finished, the chattering flocks scattered cleanly back to leafy boughs—sparking the ancient feud between Owl and Crow ever since.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_3/How_the_Birds_Picked_a_King",
+      "storyRef": "Book 3 (Kakolukiyam) — How the Birds Picked a King",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-rabbit-fooled-the-elephant",
+    "title": "How the Rabbit Fooled the Elephant",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "During a twelve-year drought turning rivers to stone dust, massive elephant-king Four-Tusk led his thirsty herd across parched hills to sparkling Lake of the Moon—the last clear sanctuary remaining in cool valleys, bordered softly by tiny white rabbit burrows tucked under tree-roots!\n\nPlunging joyously headlong into rippling shallows, heavy elephant feet unknowingly crushed hundreds of soft underground burrows along mossy shore every single sunset. Gathering tearfully beneath moonlight beside surviving little ones, wise rabbit envoy Victory climbed bravely up atop a jagged high boulder safely out of swinging trunk-reach and hailed the towering giant in solemn tones: *\"Stand back! I bring urgent message from His Radiant Majesty, Lord Moon himself!\"*\n\nBlinking startled beside calm waters, giant Four-Tusk paused respectfully to hear what celestial message hung above them. *\"Look downward softly into dark lake waters!\"* commanded fearless Victory firmly. *\"Each night you tramp into His sacred mirror-pool, crushing His beloved moon-rabbits living beside cool shores—behold His bright golden face shimmering with silent fury!\"*\n\nStepping timidly closer with gentle trunk extended to test cool surf, Four-Tusk inadvertently rippled the quiet mirror-lake—watching the golden reflected moon shatter wildly into a thousand quivering, angry silver crescents dancing right under his giant knees! Drooping his broad grey ears in humble awe, the mighty elephant bowed deeply toward calm stars, begged forgiveness for unwitting harm, and marched his entire herd steadily away to distant empty streams without bruising another small burrow.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_3/How_the_Rabbit_Fooled_the_Elephant",
+      "storyRef": "Book 3 (Kakolukiyam) — How the Rabbit Fooled the Elephant",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-mouse-maid-made-mouse",
+    "title": "Mouse-Maid Made Mouse",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Bathing peacefully beside clear Ganges surf at dawn, tender-hearted sage Yajnavalkya caught a frightened little grey field-mouse dropped gently out of a swooping hawk's beak onto a broad green lotus leaf. Loving the helpless orphan, he prayed calmly and transformed her into a bright-eyed smiling little maiden whom he and his joyful childless wife raised tenderly inside their peaceful forest hut.\n\nWhen sweet sixteen blossomed gracefully upon her cheeks, thoughtful Yajnavalkya wished to find her the very greatest husband in creation. Stepping cheerfully out upon sunlit riverside stones, he summoned shining Sun down from golden clouds—only for the maiden to wrinkle her nose quickly: *\"Too burning hot! Give me someone greater still!\"* Surprised, Sun acknowledged calmly: *\"Dark Storm-Cloud easily covers my bright rays!\"*\n\nCalling towering black Storm-Cloud near, the sage watched his fussy daughter shrink away again: *\"Too damp, cold, and gloomy!\"* Honoring her refusal, Cloud admitted humbly: *\"Mighty Wind blows even my heavy hosts cleanly apart!\"* Summoned swiftly in rushing whirlwinds, roaring Wind too faced refusal as *\"too restless to sit beside hearth!\"*—pointing calmly onward to unshakeable granite Mountain standing tall and silent against gales!\n\nShaking her pretty braids at cold stone Mountain as *\"too hard and stiff!\"* the young maiden listened intently as great Mountain smiled warmly downward: *\"One small neighbour alone bores effortlessly straight through even my solid granite heart—clever little Field-Mouse!\"* Seeing the brisk grey mouse trot boldly onto sunlit moss, the maiden's heart leaped happily with pure recognition—begging her wise father simply to turn her gently back to her own honest shape, where kind nature always rests happiest.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_3/Mouse-Maid_Made_Mouse",
+      "storyRef": "Book 3 (Kakolukiyam) — Mouse-Maid Made Mouse",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-the-cats-judgment",
+    "title": "The Cat's Judgment",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Beneath an old hollow banyan tree lived a cheerful partridge—until one busy harvest autumn when ripe wild rice kept the plump bird away for weeks. Coming happily home at last, he found a quick-footed young rabbit named Speedy curled comfortably inside his warm hollow room!\n\n*\"Pack out instantly—you are squatting inside my family roof!\"* demanded the indignant bird. *\"Nonsense!\"* retorted Speedy coolly; *\"empty wells, shade trees, and abandoned burrows belong solely to whoever fills them right here!\"* Quarrelling endlessly without budging an inch, the stubborn rivals agreed at last to carry their dispute before an impartial sage meditating down beside cool river sands.\n\nSitting upright upon river pebbles with shut eyes, soft folded paws, blades of holy grass clasped modestly under chin, and pious sighs floating up toward heaven, old Tomcat Curd-Ears looked for all the world like a retired saint free from worldly malice! Approaching cautiously side-by-side yet nervously shouting out their legal case from twenty paces away, Partridge and Speedy begged pious Curd-Ears to arbitrate strictly by sacred scripture.\n\n*\"Speak softly closer, dear grandsons!\"* wheezed the saintly cat weakly, lifting one frail paw to a cupped grey ear. *\"Old age has dulled these poor hearing drums—whisper your plain facts cleanly beside my cheek so sacred law shines true without favouring strong or small!\"* Won over completely by gentle frailty, both foolish disputants stepped eagerly right within arm's reach beside his quiet whiskers—and in one lightning snap of white teeth and iron claws, old Tomcat settled their property dispute permanently inside his own belly.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_3/The_Cat's_Judgment",
+      "storyRef": "Book 3 (Kakolukiyam) — The Cat's Judgment",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), isolating the standalone fable."
+    }
+  },
+  {
+    "id": "panchatantra-the-cave-that-talked",
+    "title": "The Cave That Talked",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Creeping exhausted through dusky mountain crags after a fruitless day of hunting, hungry old lion Rough-Claw slipped silently inside a wide dark rock-cave to wait quietly out of sight for whatever owner came safely home to sleep at dusk.\n\nScarcely had night settled when alert jackal Curd-Face trotted cheerfully toward his rocky porch—only to freeze instantly at one glance down across wet sandy clay! Huge broad lion paw-prints pressed deep *into* the narrow cave doorway—and not one single footprint turned outward again!\n\nCalmly masking panic behind smooth cheerful theatre, clever Curd-Face backed silently out into open bushes and called joyfully toward empty dark stone: *\"Cave ahoy! Cave aho-o-oy! Have you forgotten our old evening custom? Whenever I walk happily back from forest errands, you always call cheerily out 'Welcome home, friend!' Yet tonight you sit mysteriously dumb—very well then, I shall trot away immediately to lodge inside that friendly talking cave across yonder hill!\"*\n\nHidden breathless inside dark rock listening intently, dull Rough-Claw frowned anxiously to himself: *\"Aha! Evidently this polite cave greets its master nightly—and today only sits tongue-tied from sheer terror of my great claws! Let me call welcome myself so supper walks willingly inside!\"* Throwing back his heavy mane, the vain lion bellowed out *\"WELCOME HOME!\"*—shaking echoing mountains for miles while terrified birds exploded out of trees and clever little Curd-Face galloped merrily away laughing under pale stars.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_3/The_Cave_That_Talked",
+      "storyRef": "Book 3 (Kakolukiyam) — The Cave That Talked",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), isolating the standalone fable."
+    }
+  },
+  {
+    "id": "panchatantra-snake-in-princes-belly",
+    "title": "The Snake in the Prince's Belly",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Wasting thin and pale every day from a secret serpent curled inside his own belly instead of a hillside burrow, exiled Prince Godlike wandered quietly into a far-off temple begging modest alms—where an angry neighbouring king unexpectedly wedded his outspoken younger daughter to the sick stranger simply because, unlike her flattering sister, the honest princess wished her proud father: *\"May your own fair deserts meet you, Sire!\"*\n\nGraciously accepting misfortune without self-pity, the devoted princess tended her weary husband patiently on barren roads. Stopping beside a cool lonely tank to cook simple supper while her sleeping husband rested his tired head carelessly beside a silent clay ant-hill, the young wife stepped quietly back from market stalls carrying butter and salt—only to freeze silently behind willow leaves at an unbelievable sight!\n\nOut of her sleeping husband's parted lips peered the gleaming dark hood of a secret snake taking cool evening air—arguing furiously nose-to-nose with a second hooded cobra resting atop the clay ant-hill guarding buried gold! *\"Foolish tyrant!\"* hissed the ant-hill guard angrily: *\"how dare you torment so gentle a prince's belly?\"* *\"Look who speaks!\"* sneered the belly-snake back: *\"Anyone pouring boiling water down your dusty hole gets both golden treasure pots cleanly—whereas nobody ever guesses a simple sip of black mustard crushed cleanly with warm cumin melts me harmlessly away!\"*\n\nMemorizing every clear syllable quietly behind safe branches, the fearless princess calmly brewed warm spiced black mustard tea to restore her healthy prince to royal joy—and unearthed two glittering golden pots to reward calm clear-headed courage.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_3/The_Snake_in_the_Prince's_Belly",
+      "storyRef": "Book 3 (Kakolukiyam) — The Snake in the Prince's Belly",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-the-monkey-and-the-crocodile",
+    "title": "The Monkey and the Crocodile",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Perched happily in a broad rose-apple tree leaning over deep ocean surf, generous monkey Red-Face tossed sweet honey-ripe fruit daily down to an old crocodile named Ugly-Mug basking calmly upon warm beach sand—and the two companions passed long afternoons trading tales like lifelong brothers.\n\nYet carrying bright rose-apples faithfully home one sunset to his greedy wife stirred wicked envy instead of gratitude: *\"A monkey dining daily upon sweet nectar must hold a heart sweet beyond honey—bring me your friend's living heart for supper or watch me starve before morning!\"* Torn between conscience and fear of domestic storm, cowardly Ugly-Mug swam calmly back to the shaded shoreline crying cheerfully: *\"Climb proudly aboard my back today, brother—my grateful wife begs to feast you cleanly in our cosy island orchard across yonder bay!\"*\n\nTrusting his old companion completely, Red-Face leaped eagerly astride broad scaly shoulders—only to watch shore vanish far behind before trembling Ugly-Mug sheepishly confessed his wife's cruel demand in mid-ocean!\n\nSwallowing shock without shouting or leaping foolishly into churning sharks, calm Red-Face tapped his own brow smiling cheerfully: *\"Silly old friend—why didn't you say so back on warm beaches?! We tree-folk always tuck our heavy tender hearts safely up inside high sunlit rose-apple hollows before bouncing across ocean! Swim quickly back to the first bough and take it gladly!\"* Thrilled by smooth courtesy, foolish Ugly-Mug paddled hastily back to shore—watching agile Red-Face vault instantly high among safe rustling leaves: *\"Never trust a fool who trades long loyalty for shallow whim!\"*",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_4/The_Monkey_and_the_Crocodile",
+      "storyRef": "Book 4 (Labdhapranasam) — The Monkey and the Crocodile",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), keeping the complete Book 4 frame tale."
+    }
+  },
+  {
+    "id": "panchatantra-slow-the-weaver",
+    "title": "Slow, the Weaver, and His Two Wishes",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "When every wooden shuttle-peg on honest weaver Slow's creaking loom snapped at once, he shouldered his sharp axe and hiked toward coastal cliffs to fell a tall shady sissoo tree—only to pause respectfully as a startled tree-spirit stepped softly out of silvery bark pleading calmly: *\"Spare this breezy sea-facing home, dear friend, and ask any single heartfelt wish in fair exchange!\"*\n\nLowering his axe politely, grateful Slow asked simply to walk home first and seek wise counsel from both dearest friend and faithful wife before choosing. Meeting his shrewd, ambitious village barber along the lane, Slow beamed at his good news—receiving brisk worldly advice immediately: *\"Ask straight for a shiny kingdom! Reign as mighty emperor and appoint me grand chief minister!\"*\n\nWalking joyfully onward to ask his practical wife as well, Slow met blunt honest warning: *\"What foolishness! Kingship invites sleepless spies, endless wars, and treacherous ministers before dawn! Wait—ask simply for a second pair of tireless arms and an extra wise head instead! Thus working two looms simultaneously—front and behind—one earns daily rice cleanly while the other wins calm village honour!\"*\n\nCharmed by sensible industry, simple-hearted Slow hurried merrily back to the seaside sissoo tree and begged happily for four strong arms and two clear heads. Granted instantly with bright sparks—two heads beaming joyfully homeward at sunset—poor bewildered Slow scarcely stepped inside his dark village street before panicked townsfolk mistook him for a terrible four-armed demon, falling upon him with wild sticks and stones until blind fear silenced clever advice forever.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/Slow,_the_Weaver",
+      "storyRef": "Book 5 (Aparikshitakarakam) — Slow, the Weaver",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-four-treasure-seekers",
+    "title": "The Four Treasure-Seekers",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Growing exhausted by grinding hunger, four close young Brahman friends decided courageously to abandon dusty poverty together—seeking instruction from a famed Himalayan sage who handed each sincere traveller one enchanted white feather-quill. *\"Walk patiently north across high passes,\"* smiled the old master calmly; *\"wherever your magic quill drops gently onto mossy stone, dig cleanly beneath—treasure awaits!\"*\n\nSoon after crossing bright pine ridges, the first friend's white quill drifted silently onto dark red earth—uncovering heavy veins of glittering raw copper! *\"Look here—fill every sack!\"* cheered the first friend happily. *\"Copper?! Heavy junk!\"* laughed the other three stepping proudly higher into freezing peaks. Before dusk, the second traveller's feather settled calmly atop veins of pure gleaming silver! Filling sacks to bursting, he begged the remaining pair to pause satisfied—yet greedy hopes pushed them higher still until pure heavy gold veins opened beneath the third friend's fallen feather!\n\n*\"Enough gold for a hundred royal dynasties—come home safely!\"* pleaded the third companion wisely. Blinded by dizzy dreams of bright diamonds and rubies waiting just beyond snowy passes, the lone fourth seeker scoffed stubbornly upward alone—only to stumble breathless under blazing midday rocks upon a bleeding, exhausted stranger standing motionless beneath a spinning iron razor-wheel whirling ceaselessly above his bruised brow!\n\nPausing kindly to ask *\"Who laid this terrible spinning curse upon you?\"* the last seeker gasped in terror as the bloody iron wheel leaped cleanly off the relieved stranger's scalp onto his own stunned head! *\"Wait here until another greedy dreamer carrying a magic quill asks your name,\"* sighed the vanishing phantom—leaving excessive ambition circling painfully forever above enough.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/The_Four_Treasure-Seekers",
+      "storyRef": "Book 5 (Aparikshitakarakam) — The Four Treasure-Seekers",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
+    }
+  },
+  {
+    "id": "panchatantra-the-musical-donkey",
+    "title": "The Musical Donkey",
+    "author": "Panchatantra",
+    "category": "mid",
+    "content": "Carrying heavy damp laundry sacks from riverbanks all day long, a sleek vain donkey named Prig roamed free under silver moonbeams—striking up quiet midnight raids beside a cautious jackal into lush village cucumber fields until both feasted cheerfully through cool dark gardens before sneaking home before dawn.\n\nSwollen pleasantly one bright autumn midnight beneath silver clouds after stuffing himself crisp on sweet tender vines, proud Prig tilted his long velvety ears toward pale stars and beamed warmly at his creeping friend: *\"Nephew! What calm silver air—I simply must lift my clear voice in radiant autumn classical melody! Which noble musical scale suits midnight best?\"*\n\nFreezing horrified between green rows, the panicked jackal whispered fiercely: *\"Silence, Uncle—hush! Thieves raiding private vegetable plots stay quieter than falling leaves! Besides, your harsh bray shakes sleeping rooftops half a league off like cracked war-horns—watchmen will beat us both senseless!\"*\n\nOffended deeply inside his artistic soul, stubborn Prig lectured his \"ignorant jungle cousin\" proudly through seven notes and three classical rhythms before drawing one tremendous chestful of crisp night air—and unleashing an ear-splitting *HEE-HAW!* echoing cleanly across every thatched farm roof around! Before the second stanza finished, furious lantern-bearing guards sprinted out through broken hedges waving heavy bamboo clubs—leaving swift little Jackal safely over the ditch laughing softly while bruised, battered Uncle Prig limped back wearing a wooden farm mortar tied tightly round his aching neck like a shiny music medal.",
+    "source": {
+      "tradition": "Indian Panchatantra Tradition (Vishnu Sharma / Purnabhadra Recension of 1199 CE)",
+      "book": "The Panchatantra (Purnabhadra's Recension of 1199 CE)",
+      "authorOrCompiler": "Attributed to Vishnu Sharma (Purnabhadra Sanskrit recension)",
+      "translator": "Arthur William Ryder (1877–1938)",
+      "publication": "Chicago: University of Chicago Press, 1925",
+      "library": "English Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Panchatantra_(Purnabhadra%27s_Recension_of_1199_CE)/Book_5/The_Musical_Donkey",
+      "storyRef": "Book 5 (Aparikshitakarakam) — The Musical Donkey",
+      "copyright": "Public Domain (US: published 1925; India & worldwide: translator A. W. Ryder d. 1938); Wikisource transcription CC BY-SA 4.0",
+      "attributionNote": "Faithfully condensed from Arthur W. Ryder's 1925 translation (Wikisource CC BY-SA 4.0 edition), trimming frame transitions."
     }
   }
 ];

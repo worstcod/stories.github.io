@@ -474,5 +474,480 @@ const STORIES_HASIDIC = [
       "copyright": "Public domain worldwide (Israel Zangwill d. 1926 — published 1898; US & India life+60 expired)",
       "attributionNote": "Historical-literary Hasidic tale from Israel Zangwill's Dreamers of the Ghetto."
     }
+  },
+  {
+    "id": "hasidic-besht-candle-fat",
+    "title": "The Baal Shem Tov and the Candle of Forbidden Fat",
+    "author": "Hasidic Tales",
+    "content": "People often grow downcast, especially during prayer, because nagging doubts and scruples rise in their minds over some imagined fault. In this connection, Rebbe Nachman once told a story about the Baal Shem Tov.\n\nOne day, when the Baal Shem Tov stood up to pray, he found himself unable to form a single word. A disturbing thought kept haunting his mind: he was in the habit of lighting his pipe with a tallow candle made of forbidden fat, and the worry seized him that perhaps this meant he was guilty of breaking a prohibition.\n\nThe more earnestly he tried to pray and push the scruple away, the harder it pressed back upon him. Every time he began, that same anxious voice returned: Had he not sinned with the candle? Soon it was impossible for him to pray at all.\n\nSuddenly, the Baal Shem Tov leaped up and swore a solemn oath: he would always light his pipe with that very candle of forbidden fat! At once the tormenting spell broke, his mind cleared, and he stood before Heaven in joy. Indeed, it remained a known custom of the Baal Shem Tov to light his pipe with that tallow candle — refusing ever to let dark scruples drive the life out of prayer.",
+    "source": {
+      "tradition": "Hasidic (Breslov / Beshtian Tradition)",
+      "book": "Chayei Moharan (Life of Rebbe Nachman)",
+      "authorOrCompiler": "Rabbi Nathan Sternhartz of Breslov (1780–1844), recording teachings of Rebbe Nachman",
+      "translator": "Sefaria Community Translation",
+      "publication": "Sefaria Digital Library",
+      "library": "Sefaria",
+      "url": "https://www.sefaria.org/Chayei_Moharan.552",
+      "storyRef": "Chayei Moharan, Section 552.1",
+      "copyright": "CC0 1.0 Universal (Public Domain Dedication) via Sefaria Community Translation (https://creativecommons.org/publicdomain/zero/1.0/)",
+      "attributionNote": "Hasidic teaching story on breaking paralyzing guilt and scrupulosity in prayer (CC0 1.0)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-simple-man-every-word",
+    "title": "The Simple Attendant Who Remembered Every Word",
+    "author": "Hasidic Tales",
+    "content": "Rebbe Nachman once spoke of what happens when a person stays near a true tzaddik for many years, serving him and listening quietly to his remarks. At the time, many of those sayings and stories seem ordinary, with no clear bearing on the listener's own life. Yet years later, in one situation after another, the truth dawns upon him: \"So this is what my teacher was hinting to me long ago.\"\n\nTo illustrate this, the Rebbe told of a famous tzaddik whose household included a very simple, unlettered man. This attendant waited on the master day in and day out and heard countless teachings from his lips, understanding almost none of them. Yet he had wholehearted faith in his master, and served him with complete sincerity, holding fast to every word he heard.\n\nYears passed, and the tzaddik departed this world. Then, as the simple man met the trials and perplexities of daily life, one memory after another stirred inside him. Whenever a difficult choice arose, a quiet saying of his old master returned to his mind, and suddenly its hidden counsel shone clearly: \"This was what he meant!\"\n\nGuided step by step by the seeds planted in his youth, that unassuming attendant grew deeply devout and wise, until all the sincere people of the town chose him as their leader.",
+    "source": {
+      "tradition": "Hasidic (Breslov Tradition)",
+      "book": "Chayei Moharan (Life of Rebbe Nachman)",
+      "authorOrCompiler": "Rabbi Nathan Sternhartz of Breslov (1780–1844)",
+      "translator": "Sefaria Community Translation",
+      "publication": "Sefaria Digital Library",
+      "library": "Sefaria",
+      "url": "https://www.sefaria.org/Chayei_Moharan.544",
+      "storyRef": "Chayei Moharan, Section 544.1",
+      "copyright": "CC0 1.0 Universal (Public Domain Dedication) via Sefaria Community Translation (https://creativecommons.org/publicdomain/zero/1.0/)",
+      "attributionNote": "Hasidic story showing how patient humility and faithful listening bear wisdom long after the words are spoken (CC0 1.0)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-find-good-point",
+    "title": "Not Everything Is Dark: Find One Good Point",
+    "author": "Hasidic Tales",
+    "content": "A man once came to Rebbe Nachman in bitter despair, pouring out how miserable his conduct was. He longed with all his heart to turn toward God and mend his ways, yet every time he tried, his lower impulses seemed to grow even stronger. Days turned into years, and though he kept struggling, he felt he had fallen so low that nothing good remained inside him at all.\n\n\"Rebbe,\" he wept, \"everything I do is rotten. I am completely bad.\"\n\nInstead of offering gentle comfort, the Rebbe looked at him with startling simplicity and said, \"If everything in you is truly bad from top to bottom, then I have no one here to speak with.\"\n\nThe man froze in shock, then protested with sudden warmth, \"No! At times I still fight back! Sometimes I try with all my might to hold fast and take one step toward what is right!\"\n\n\"Even the slightest bit?\" asked the Rebbe.\n\n\"Yes, at least that much,\" the man insisted, feeling a spark of life stir in his chest.\n\n\"Then hold onto that small good point,\" said the Rebbe, and taught him the path of Azamra — searching for the single unspoiled note inside a person, and building a song out of that tiny flame of light.",
+    "source": {
+      "tradition": "Hasidic (Breslov Tradition)",
+      "book": "Chayei Moharan (Life of Rebbe Nachman)",
+      "authorOrCompiler": "Rabbi Nathan Sternhartz of Breslov (1780–1844)",
+      "translator": "Sefaria Community Translation",
+      "publication": "Sefaria Digital Library",
+      "library": "Sefaria",
+      "url": "https://www.sefaria.org/Chayei_Moharan.569",
+      "storyRef": "Chayei Moharan, Section 569.1 (Azamra / Likutey Moharan I:282)",
+      "copyright": "CC0 1.0 Universal (Public Domain Dedication) via Sefaria Community Translation (https://creativecommons.org/publicdomain/zero/1.0/)",
+      "attributionNote": "Breslov teaching incident illustrating Rebbe Nachman's practice of reviving despair through a single good point (CC0 1.0)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-awaken-from-sleep",
+    "title": "Why Stories Awaken Sleepers",
+    "author": "Hasidic Tales",
+    "content": "On the day Rebbe Nachman delivered his discourse opening with the tale-secret of Rabbi Shimon, he turned to his disciples and spoke plainly.\n\n\"Today I have said three things that run completely counter to what the world believes,\" he told them.\n\n\"First, people say that telling stories puts listeners to sleep. Yet I tell you that through sacred tales we awaken people from their deepest slumber.\n\n\"Second, the world says that mere spoken words cannot bring forth new life. Yet when a righteous teacher speaks true words that rouse a sleeping heart, even barren lives grow fruitful.\n\n\"Third, the world asks why a great spiritual teacher would ever need wealth. Yet there is a depth of contemplative generosity for which a person needs all the treasure of the earth, only to pour it out for others.\"\n\nHis disciples later remembered how earnestly the Rebbe asked that his tales be printed in the plain everyday Yiddish of ordinary men and women, so that whoever opened those pages in trouble might wake up and find new life waiting inside.",
+    "source": {
+      "tradition": "Hasidic (Breslov Tradition)",
+      "book": "Chayei Moharan (Life of Rebbe Nachman)",
+      "authorOrCompiler": "Rabbi Nathan Sternhartz of Breslov (1780–1844)",
+      "translator": "Sefaria Community Translation",
+      "publication": "Sefaria Digital Library",
+      "library": "Sefaria",
+      "url": "https://www.sefaria.org/Chayei_Moharan.25",
+      "storyRef": "Chayei Moharan, Section 25.1",
+      "copyright": "CC0 1.0 Universal (Public Domain Dedication) via Sefaria Community Translation (https://creativecommons.org/publicdomain/zero/1.0/)",
+      "attributionNote": "Rebbe Nachman's famous statement on the spiritual power of storytelling (CC0 1.0)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-two-ways-not-knowing",
+    "title": "Two Ways of Not Knowing the King",
+    "author": "Hasidic Tales",
+    "content": "The Baal Shem Tov once explained a line of the Sages: true knowledge begins when a person recognizes that he does not know. Yet there are two completely different kinds of not knowing, and he illustrated the difference with a parable.\n\nTwo men set out wishing to know the King.\n\nThe first man entered the royal courtyard, walked eagerly through every outer hall, studied the chambers, the treasures, and the craftsmanship of the palace, and only after searching through every room realized how far beyond his grasp the King Himself remained.\n\nThe second man stood outside the gate from the start. Hearing that no mortal mind could fully comprehend the King, he shrugged his shoulders and never crossed the threshold into a single hall.\n\nBoth men ended by saying, \"We do not know the King.\" Yet one stood in humble awe inside a palace full of wonders; the other stood empty-handed in the street, mistaking laziness for humility.",
+    "source": {
+      "tradition": "Hasidic (Early Beshtian Tradition)",
+      "book": "Keter Shem Tov (Crown of the Good Name)",
+      "authorOrCompiler": "Collected teachings of Rabbi Israel Baal Shem Tov (c. 1698–1760); compiled by Rabbi Aharon HaKohen of Apta (1794)",
+      "translator": "Sefaria Community Translation",
+      "publication": "Sefaria Digital Library",
+      "library": "Sefaria",
+      "url": "https://www.sefaria.org/Keter_Shem_Tov.1",
+      "storyRef": "Keter Shem Tov, Section 1.1.1",
+      "copyright": "CC0 1.0 Universal (Public Domain Dedication) via Sefaria Community Translation (https://creativecommons.org/publicdomain/zero/1.0/)",
+      "attributionNote": "Classic Beshtian parable distinguishing the ignorance of humble seeking from the ignorance of indifference (CC0 1.0)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-simpleton-and-king",
+    "title": "The Simpleton Who Became Governor",
+    "author": "Hasidic Tales",
+    "content": "Once in a city lived two wealthy merchants whose sons grew up in the same schoolhouse. One boy was sharp and full of clever worldly notions; the other was plain, open-hearted, and simple — not foolish, only free of guile. When their families fell into poverty, the clever son set out across the world seeking greatness in trade, philosophy, and high craft, never satisfied wherever he stood. The simple son stayed at home and quietly learned to stitch shoes.\n\nThough he earned little and often had only dry bread and water, he asked his wife cheerfully after prayer for his soup, his roast, and his goblet of wine, tasting each humble bite with genuine gratitude. Whenever mocked for his clumsy three-cornered stitching, he smiled without resentment, admiring his own modest work.\n\nMeanwhile the king of the realm chanced to read an old register listing only their nicknames: \"The Clever Man\" and \"The Simple Man.\" Curious to meet both, the king sent an envoy to each. When the governor proved corrupt, the king sought someone who would rule without crooked schemes, and appointed the Simple Man governor over the province and soon minister of state.\n\nYears later, the Simple Man discovered his clever boyhood friend fallen into mire and torment from his own restless pride and skepticism, and with a master's help rescued him at last — proving that wholeness of heart sees clearly where over-cleverness loses the way.",
+    "source": {
+      "tradition": "Hasidic (Breslov Tradition — Sippurei Ma'asiyot)",
+      "book": "Tales of Rabbi Nachman (Sippurei Ma'asiyot)",
+      "authorOrCompiler": "Rebbe Nachman of Breslov (1772–1810); recorded by Nathan Sternhartz (1780–1844)",
+      "translator": "Wikisource Contributors (adapted from Translation:Tales of Rabbi Nachman)",
+      "publication": "Wikisource digital edition (also mirrored in Sefaria)",
+      "library": "Wikisource / Sefaria",
+      "url": "https://en.wikisource.org/wiki/Translation:Tales_of_Rabbi_Nachman",
+      "storyRef": "Tale 9: The Clever Man and the Simple Man (Chakham ve-Tam)",
+      "copyright": "Licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0): original Hebrew/Yiddish work public domain; English translation shared under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+      "attributionNote": "Concise retelling grounded in Rebbe Nachman's tale contrasting cheerful simplicity with restless sophistry (CC BY-SA 4.0)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-heart-and-spring",
+    "title": "The Heart of the World and the Spring",
+    "author": "Hasidic Tales",
+    "content": "There stands a high Mountain, and upon the peak of the Mountain is a Stone, and out of that Stone flows a pure Spring.\n\nNow everything in creation has a heart, and the whole world itself has a Heart — a living form with face, hands, and feet. Even the smallest nail upon the foot of the World's Heart is more tender and alive than the heart of anything else.\n\nAt one end of the world stands the Mountain with its Spring; at the far end stands the Heart of the World. All day long the Heart gazes toward the Spring, burning with an unbearable longing to reach it, crying out without cease while the Spring yearns back toward the Heart.\n\nWhy, then, does the Heart not simply walk up the slope to the water? Because the moment the Heart draws near the foot of the Mountain, the high peak disappears from its sight; and if the Heart were to lose sight of the Spring for even a single instant, it would perish — and with it the life of the whole world.\n\nSo the Heart stands across the distance, scorched by the sun and faint with longing. Whenever its strength nearly fails, a Great Bird descends and spreads wide wings to shade it so it can draw one quiet breath before looking again toward the Spring. And thus the yearning of love, held awake across distance, keeps time itself alive.",
+    "source": {
+      "tradition": "Hasidic (Breslov Tradition — Sippurei Ma'asiyot)",
+      "book": "Tales of Rabbi Nachman (Sippurei Ma'asiyot)",
+      "authorOrCompiler": "Rebbe Nachman of Breslov (1772–1810); recorded by Nathan Sternhartz (1780–1844)",
+      "translator": "Wikisource Contributors (adapted from Translation:Tales of Rabbi Nachman)",
+      "publication": "Wikisource digital edition (also mirrored in Sefaria)",
+      "library": "Wikisource / Sefaria",
+      "url": "https://en.wikisource.org/wiki/Translation:Tales_of_Rabbi_Nachman",
+      "storyRef": "Tale 13: The Seven Beggars (The Sixth Day — The Heart and the Spring)",
+      "copyright": "Licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0): original Hebrew/Yiddish work public domain; English translation shared under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+      "attributionNote": "Faithful adaptation of the most celebrated mystical parable in Rebbe Nachman's Seven Beggars (CC BY-SA 4.0)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-peasant-betrothal",
+    "title": "The Secret Betrothal in Brody",
+    "author": "Hasidic Tales",
+    "content": "When young Israel, who would one day be known as the Baal Shem Tov, met the pious scholar Rabbi Abraham, he recognized that Abraham's daughter was meant to be his wife, and a betrothal deed was drawn up. Wishing his inner learning to remain hidden, Israel asked that every title of honour usually written beside a bridegroom's name be left off the contract.\n\nNot long afterward, Rabbi Abraham passed away on his journey home. His son Gershon, already a celebrated scholar in Brody, found the strange paper among his father's belongings and was dismayed to discover his sister betrothed to a man with no scholarly title at all. He urged her to break it off, but she refused to dishonour her father's word.\n\nWhen the wedding time arrived, Israel put on a coarse peasant sheepskin coat and appeared in Brody before his future brother-in-law, who was sitting as a respected magistrate. Mistaking him for a beggar, Gershon reached out to offer him alms.\n\nIsrael quietly declined the coin and asked for a private word. Only then did he reveal that he had come to claim his bride. Though astonished and displeased, Gershon honoured his sister's steadfastness. On the wedding morning, Israel confided his true path to his young wife alone, promising that hard years would come first — and that she would stand beside him when light followed darkness.",
+    "source": {
+      "tradition": "Hasidic (Early Beshtian Legends)",
+      "book": "Studies in Judaism, First Series — Essay I: \"The Chassidim\"",
+      "authorOrCompiler": "Solomon Schechter (1847–1915), retelling early Hasidic traditions",
+      "translator": "Author (English original)",
+      "publication": "Jewish Publication Society of America / A. & C. Black, 1896 (Project Gutenberg eBook #48890)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/48890",
+      "storyRef": "Studies in Judaism: Essay I \"The Chassidim\"",
+      "copyright": "Public domain worldwide (Solomon Schechter d. 1915 — published 1896; US & India life+60 expired)",
+      "attributionNote": "Early Hasidic legend of Israel Baal Shem Tov's humble marriage into the scholarly Kitover family of Brody."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-joy-over-scrupulosity",
+    "title": "Serve Without Melancholy",
+    "author": "Hasidic Tales",
+    "content": "Early Hasidic teachers noticed how often the most conscientious seekers fell into a quiet trap. Anxious never to slip in a single detail of law or custom, they watched themselves with trembling suspicion until every small mistake felt like ruin.\n\nWait, warned the Baal Shem Tov's circle — whose counsel is that? No messenger of heaven seeks to bury a human soul in gloom. God can only be truly served from a glad, confident heart, whereas endless brooding over whether we have fallen short breeds melancholy and despair, drying up all warmth and love.\n\nEven ordinary acts — eating, drinking, sleeping, speaking kindly to a neighbour — were meant to become living service when done in gratitude. A mechanical round of rules performed with heavy fear leaves the soul standing in the cold, while a single deed done with wholehearted joy kindles a fire that reaches heaven.",
+    "source": {
+      "tradition": "Hasidic (Early Beshtian Legends)",
+      "book": "Studies in Judaism, First Series — Essay I: \"The Chassidim\"",
+      "authorOrCompiler": "Solomon Schechter (1847–1915), retelling early Hasidic traditions",
+      "translator": "Author (English original)",
+      "publication": "Jewish Publication Society of America / A. & C. Black, 1896 (Project Gutenberg eBook #48890)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/48890",
+      "storyRef": "Studies in Judaism: Essay I \"The Chassidim\"",
+      "copyright": "Public domain worldwide (Solomon Schechter d. 1915 — published 1896; US & India life+60 expired)",
+      "attributionNote": "Hasidic teaching on hitlahabut (inner enthusiasm) and cheerful devotion over anxious gloom."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "hasidic-the-clever-rabbi",
+    "title": "The Clever Rabbi's Dread Oath",
+    "author": "Hasidic Tales",
+    "content": "A kindly nobleman once tested his loyal Jewish steward: \"Tell me the truth — do you love me with all your heart?\"\n\n\"Yes, my lord, as myself,\" answered the steward.\n\nThe Count smiled sadly. \"I do not blame you, for I know your rabbis command you in secret to use Christian blood for Passover loaves. If I were the only Christian left, you would think it your duty to kill me.\"\n\nShocked to the core, the simple steward swore that Jews bake Passover bread with pure grain and water only, guarding even against a drop of blood in meat or bleeding gums. Yet the Count trusted him as an honest man — and concluded the rabbis simply hid the dark secret from unlearned villagers. Worse still, hearing the Count speak with such calm conviction, the poor steward himself began to lose sleep, wondering in terror whether great scholars really knew something he did not!\n\nAt last he crept to his Rabbi in tears, begging to know the truth. Seeing that calm arguments could not uproot a fear planted so deep, the Rabbi told him to fast and keep vigil through the night.\n\nNext morning in the silent synagogue, the Rabbi lit black candles, put on his prayer-shawl in bare feet, opened the Ark, lifted a scroll of the Torah, and spoke a dreadful oath: if any Jew anywhere required blood for Passover, may every curse written in the Law fall upon his own head and house.\n\nThe steward collapsed weeping, healed at a stroke — astonished that a sage who had never sworn an oath in his life would risk Heaven's wrath just to bring peace back to one troubled soul.",
+    "source": {
+      "tradition": "East European Jewish & Hasidic Milieu Storytelling",
+      "book": "Yiddish Tales (Compiled and Translated by Helena Frank)",
+      "authorOrCompiler": "Traditional East European Jewish Folk Tale",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1912 (Project Gutenberg eBook #33707)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33707",
+      "storyRef": "A Folk Tale: The Clever Rabbi (pp. 581–588)",
+      "copyright": "Public domain worldwide (original authors & translator Helena Frank d. 1954 — published 1912; US & India life+60 expired)",
+      "attributionNote": "Yiddish folk tale showing compassionate pastoral wisdom lifting an agonizing false doubt."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-hole-in-beigel",
+    "title": "What Becomes of the Hole in a Beigel?",
+    "author": "Hasidic Tales",
+    "content": "When I was a small Cheder boy, my teacher — forever sharpening our wits on Talmudic riddles — once asked me: \"What becomes of the hole in a beigel after you have eaten the beigel?\"\n\nThe puzzle tormented me day and night. I would buy a fresh beigel, take one bite, and clap my hand instantly over the gap so the hole could not escape — yet by the last crumb, the hole had always vanished.\n\n\"You little silly,\" sighed the teacher when I finally blurted out my question mid-lesson. \"It's nothing at all! Just emptiness — nothing with the beigel and nothing without it!\"\n\nYears later in America, I walked into an East Broadway dairy-shop and beheld a tray of straight beigels, baked long like candles without any holes at all! The shopkeeper explained what turmoil had birthed them in an Illinois town. When one bold baker dared bake holeless beigels, the union split instantly into two furious factions.\n\nOne party cried that a hole was a private matter of conscience; the other thundered that baked emptiness was sacred tradition, not one dot to be altered! Newspapers raged, families divided, engagements broke off — all spilling righteous ink and fury over whether to keep or abolish a bit of empty air.",
+    "source": {
+      "tradition": "East European Jewish & Hasidic Milieu Storytelling",
+      "book": "Yiddish Tales (Compiled and Translated by Helena Frank)",
+      "authorOrCompiler": "Tashrak (Israel Joseph Zevin, 1872–1926)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1912 (Project Gutenberg eBook #33707)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33707",
+      "storyRef": "The Hole in a Beigel (pp. 309–311)",
+      "copyright": "Public domain worldwide (original authors & translator Helena Frank d. 1954 — published 1912; US & India life+60 expired)",
+      "attributionNote": "Humorous Yiddish parable by Tashrak satirizing how zealots turn nothingness into religious war."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-what-is-the-soul",
+    "title": "What Is the Soul?",
+    "author": "Hasidic Tales",
+    "content": "I first remember a quiet little man with a pointed beard who would lift me in his arms and kiss me. Then came the night of weeping, straw on the floor, a covered mirror, and a tiny oil-lamp beside a glass of water. They told me my father's soul had flown like a bird — so whenever swallows darted past on my walk from school, I sang softly to myself about little souls flying home, until the helper scolded me: \"Stupid boy, those are ordinary sparrows!\"\n\nAs I grew older and studied the thick Talmud volumes under stern masters, no one could answer how to tell a soul from wind or water. Whenever I murmured in daily prayer, \"Heal us, O Eternal,\" I did not mean my healthy body — I wept silently for my troubled, unanswered soul, until boys mocked me behind my back as \"the soul-boy.\"\n\nOne afternoon, finding the teacher out and his clever daughter Gütele sitting alone, my knees trembled as I finally asked her, \"Everyone calls you wise, Gütele. Tell me truly — what is the soul?\"\n\nShe smiled gently, then grew quiet as tears filled her eyes. \"I do not rightly know,\" she said softly. \"I only remember that when my mother was alive, my father used always to say she was his soul — they loved each other so dearly.\"\n\nNot knowing what came over me, I reached out and took her trembling hand. \"Gütele,\" I whispered, \"will you be my soul?\" And softly she answered, \"Yes.\"",
+    "source": {
+      "tradition": "Hasidic & East European Yiddish Literary Tradition",
+      "book": "Stories and Pictures by Isaac Loeb Peretz",
+      "authorOrCompiler": "Isaac Loeb Peretz (1852–1915)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1906 (Project Gutenberg eBook #37242)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/37242",
+      "storyRef": "IX. What Is the Soul? (pp. 117–134)",
+      "copyright": "Public domain worldwide (I. L. Peretz d. 1915; Helena Frank d. 1954 — published 1906; US & India life+60 expired)",
+      "attributionNote": "Adapted from I. L. Peretz's tender story of a boy searching through dry learning until love answers his question."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-poor-little-boy",
+    "title": "Five Kopeks and a Cold Dawn",
+    "author": "Hasidic Tales",
+    "content": "\"Give me five kopeks for a night's shelter!\"\n\nThe first evening I left the soup-kitchen and met that dirty, sunken-eyed little boy, my hand reached into my pocket before my mind even asked whether my modest pension could spare the coin.\n\nBy the next evening, however, practical calculations had gathered inside my head like a strict committee: children should not beg, a small pension must last the month, tomorrow's bread comes first. So when the same shivering boy tugged at my coat and begged for shelter, I answered sharply, \"No! I cannot afford it every day!\" and strode home.\n\nThat night the wind howled outside, and the stars burned above like cold diamonds. I could not sleep. In broken dreams I saw the child curled on frozen stone steps, tossed by devils in the dark, lying stiff in a rubbish bin.\n\nI endured until first light, then ran breathless back to the soup-kitchen. He was standing there alive! Had shame not stopped me, I would have washed the grime off his face with tears of gratitude. I pressed a silver ten-kopek piece into his hand. He looked amazed, never guessing what a weight he had lifted from my conscience.\n\nAs my grandfather used to say: \"Whoever keeps a cold heart lives in sorrow and dies without consolation.\"",
+    "source": {
+      "tradition": "Hasidic & East European Yiddish Literary Tradition",
+      "book": "Stories and Pictures by Isaac Loeb Peretz",
+      "authorOrCompiler": "Isaac Loeb Peretz (1852–1915)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1906 (Project Gutenberg eBook #37242)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/37242",
+      "storyRef": "XVI. Travel-Pictures: The Poor Little Boy",
+      "copyright": "Public domain worldwide (I. L. Peretz d. 1915; Helena Frank d. 1954 — published 1906; US & India life+60 expired)",
+      "attributionNote": "Concise version of Peretz's searching tale on impulsive compassion versus calculating charity."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-the-messenger",
+    "title": "The Old Messenger in the Snow",
+    "author": "Hasidic Tales",
+    "content": "Old Shemaiah was past seventy, trudging through a blinding Polish snowstorm with a leather letter-bag strapped over his heart. Inside were another merchant's contract and cash. Every mile a sharp stitch stabbed his left side, yet he pressed his palm over the leather pouch and scolded himself: \"It is nothing — thank God I still earn my own bread without owing any man a farthing!\"\n\nThick flakes soaked his coat-tails and stung his dimming eyes. Soon darkness fell across the open fields. Numbed to the bone, his boots sank deep into the drifts until his legs would carry him no farther, though in his dazed mind he kept imagining he was hurrying briskly toward the warm inn window.\n\nBeneath his white blanket of snow, the frost seemed to grow gentle. In a radiant waking dream he stepped into the cozy kitchen, smelled steaming potatoes, and suddenly saw his long-absent sons laughing by the stove — Chonoh wearing a golden watch-chain, Yainkil and Beril and Zecharyah all rushing to throw their arms around his neck.\n\n\"Gently, children, gently!\" whispered old Shemaiah happily in the snow. \"Old bones! And watch the bag — praise God, they trust me with money! Enough, children, enough!\"\n\nWhen they found him in the morning, he sat motionless in the drift with his hand still pressed faithfully over his trust.",
+    "source": {
+      "tradition": "Hasidic & East European Yiddish Literary Tradition",
+      "book": "Stories and Pictures by Isaac Loeb Peretz",
+      "authorOrCompiler": "Isaac Loeb Peretz (1852–1915)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1906 (Project Gutenberg eBook #37242)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/37242",
+      "storyRef": "VIII. The Messenger (pp. 101–116)",
+      "copyright": "Public domain worldwide (I. L. Peretz d. 1915; Helena Frank d. 1954 — published 1906; US & India life+60 expired)",
+      "attributionNote": "Adapted from I. L. Peretz's deeply human portrait of elderly faithfulness and quiet endurance."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-the-dead-town",
+    "title": "The Traveler from the Dead Town",
+    "author": "Hasidic Tales",
+    "content": "While traveling down a sandy country road, I gave a lift to a pale wanderer who dragged his feet as though scarcely alive. When I asked where he hailed from, he answered calmly, \"From the Dead Town.\"\n\nLaughing, I asked if it lay beyond the legendary Hills of Darkness. \"Oh no,\" he smiled, \"it sits right here in Poland! You won't find it on maps — we live without geography — yet scholars send questions there from every corner of the world.\"\n\nSeeing my disbelief, he explained quietly. \"It looks like any bustling Jewish town. Only everyone walking its streets is really a corpse. They feel no hunger, ask no living question, and fear no awakening. Our rabbi gives legal decisions by rote out of yellowed habit, like someone murmuring in a dream; his assistants do the same; our rich men give charity without feeling a pulse; and when a living person truly dies, we simply leave another sleeper walking in his shoes. For as Scripture says, more living awareness brings more sorrow — whereas the dead never trouble their hearts.\"\n\nHorrified, I stared at the traveler beside me. \"And what, friend, are you?\"\n\n\"Me?\" he murmured, leaping down from the wagon and vanishing among the trees. \"I am half dead.\"",
+    "source": {
+      "tradition": "Hasidic & East European Yiddish Literary Tradition",
+      "book": "Stories and Pictures by Isaac Loeb Peretz",
+      "authorOrCompiler": "Isaac Loeb Peretz (1852–1915)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1906 (Project Gutenberg eBook #37242)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/37242",
+      "storyRef": "XII. The Dead Town (pp. 185–200)",
+      "copyright": "Public domain worldwide (I. L. Peretz d. 1915; Helena Frank d. 1954 — published 1906; US & India life+60 expired)",
+      "attributionNote": "Concise adaptation of I. L. Peretz's haunting Hasidic allegory against spiritual sleepwalking and lifeless routine."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-jewess-needs",
+    "title": "What Should an Old Woman Need?",
+    "author": "Hasidic Tales",
+    "content": "Passing from doorway to doorway down the crooked little street with the town beadle, I stopped before an ancient, blackened wooden house — larger than all its neighbours, yet leaning silently above a tiny stall at its foot.\n\nIn the doorway stood a bent old woman with a calm, wrinkled face, carefully weighing a pinch of salt for a servant-girl.\n\n\"That is the mistress of the whole house,\" whispered the beadle.\n\n\"So grand a house?\" I asked in surprise. \"What rent does it bring her?\"\n\n\"Nothing at all,\" he answered. \"The children live far away, and nobody here wants empty lofty rooms that cost a fortune to heat. Out of her little salt stall she earns a few coins a week, pays the heavy roof tax out of respect for what remains, and lives quietly on the rest.\"\n\n\"Poor thing,\" I sighed.\n\nThe beadle looked surprised. \"Why poor thing? She has her daily bread, her peace, and her white burial shroud laid neatly by. What more should a soul need?\"\n\nI glanced back at the old woman beside her salt-scales, and for a moment her lined face seemed to smile back at me with quiet contentment: What more indeed?",
+    "source": {
+      "tradition": "Hasidic & East European Yiddish Literary Tradition",
+      "book": "Stories and Pictures by Isaac Loeb Peretz",
+      "authorOrCompiler": "Isaac Loeb Peretz (1852–1915)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1906 (Project Gutenberg eBook #37242)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/37242",
+      "storyRef": "XVI. Travel-Pictures: What Should a Jewess Need? (pp. 229–230)",
+      "copyright": "Public domain worldwide (I. L. Peretz d. 1915; Helena Frank d. 1954 — published 1906; US & India life+60 expired)",
+      "attributionNote": "Adapted from Peretz's vignette on quiet dignity and sufficiency amidst poverty."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-days-of-messiah-wings",
+    "title": "The Child Who Grew Wings",
+    "author": "Hasidic Tales",
+    "content": "In my dream we drove away from a heavy-walled garrison town where gates clanged shut at dusk, leaving only a gentle outcast laughing softly at our fear of living in an open world. Out on the darkening road, our carriage stopped beside an inn filled with excited voices.\n\nA newborn child lay in the cradle — and out of its little shoulders had sprouted two soft, feathered wings!\n\n\"Wonderful!\" cried the young grandson, leaping for joy. \"Let them grow broad and strong!\"\n\n\"A dreadful misfortune!\" groaned the grandfather.\n\n\"Why so?\" asked the boy. \"With wings, he will never have to trudge through the mud down here! Is the open sky not better than dust?\"\n\nThe father shook his head practically: \"Foolish child, air bakes no bread! Up in the clouds there are no inns to rent, no grain contracts to sign, no cobblers to mend your boots.\"\n\nThen the old man spoke sternly: \"And up in the empty sky there is no house of prayer, no path trodden firm by ancestors before you! A winged creature flies free — yet woe to the lone bird when darkness and doubt overtake him in mid-air!\"\n\nJust as the argument grew fierce, the grandmother laughed at them all — and I woke with the rattle of wheels ringing in my ears.",
+    "source": {
+      "tradition": "Hasidic & East European Yiddish Literary Tradition",
+      "book": "Stories and Pictures by Isaac Loeb Peretz",
+      "authorOrCompiler": "Isaac Loeb Peretz (1852–1915)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1906 (Project Gutenberg eBook #37242)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/37242",
+      "storyRef": "XIII. The Days of the Messiah (pp. 201–212)",
+      "copyright": "Public domain worldwide (I. L. Peretz d. 1915; Helena Frank d. 1954 — published 1906; US & India life+60 expired)",
+      "attributionNote": "Faithful adaptation of Peretz's dream-parable contrasting bold spiritual flight with cautious tradition."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-the-widow-scissors",
+    "title": "The Unspoken Moment",
+    "author": "Hasidic Tales",
+    "content": "Rain-heavy clouds darkened the little thatched cottage beneath the hill until night crept into the corners. On the shelf stood an empty oil-lamp; in the hearth lay cold ashes and a broken spoon; in the window burned only the tiny soul-light beside a glass of water and a shred of linen.\n\nYear by year during her husband's long illness, the tiny hoard saved for their baby's future had melted away — kettle by kettle, chair by chair, last of all his sewing-machine, until with the very last coin out of the purse his breath had slipped quietly out of the world.\n\nIn one corner a baby slept in a cradle, smiling in a dream. Beside the cradle sat the young widow on the bare boards, too spent to weep, staring at the nail-holes along the stripped walls.\n\nYet one small memory kept turning silently round and round inside her tired mind, refusing to let go: how one afternoon near the end he had whispered with a faint, gentle smile, \"Hannah, hand me the scissors.\" He had no work to cut just then. Why had he asked? Had he only wished her to come close and sit beside him? Someone had knocked at the door that instant — she could no longer remember who.\n\nAll night long the rain fell outside, while the child smiled in sleep and the widow kept seeking the warmth of one missed moment.",
+    "source": {
+      "tradition": "Hasidic & East European Yiddish Literary Tradition",
+      "book": "Stories and Pictures by Isaac Loeb Peretz",
+      "authorOrCompiler": "Isaac Loeb Peretz (1852–1915)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1906 (Project Gutenberg eBook #37242)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/37242",
+      "storyRef": "VII. The Widow (pp. 95–100)",
+      "copyright": "Public domain worldwide (I. L. Peretz d. 1915; Helena Frank d. 1954 — published 1906; US & India life+60 expired)",
+      "attributionNote": "Adapted from Peretz's quiet meditation on love, memory, and regret."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-two-brothers-postcard",
+    "title": "Half a Postcard from Home",
+    "author": "Hasidic Tales",
+    "content": "Yainkele and Berele, two brothers aged fourteen and sixteen, were sent away to study in a distant town, sleeping on a bare wooden chest in a poor widow's room under their own patched coats. Hungry for home, they haunted the town inn each morning hoping a traveling carter had brought a letter from their parents, though packets were forever lost on the road.\n\nAt last, by skipping cheese and buying only dry black bread, the boys scraped together enough copper coins to purchase a single stamped postcard to send news of themselves back home. Carefully they drew a pencil line right down the middle: half for Berele, half for Yainkele.\n\nBerele wrote first — slow, awkward letters full of yearning to see their mother and father. Caught up in emotion, his pen strayed just a quarter-inch past the pencil line onto Yainkele's side.\n\n\"Stop!\" cried Yainkele, whose share left barely room for two crooked words. \"Half belongs to me!\"\n\n\"Only let me add 'from me, your son'!\" pleaded Berele.\n\nAnger boiled up over one line of ink; Yainkele tugged at the precious paper, Berele held fast, and with one sharp rip their single postcard tore down the middle. Both brothers stared in horror at the ruined halves, flung themselves weeping against the bare wall, and found in tears the love neither small line could divide.",
+    "source": {
+      "tradition": "East European Jewish & Hasidic Milieu Storytelling",
+      "book": "Yiddish Tales (Compiled and Translated by Helena Frank)",
+      "authorOrCompiler": "Abraham Raisin (1876–1953)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1912 (Project Gutenberg eBook #33707)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33707",
+      "storyRef": "The Two Brothers (pp. 397–404)",
+      "copyright": "Public domain worldwide (original authors & translator Helena Frank d. 1954 — published 1912; US & India life+60 expired)",
+      "attributionNote": "Yiddish story by Abraham Raisin showing homesickness, pride, and fierce tenderness between two young brothers."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-shut-in",
+    "title": "Moonlight Behind the Shutters",
+    "author": "Hasidic Tales",
+    "content": "Ten-year-old Lebele was a pious little scholar with pale cheeks and dreamy eyes, who secretly longed for everything his elders carefully shut out.\n\nHe loved summer warmth, yet sat from dawn until dusk inside the dim schoolroom where the teacher hung his dark coat across the windowpane so sunlight would not distract the boys. He loved the evening street when twilight beetles buzzed past his nose like friendly neighbors, yet hurried straight indoors in dread of his stern father's questioning over missed Hebrew lines and clumsy spoon-manners.\n\nMost of all, Lebele loved the full round moon rising softly above the lane. After evening prayers he would linger outside a single stolen minute, drinking in the cool silver air — until his father's voice snapped from the threshold: \"Time to bar the shutters! What is there to stare at?\"\n\nEven inside bed, wide awake beneath the heavy quilt, Lebele listened to summer footsteps echoing down the lane and silently reached toward the latch to push open a crack of shutter just wide enough to see the moon. At the faint creak his father stirred: \"What are you up to there?\"\n\nQuietly Lebele pulled the blanket back over his eyes, wondering why good grown men feared a gift of sky and light.",
+    "source": {
+      "tradition": "East European Jewish & Hasidic Milieu Storytelling",
+      "book": "Yiddish Tales (Compiled and Translated by Helena Frank)",
+      "authorOrCompiler": "Abraham Raisin (1876–1953)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1912 (Project Gutenberg eBook #33707)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33707",
+      "storyRef": "Shut In (pp. 385–388)",
+      "copyright": "Public domain worldwide (original authors & translator Helena Frank d. 1954 — published 1912; US & India life+60 expired)",
+      "attributionNote": "Delicate sketch by Abraham Raisin portraying a child's longing for wonder behind rigid walls."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-charitable-loan",
+    "title": "The Unspoken Loan",
+    "author": "Hasidic Tales",
+    "content": "The great fair of Klemenke was only three days away, when every grain dealer needed ready cash to trade. Poor Chayyim hadn't a copper ruble to his name. Everywhere he asked, fellow merchants laughed him off: who lends money three days before the fair?\n\nAt twilight his worried wife whispered, \"Suppose you walk across to wealthy Loibe-Baeres? He might grant a charitable loan.\"\n\nSummoning all his courage, Chayyim washed his face, brushed his patched Sabbath coat, and entered the rich man's bright parlor. Loibe-Baeres greeted him cordially, pouring warm tea while his two quick-eyed young sons looked on from across the table.\n\nNow, Chayyim thought, ask now! Instead, terrified of looking like a beggar before those sharp young eyes, he straightened his shoulders and spoke brightly about crops, weather, and market prices as though he were a prosperous merchant himself.\n\nAn hour slipped past. Still the words stuck dry in his throat. At last, rising stiffly to leave, he felt one last chance flash across his mind: \"Say you need twenty-five rubles!\" Catching a sly whispered smile between the boys, pride bolted the door. \"Must be off — urgent business!\" Chayyim declared briskly, stepping into the dark street with empty pockets and burning shoulders, too proud to receive even kindness.",
+    "source": {
+      "tradition": "East European Jewish & Hasidic Milieu Storytelling",
+      "book": "Yiddish Tales (Compiled and Translated by Helena Frank)",
+      "authorOrCompiler": "Abraham Raisin (1876–1953)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1912 (Project Gutenberg eBook #33707)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33707",
+      "storyRef": "The Charitable Loan (pp. 389–396)",
+      "copyright": "Public domain worldwide (original authors & translator Helena Frank d. 1954 — published 1912; US & India life+60 expired)",
+      "attributionNote": "Poignant study of human dignity and stubborn pride from Yiddish Tales."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-avrohom-orchard",
+    "title": "Avrohom the Orchard-Keeper",
+    "author": "Hasidic Tales",
+    "content": "When Avrohom first arrived as a young student from Vilna, people loved clever arguments in the study-hall — circling thumbs in the air and firing sharp questions back and forth. Avrohom hated noise. He tucked himself into the farthest shadowy corner, humming the day's sacred page like a lone dove cooing inside a quiet ruin.\n\nYears later, when frail lungs forced him to leave teaching, Avrohom pooled his last savings to lease a tiny Gentile orchard at the edge of town — barely twenty apple trees, a few pear trees, and a tumbledown watchman's shack whose roof had half caved in.\n\nAt the very beginning of summer, long before a single apple had ripened, Avrohom moved straight out to his orchard with his prayer-shawl, Psalms, and two worn Talmud volumes. \"There isn't even a whole hut there!\" warned the landlord. \"All the better,\" smiled Avrohom. A falling-in hut held quiet secrets and whispers of eternity.\n\nStretching on the cool grass under the silent trees that never argued or interrupted, Avrohom felt understood at last. And when autumn rain dragged him back into the muddy streets to hawk baskets of apples for his family's bread, he warmed his cold hands through winter by dreaming of summer return — back where trees keep counsel in stillness.",
+    "source": {
+      "tradition": "East European Jewish & Hasidic Milieu Storytelling",
+      "book": "Yiddish Tales (Compiled and Translated by Helena Frank)",
+      "authorOrCompiler": "Abraham Raisin (1876–1953)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1912 (Project Gutenberg eBook #33707)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33707",
+      "storyRef": "Avrohom the Orchard-Keeper (pp. 427–434)",
+      "copyright": "Public domain worldwide (original authors & translator Helena Frank d. 1954 — published 1912; US & India life+60 expired)",
+      "attributionNote": "Hasidic-spirited Yiddish tale honoring silence, solitude, and prayer among trees."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-easy-fast",
+    "title": "Reb Chayyim's Easy Fast",
+    "author": "Hasidic Tales",
+    "content": "Poor Chayyim Chaikin, a thin tailor in a damp Polish basement whose daughters earned bare coppers rolling cigarettes, boasted cheerfully that nobody in Klemenke kept a fast more lightly than he did.\n\n\"People complain the Ninth of Av is hot and long,\" Chayyim smiled. \"Why, how could anyone think of dinner on the day our Temple burned? The real pity is there's only one Ninth of Av in the year!\"\n\nTeased by his neighbours — \"Reb Chayyim, are you greedy for hunger?\" — he quietly took on an extra eve of fasting as well, two days without bread or water, sitting serenely in his corner of the synagogue reciting lamentations while hunger gnawed year-round at home.\n\nLate on the second afternoon, the evening sun slanted golden through the narrow synagogue window. Inside, Reb Chayyim suddenly felt an extraordinary lightness rising from his chest, bright as drifting smoke, carrying away every ache, every worry over rent and shoes, until he drew one deep peaceful sigh.\n\n\"Reb Chayyim, shame on you, leaning back for a nap!\" grumbled the beadle shuffling in at dusk.\n\nThen he stopped. The warm rays lit Reb Chayyim's gentle, half-open eyes and calm pale face — who had indeed been granted the easiest fast of all.",
+    "source": {
+      "tradition": "East European Jewish & Hasidic Milieu Storytelling",
+      "book": "Yiddish Tales (Compiled and Translated by Helena Frank)",
+      "authorOrCompiler": "Sholem Aleichem (Shalom Rabinovitz, 1859–1916)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1912 (Project Gutenberg eBook #33707)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33707",
+      "storyRef": "An Easy Fast (pp. 143–152)",
+      "copyright": "Public domain worldwide (original authors & translator Helena Frank d. 1954 — published 1912; US & India life+60 expired)",
+      "attributionNote": "Adapted from Sholem Aleichem's classic tale of humble endurance and quiet release."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-two-men-one-pair-eyes",
+    "title": "One Pair of Eyes, One Pair of Feet",
+    "author": "Hasidic Tales",
+    "content": "Maxim and Israel grew up on the same Bessarabian street hating one another with all the inherited bitterness their fathers had nourished. Yet years later, thrown together into the same distant war regiment, two homesick countrymen in a strange land clung to each other like brothers.\n\nWhen a shell at Mukden left Maxim all but blind and cost Israel his foot, they limped homeward across thousands of miles as one single creature: Israel saw the stones ahead for Maxim, while blind Maxim bore Israel's weight along smooth roads, sharing one empty pocket.\n\nReaching their ruined native town penniless at twilight, Israel crept with his blind comrade into the darkening corner of the synagogue for evening prayers. As Israel stood whispering the quiet Kaddish in ancient words Maxim could not understand, something tender stirred in the blinded soldier's chest — it felt like a hospital ward at midnight where groans slowly soften into sleep.\n\nAfter service, an elder slipped a charitable coin into Israel's palm. Stung first by shame, Israel pressed the silver into Maxim's hand outside the door, and both shattered veterans wept together until relief broke through.\n\n\"A livelihood!\" whispered both men at once. \"We can go into partnership!\"",
+    "source": {
+      "tradition": "East European Jewish & Hasidic Milieu Storytelling",
+      "book": "Yiddish Tales (Compiled and Translated by Helena Frank)",
+      "authorOrCompiler": "Judah Steinberg (1863–1908)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1912 (Project Gutenberg eBook #33707)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33707",
+      "storyRef": "A Livelihood (pp. 251–258)",
+      "copyright": "Public domain worldwide (original authors & translator Helena Frank d. 1954 — published 1912; US & India life+60 expired)",
+      "attributionNote": "Hebrew-Yiddish tale by Judah Steinberg depicting reconciliation and shared humanity beyond old hatred."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "hasidic-as-years-roll-on",
+    "title": "Frayed Velvet and Sunlight",
+    "author": "Hasidic Tales",
+    "content": "Morning sunlight flooded the front parlor and revealed every scar time had left upon Rosalie's cherished wedding things. Here the plush sofa velvet had split right across its center, too wide for any cushion to hide; there chair-polish had rubbed thin; in the bedroom her finest silk dress showed frayed seams; even her porcelain teapot stood minus its spout.\n\nSeeing her own reflection in the bright morning glass — fine lines creeping around her eyes and forehead — a bitter sadness settled over Rosalie. Eight years had slipped by so fast, leaving everything worn, patched, and shabby, while her husband worked silent and distant.\n\nAt midday the street door burst open, and her two children tumbled in rosy-cheeked from school, chattering about teachers, lessons, and small playground wonders. Rosalie knelt to unbutton their coats and kissed each warm cheek.\n\nInstantly the silent parlor rang with bright echoes. Setting milk and sandwiches at the table edge, she watched her little boy and girl hold their cups with her very gestures, lift her very eyebrows, smile with her own eyes.\n\nSuddenly the torn velvet, the chipped teapot, and the wrinkles around her eyes ceased to matter at all — only wishing her tired husband might pause long enough to taste the sunlight with them.",
+    "source": {
+      "tradition": "East European Jewish & Hasidic Milieu Storytelling",
+      "book": "Yiddish Tales (Compiled and Translated by Helena Frank)",
+      "authorOrCompiler": "Tashrak (Israel Joseph Zevin, 1872–1926)",
+      "translator": "Helena Frank (1872–1954)",
+      "publication": "Jewish Publication Society of America, 1912 (Project Gutenberg eBook #33707)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/33707",
+      "storyRef": "As the Years Roll On (pp. 312–316)",
+      "copyright": "Public domain worldwide (original authors & translator Helena Frank d. 1954 — published 1912; US & India life+60 expired)",
+      "attributionNote": "Tender domestic parable on losing anxiety over fading possessions when real life fills the home."
+    },
+    "category": "mid"
   }
 ];

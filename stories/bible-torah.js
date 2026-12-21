@@ -1,5 +1,5 @@
 // Bible & Torah Stories Collection — King James Version (1611), Project Gutenberg #10
-// Torah and Hebrew Scriptures kept strictly distinct from New Testament Gospel Parables.
+// 25 Torah & Hebrew Scriptures stories + 25 New Testament parables & narratives kept strictly distinct.
 const STORIES_BIBLE_TORAH = [
   {
     "id": "bible-torah-noah-dove-rainbow",
@@ -379,6 +379,576 @@ const STORIES_BIBLE_TORAH = [
       "storyRef": "New Testament — Gospel According to Saint Matthew 25:14–30",
       "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
       "attributionNote": "Complete King James Bible parable from the Gospel of Matthew (25:14–30)."
+    }
+  },
+  {
+    "id": "bible-torah-cain-and-abel",
+    "title": "Cain and Abel",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the LORD. And she again bare his brother Abel. And Abel was a keeper of sheep, but Cain was a tiller of the ground. And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the LORD. And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the LORD had respect unto Abel and to his offering: But unto Cain and to his offering he had not respect. And Cain was very wroth, and his countenance fell. And the LORD said unto Cain, Why art thou wroth? and why is thy countenance fallen?\n\nIf thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him. And Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him. And the LORD said unto Cain, Where is Abel thy brother? And he said, I know not: Am I my brother’s keeper? And he said, What hast thou done? the voice of thy brother’s blood crieth unto me from the ground. And now art thou cursed from the earth, which hath opened her mouth to receive thy brother’s blood from thy hand; When thou tillest the ground, it shall not henceforth yield unto thee her strength; a fugitive and a vagabond shalt thou be in the earth.",
+    "source": {
+      "tradition": "Torah (Five Books of Moses)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Torah — Genesis 4:1–12",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Torah (Genesis 4:1–12), kept distinct from Christian texts."
+    }
+  },
+  {
+    "id": "bible-torah-abraham-mount-moriah",
+    "title": "Abraham Tested on Mount Moriah",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And it came to pass after these things, that God did tempt Abraham, and said unto him, Abraham: and he said, Behold, here I am. And he said, Take now thy son, thine only son Isaac, whom thou lovest, and get thee into the land of Moriah; and offer him there for a burnt offering upon one of the mountains which I will tell thee of. And Abraham rose up early in the morning, and saddled his ass, and took two of his young men with him, and Isaac his son, and clave the wood for the burnt offering, and rose up, and went unto the place of which God had told him. Then on the third day Abraham lifted up his eyes, and saw the place afar off. And Abraham said unto his young men, Abide ye here with the ass; and I and the lad will go yonder and worship, and come again to you. And Abraham took the wood of the burnt offering, and laid it upon Isaac his son; and he took the fire in his hand, and a knife; and they went both of them together. And Isaac spake unto Abraham his father, and said, My father: and he said, Here am I, my son. And he said, Behold the fire and the wood: but where is the lamb for a burnt offering?\n\nAnd Abraham said, My son, God will provide himself a lamb for a burnt offering: so they went both of them together. And they came to the place which God had told him of; and Abraham built an altar there, and laid the wood in order, and bound Isaac his son, and laid him on the altar upon the wood. And Abraham stretched forth his hand, and took the knife to slay his son. And the angel of the LORD called unto him out of heaven, and said, Abraham, Abraham: and he said, Here am I. And he said, Lay not thine hand upon the lad, neither do thou any thing unto him: for now I know that thou fearest God, seeing thou hast not withheld thy son, thine only son from me. And Abraham lifted up his eyes, and looked, and behold behind him a ram caught in a thicket by his horns: and Abraham went and took the ram, and offered him up for a burnt offering in the stead of his son. And Abraham called the name of that place Jehovahjireh: as it is said to this day, In the mount of the LORD it shall be seen.",
+    "source": {
+      "tradition": "Torah (Five Books of Moses)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Torah — Genesis 22:1–14",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Torah (Genesis 22:1–14)."
+    }
+  },
+  {
+    "id": "bible-torah-jacob-wrestles-peniel",
+    "title": "Jacob Wrestles Until Daybreak",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And Jacob was left alone; and there wrestled a man with him until the breaking of the day. And when he saw that he prevailed not against him, he touched the hollow of his thigh; and the hollow of Jacob’s thigh was out of joint, as he wrestled with him. And he said, Let me go, for the day breaketh. And he said, I will not let thee go, except thou bless me. And he said unto him, What is thy name? And he said, Jacob.\n\nAnd he said, Thy name shall be called no more Jacob, but Israel: for as a prince hast thou power with God and with men, and hast prevailed. And Jacob asked him, and said, Tell me, I pray thee, thy name. And he said, Wherefore is it that thou dost ask after my name? And he blessed him there. And Jacob called the name of the place Peniel: for I have seen God face to face, and my life is preserved. And as he passed over Penuel the sun rose upon him, and he halted upon his thigh.",
+    "source": {
+      "tradition": "Torah (Five Books of Moses)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Torah — Genesis 32:24–31",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Torah (Genesis 32:24–31)."
+    }
+  },
+  {
+    "id": "bible-torah-josephs-dreams",
+    "title": "Joseph's Coat and His Dreams",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "Now Israel loved Joseph more than all his children, because he was the son of his old age: and he made him a coat of many colours. And when his brethren saw that their father loved him more than all his brethren, they hated him, and could not speak peaceably unto him. And Joseph dreamed a dream, and he told it his brethren: and they hated him yet the more. And he said unto them, Hear, I pray you, this dream which I have dreamed: For, behold, we were binding sheaves in the field, and, lo, my sheaf arose, and also stood upright; and, behold, your sheaves stood round about, and made obeisance to my sheaf.\n\nAnd his brethren said to him, Shalt thou indeed reign over us? or shalt thou indeed have dominion over us? And they hated him yet the more for his dreams, and for his words. And he dreamed yet another dream, and told it his brethren, and said, Behold, I have dreamed a dream more; and, behold, the sun and the moon and the eleven stars made obeisance to me. And he told it to his father, and to his brethren: and his father rebuked him, and said unto him, What is this dream that thou hast dreamed? Shall I and thy mother and thy brethren indeed come to bow down ourselves to thee to the earth? And his brethren envied him; but his father observed the saying.",
+    "source": {
+      "tradition": "Torah (Five Books of Moses)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Torah — Genesis 37:3–11",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Torah (Genesis 37:3–11)."
+    }
+  },
+  {
+    "id": "bible-torah-crossing-red-sea",
+    "title": "The Crossing of the Red Sea",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And Moses stretched out his hand over the sea; and the LORD caused the sea to go back by a strong east wind all that night, and made the sea dry land, and the waters were divided. And the children of Israel went into the midst of the sea upon the dry ground: and the waters were a wall unto them on their right hand, and on their left. And the Egyptians pursued, and went in after them to the midst of the sea, even all Pharaoh’s horses, his chariots, and his horsemen. And it came to pass, that in the morning watch the LORD looked unto the host of the Egyptians through the pillar of fire and of the cloud, and troubled the host of the Egyptians, And took off their chariot wheels, that they drave them heavily: so that the Egyptians said, Let us flee from the face of Israel; for the LORD fighteth for them against the Egyptians. And the LORD said unto Moses, Stretch out thine hand over the sea, that the waters may come again upon the Egyptians, upon their chariots, and upon their horsemen.\n\nAnd Moses stretched forth his hand over the sea, and the sea returned to his strength when the morning appeared; and the Egyptians fled against it; and the LORD overthrew the Egyptians in the midst of the sea. And the waters returned, and covered the chariots, and the horsemen, and all the host of Pharaoh that came into the sea after them; there remained not so much as one of them. But the children of Israel walked upon dry land in the midst of the sea; and the waters were a wall unto them on their right hand, and on their left. Thus the LORD saved Israel that day out of the hand of the Egyptians; and Israel saw the Egyptians dead upon the sea shore. And Israel saw that great work which the LORD did upon the Egyptians: and the people feared the LORD, and believed the LORD, and his servant Moses.",
+    "source": {
+      "tradition": "Torah (Five Books of Moses)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Torah — Exodus 14:21–31",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Torah (Exodus 14:21–31)."
+    }
+  },
+  {
+    "id": "bible-torah-manna-wilderness",
+    "title": "Manna in the Wilderness",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And the LORD spake unto Moses, saying, I have heard the murmurings of the children of Israel: speak unto them, saying, At even ye shall eat flesh, and in the morning ye shall be filled with bread; and ye shall know that I am the LORD your God. And it came to pass, that at even the quails came up, and covered the camp: and in the morning the dew lay round about the host. And when the dew that lay was gone up, behold, upon the face of the wilderness there lay a small round thing, as small as the hoar frost on the ground. And when the children of Israel saw it, they said one to another, It is manna: for they wist not what it was. And Moses said unto them, This is the bread which the LORD hath given you to eat.\n\nThis is the thing which the LORD hath commanded, Gather of it every man according to his eating, an omer for every man, according to the number of your persons; take ye every man for them which are in his tents. And the children of Israel did so, and gathered, some more, some less. And when they did mete it with an omer, he that gathered much had nothing over, and he that gathered little had no lack; they gathered every man according to his eating. And Moses said, Let no man leave of it till the morning. Notwithstanding they hearkened not unto Moses; but some of them left of it until the morning, and it bred worms, and stank: and Moses was wroth with them. And they gathered it every morning, every man according to his eating: and when the sun waxed hot, it melted.",
+    "source": {
+      "tradition": "Torah (Five Books of Moses)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Torah — Exodus 16:11–21",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Torah (Exodus 16:11–21)."
+    }
+  },
+  {
+    "id": "bible-torah-balaam-donkey",
+    "title": "Balaam and the Talking Donkey",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And God’s anger was kindled because he went: and the angel of the LORD stood in the way for an adversary against him. Now he was riding upon his ass, and his two servants were with him. And the ass saw the angel of the LORD standing in the way, and his sword drawn in his hand: and the ass turned aside out of the way, and went into the field: and Balaam smote the ass, to turn her into the way. But the angel of the LORD stood in a path of the vineyards, a wall being on this side, and a wall on that side. And when the ass saw the angel of the LORD, she thrust herself unto the wall, and crushed Balaam’s foot against the wall: and he smote her again. And the angel of the LORD went further, and stood in a narrow place, where was no way to turn either to the right hand or to the left. And when the ass saw the angel of the LORD, she fell down under Balaam: and Balaam’s anger was kindled, and he smote the ass with a staff. And the LORD opened the mouth of the ass, and she said unto Balaam, What have I done unto thee, that thou hast smitten me these three times?\n\nAnd Balaam said unto the ass, Because thou hast mocked me: I would there were a sword in mine hand, for now would I kill thee. And the ass said unto Balaam, Am not I thine ass, upon which thou hast ridden ever since I was thine unto this day? was I ever wont to do so unto thee? And he said, Nay. Then the LORD opened the eyes of Balaam, and he saw the angel of the LORD standing in the way, and his sword drawn in his hand: and he bowed down his head, and fell flat on his face. And the angel of the LORD said unto him, Wherefore hast thou smitten thine ass these three times? behold, I went out to withstand thee, because thy way is perverse before me: And the ass saw me, and turned from me these three times: unless she had turned from me, surely now also I had slain thee, and saved her alive. And Balaam said unto the angel of the LORD, I have sinned; for I knew not that thou stoodest in the way against me: now therefore, if it displease thee, I will get me back again. And the angel of the LORD said unto Balaam, Go with the men: but only the word that I shall speak unto thee, that thou shalt speak. So Balaam went with the princes of Balak.",
+    "source": {
+      "tradition": "Torah (Five Books of Moses)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Torah — Numbers 22:22–35",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Torah (Numbers 22:22–35)."
+    }
+  },
+  {
+    "id": "bible-torah-samuel-called-night",
+    "title": "The Boy Samuel Called in the Night",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And the child Samuel ministered unto the LORD before Eli. And the word of the LORD was precious in those days; there was no open vision. And it came to pass at that time, when Eli was laid down in his place, and his eyes began to wax dim, that he could not see; And ere the lamp of God went out in the temple of the LORD, where the ark of God was, and Samuel was laid down to sleep; That the LORD called Samuel: and he answered, Here am I. And he ran unto Eli, and said, Here am I; for thou calledst me. And he said, I called not; lie down again. And he went and lay down.\n\nAnd the LORD called yet again, Samuel. And Samuel arose and went to Eli, and said, Here am I; for thou didst call me. And he answered, I called not, my son; lie down again. Now Samuel did not yet know the LORD, neither was the word of the LORD yet revealed unto him. And the LORD called Samuel again the third time. And he arose and went to Eli, and said, Here am I; for thou didst call me. And Eli perceived that the LORD had called the child. Therefore Eli said unto Samuel, Go, lie down: and it shall be, if he call thee, that thou shalt say, Speak, LORD; for thy servant heareth. So Samuel went and lay down in his place. And the LORD came, and stood, and called as at other times, Samuel, Samuel. Then Samuel answered, Speak; for thy servant heareth.",
+    "source": {
+      "tradition": "Hebrew Scriptures (Nevi'im)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Hebrew Scriptures — 1 Samuel 3:1–10",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from First Samuel (3:1–10)."
+    }
+  },
+  {
+    "id": "bible-torah-david-spares-saul",
+    "title": "David Spares King Saul in the Cave",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And he came to the sheepcotes by the way, where was a cave; and Saul went in to cover his feet: and David and his men remained in the sides of the cave. And the men of David said unto him, Behold the day of which the LORD said unto thee, Behold, I will deliver thine enemy into thine hand, that thou mayest do to him as it shall seem good unto thee. Then David arose, and cut off the skirt of Saul’s robe privily. And it came to pass afterward, that David’s heart smote him, because he had cut off Saul’s skirt. And he said unto his men, The LORD forbid that I should do this thing unto my master, the LORD’s anointed, to stretch forth mine hand against him, seeing he is the anointed of the LORD. So David stayed his servants with these words, and suffered them not to rise against Saul. But Saul rose up out of the cave, and went on his way.\n\nDavid also arose afterward, and went out of the cave, and cried after Saul, saying, My lord the king. And when Saul looked behind him, David stooped with his face to the earth, and bowed himself. And David said to Saul, Wherefore hearest thou men’s words, saying, Behold, David seeketh thy hurt? Behold, this day thine eyes have seen how that the LORD had delivered thee to day into mine hand in the cave: and some bade me kill thee: but mine eye spared thee; and I said, I will not put forth mine hand against my lord; for he is the LORD’s anointed. Moreover, my father, see, yea, see the skirt of thy robe in my hand: for in that I cut off the skirt of thy robe, and killed thee not, know thou and see that there is neither evil nor transgression in mine hand, and I have not sinned against thee; yet thou huntest my soul to take it. The LORD judge between me and thee, and the LORD avenge me of thee: but mine hand shall not be upon thee.",
+    "source": {
+      "tradition": "Hebrew Scriptures (Nevi'im)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Hebrew Scriptures — 1 Samuel 24:3–12",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from First Samuel (24:3–12)."
+    }
+  },
+  {
+    "id": "bible-torah-nathan-ewe-lamb",
+    "title": "Nathan's Parable of the Ewe Lamb",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And the LORD sent Nathan unto David. And he came unto him, and said unto him, There were two men in one city; the one rich, and the other poor. The rich man had exceeding many flocks and herds: But the poor man had nothing, save one little ewe lamb, which he had bought and nourished up: and it grew up together with him, and with his children; it did eat of his own meat, and drank of his own cup, and lay in his bosom, and was unto him as a daughter. And there came a traveller unto the rich man, and he spared to take of his own flock and of his own herd, to dress for the wayfaring man that was come unto him; but took the poor man’s lamb, and dressed it for the man that was come to him.\n\nAnd David’s anger was greatly kindled against the man; and he said to Nathan, As the LORD liveth, the man that hath done this thing shall surely die: And he shall restore the lamb fourfold, because he did this thing, and because he had no pity. And Nathan said to David, Thou art the man. Thus saith the LORD God of Israel, I anointed thee king over Israel, and I delivered thee out of the hand of Saul;\n\nAnd David said unto Nathan, I have sinned against the LORD. And Nathan said unto David, The LORD also hath put away thy sin; thou shalt not die.",
+    "source": {
+      "tradition": "Hebrew Scriptures (Nevi'im)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Hebrew Scriptures — 2 Samuel 12:1–7 & 13",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from Second Samuel (12:1–7, 13)."
+    }
+  },
+  {
+    "id": "bible-torah-elijah-widow-zarephath",
+    "title": "Elijah and the Widow's Jar of Meal",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And the word of the LORD came unto him, saying, Arise, get thee to Zarephath, which belongeth to Zidon, and dwell there: behold, I have commanded a widow woman there to sustain thee. So he arose and went to Zarephath. And when he came to the gate of the city, behold, the widow woman was there gathering of sticks: and he called to her, and said, Fetch me, I pray thee, a little water in a vessel, that I may drink. And as she was going to fetch it, he called to her, and said, Bring me, I pray thee, a morsel of bread in thine hand. And she said, As the LORD thy God liveth, I have not a cake, but an handful of meal in a barrel, and a little oil in a cruse: and, behold, I am gathering two sticks, that I may go in and dress it for me and my son, that we may eat it, and die.\n\nAnd Elijah said unto her, Fear not; go and do as thou hast said: but make me thereof a little cake first, and bring it unto me, and after make for thee and for thy son. For thus saith the LORD God of Israel, The barrel of meal shall not waste, neither shall the cruse of oil fail, until the day that the LORD sendeth rain upon the earth. And she went and did according to the saying of Elijah: and she, and he, and her house, did eat many days. And the barrel of meal wasted not, neither did the cruse of oil fail, according to the word of the LORD, which he spake by Elijah.",
+    "source": {
+      "tradition": "Hebrew Scriptures (Nevi'im)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Hebrew Scriptures — 1 Kings 17:8–16",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from First Kings (17:8–16)."
+    }
+  },
+  {
+    "id": "bible-torah-naaman-river-jordan",
+    "title": "Naaman Healed in the River Jordan",
+    "author": "Bible & Torah Stories",
+    "category": "deep",
+    "content": "Now Naaman, captain of the host of the king of Syria, was a great man with his master, and honourable, because by him the LORD had given deliverance unto Syria: he was also a mighty man in valour, but he was a leper. And the Syrians had gone out by companies, and had brought away captive out of the land of Israel a little maid; and she waited on Naaman’s wife. And she said unto her mistress, Would God my lord were with the prophet that is in Samaria! for he would recover him of his leprosy. And one went in, and told his lord, saying, Thus and thus said the maid that is of the land of Israel. And the king of Syria said, Go to, go, and I will send a letter unto the king of Israel. And he departed, and took with him ten talents of silver, and six thousand pieces of gold, and ten changes of raiment. And he brought the letter to the king of Israel, saying, Now when this letter is come unto thee, behold, I have therewith sent Naaman my servant to thee, that thou mayest recover him of his leprosy. And it came to pass, when the king of Israel had read the letter, that he rent his clothes, and said, Am I God, to kill and to make alive, that this man doth send unto me to recover a man of his leprosy? wherefore consider, I pray you, and see how he seeketh a quarrel against me.\n\nAnd it was so, when Elisha the man of God had heard that the king of Israel had rent his clothes, that he sent to the king, saying, Wherefore hast thou rent thy clothes? let him come now to me, and he shall know that there is a prophet in Israel. So Naaman came with his horses and with his chariot, and stood at the door of the house of Elisha. And Elisha sent a messenger unto him, saying, Go and wash in Jordan seven times, and thy flesh shall come again to thee, and thou shalt be clean. But Naaman was wroth, and went away, and said, Behold, I thought, He will surely come out to me, and stand, and call on the name of the LORD his God, and strike his hand over the place, and recover the leper. Are not Abana and Pharpar, rivers of Damascus, better than all the waters of Israel? may I not wash in them, and be clean? So he turned and went away in a rage. And his servants came near, and spake unto him, and said, My father, if the prophet had bid thee do some great thing, wouldest thou not have done it? how much rather then, when he saith to thee, Wash, and be clean? Then went he down, and dipped himself seven times in Jordan, according to the saying of the man of God: and his flesh came again like unto the flesh of a little child, and he was clean.",
+    "source": {
+      "tradition": "Hebrew Scriptures (Nevi'im)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Hebrew Scriptures — 2 Kings 5:1–14",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from Second Kings (5:1–14)."
+    }
+  },
+  {
+    "id": "bible-torah-esther-courage",
+    "title": "Esther Goes Before the King",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "Again Esther spake unto Hatach, and gave him commandment unto Mordecai; All the king’s servants, and the people of the king’s provinces, do know, that whosoever, whether man or woman, shall come unto the king into the inner court, who is not called, there is one law of his to put him to death, except such to whom the king shall hold out the golden sceptre, that he may live: but I have not been called to come in unto the king these thirty days. And they told to Mordecai Esther’s words. Then Mordecai commanded to answer Esther, Think not with thyself that thou shalt escape in the king’s house, more than all the Jews. For if thou altogether holdest thy peace at this time, then shall there enlargement and deliverance arise to the Jews from another place; but thou and thy father’s house shall be destroyed: and who knoweth whether thou art come to the kingdom for such a time as this? Then Esther bade them return Mordecai this answer, Go, gather together all the Jews that are present in Shushan, and fast ye for me, and neither eat nor drink three days, night or day: I also and my maidens will fast likewise; and so will I go in unto the king, which is not according to the law: and if I perish, I perish. So Mordecai went his way, and did according to all that Esther had commanded him.\n\nNow it came to pass on the third day, that Esther put on her royal apparel, and stood in the inner court of the king’s house, over against the king’s house: and the king sat upon his royal throne in the royal house, over against the gate of the house. And it was so, when the king saw Esther the queen standing in the court, that she obtained favour in his sight: and the king held out to Esther the golden sceptre that was in his hand. So Esther drew near, and touched the top of the sceptre. Then said the king unto her, What wilt thou, queen Esther? and what is thy request? it shall be even given thee to the half of the kingdom.",
+    "source": {
+      "tradition": "Hebrew Scriptures (Ketuvim)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Hebrew Scriptures — Book of Esther 4:10–17 & 5:1–3",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Book of Esther (4:10–5:3)."
+    }
+  },
+  {
+    "id": "bible-torah-daniel-lions-den",
+    "title": "Daniel in the Lions' Den",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "Then the king commanded, and they brought Daniel, and cast him into the den of lions. Now the king spake and said unto Daniel, Thy God whom thou servest continually, he will deliver thee. And a stone was brought, and laid upon the mouth of the den; and the king sealed it with his own signet, and with the signet of his lords; that the purpose might not be changed concerning Daniel. Then the king went to his palace, and passed the night fasting: neither were instruments of musick brought before him: and his sleep went from him. Then the king arose very early in the morning, and went in haste unto the den of lions.\n\nAnd when he came to the den, he cried with a lamentable voice unto Daniel: and the king spake and said to Daniel, O Daniel, servant of the living God, is thy God, whom thou servest continually, able to deliver thee from the lions? Then said Daniel unto the king, O king, live for ever. My God hath sent his angel, and hath shut the lions’ mouths, that they have not hurt me: forasmuch as before him innocency was found in me; and also before thee, O king, have I done no hurt. Then was the king exceedingly glad for him, and commanded that they should take Daniel up out of the den. So Daniel was taken up out of the den, and no manner of hurt was found upon him, because he believed in his God.",
+    "source": {
+      "tradition": "Hebrew Scriptures (Ketuvim)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Hebrew Scriptures — Book of Daniel 6:16–23",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Book of Daniel (6:16–23)."
+    }
+  },
+  {
+    "id": "bible-torah-jonah-and-gourd",
+    "title": "Jonah and the Shade of the Gourd",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "But it displeased Jonah exceedingly, and he was very angry. And he prayed unto the LORD, and said, I pray thee, O LORD, was not this my saying, when I was yet in my country? Therefore I fled before unto Tarshish: for I knew that thou art a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil. Therefore now, O LORD, take, I beseech thee, my life from me; for it is better for me to die than to live. Then said the LORD, Doest thou well to be angry? So Jonah went out of the city, and sat on the east side of the city, and there made him a booth, and sat under it in the shadow, till he might see what would become of the city.\n\nAnd the LORD God prepared a gourd, and made it to come up over Jonah, that it might be a shadow over his head, to deliver him from his grief. So Jonah was exceeding glad of the gourd. But God prepared a worm when the morning rose the next day, and it smote the gourd that it withered. And it came to pass, when the sun did arise, that God prepared a vehement east wind; and the sun beat upon the head of Jonah, that he fainted, and wished in himself to die, and said, It is better for me to die than to live. And God said to Jonah, Doest thou well to be angry for the gourd? And he said, I do well to be angry, even unto death. Then said the LORD, Thou hast had pity on the gourd, for the which thou hast not laboured, neither madest it grow; which came up in a night, and perished in a night: And should not I spare Nineveh, that great city, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand; and also much cattle? Micah",
+    "source": {
+      "tradition": "Hebrew Scriptures (Nevi'im)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "Hebrew Scriptures — Book of Jonah 4:1–11",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Book of Jonah (4:1–11)."
+    }
+  },
+  {
+    "id": "bible-torah-house-on-rock",
+    "title": "The House Built on Rock and Sand",
+    "author": "Bible & Torah Stories",
+    "category": "flash",
+    "content": "Therefore whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man, which built his house upon a rock: And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock.\n\nAnd every one that heareth these sayings of mine, and doeth them not, shall be likened unto a foolish man, which built his house upon the sand: And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell: and great was the fall of it.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Matthew 7:24–27",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Matthew (7:24–27)."
+    }
+  },
+  {
+    "id": "bible-torah-centurions-faith",
+    "title": "The Centurion's Faith",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And when Jesus was entered into Capernaum, there came unto him a centurion, beseeching him, And saying, Lord, my servant lieth at home sick of the palsy, grievously tormented. And Jesus saith unto him, I will come and heal him. The centurion answered and said, Lord, I am not worthy that thou shouldest come under my roof: but speak the word only, and my servant shall be healed. For I am a man under authority, having soldiers under me: and I say to this man, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth it.\n\nWhen Jesus heard it, he marvelled, and said to them that followed, Verily I say unto you, I have not found so great faith, no, not in Israel. And I say unto you, That many shall come from the east and west, and shall sit down with Abraham, and Isaac, and Jacob, in the kingdom of heaven. But the children of the kingdom shall be cast out into outer darkness: there shall be weeping and gnashing of teeth. And Jesus said unto the centurion, Go thy way; and as thou hast believed, so be it done unto thee. And his servant was healed in the selfsame hour.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Matthew 8:5–13",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Matthew (8:5–13)."
+    }
+  },
+  {
+    "id": "bible-torah-wheat-and-tares",
+    "title": "The Wheat and the Tares",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "Another parable put he forth unto them, saying, The kingdom of heaven is likened unto a man which sowed good seed in his field: But while men slept, his enemy came and sowed tares among the wheat, and went his way. But when the blade was sprung up, and brought forth fruit, then appeared the tares also.\n\nSo the servants of the householder came and said unto him, Sir, didst not thou sow good seed in thy field? from whence then hath it tares? He said unto them, An enemy hath done this. The servants said unto him, Wilt thou then that we go and gather them up? But he said, Nay; lest while ye gather up the tares, ye root up also the wheat with them. Let both grow together until the harvest: and in the time of harvest I will say to the reapers, Gather ye together first the tares, and bind them in bundles to burn them: but gather the wheat into my barn.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Matthew 13:24–30",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Matthew (13:24–30)."
+    }
+  },
+  {
+    "id": "bible-torah-treasure-and-pearl",
+    "title": "The Hidden Treasure and the Pearl",
+    "author": "Bible & Torah Stories",
+    "category": "flash",
+    "content": "Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field. Again, the kingdom of heaven is like unto a merchant man, seeking goodly pearls: Who, when he had found one pearl of great price, went and sold all that he had, and bought it.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Matthew 13:44–46",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Matthew (13:44–46)."
+    }
+  },
+  {
+    "id": "bible-torah-two-sons-vineyard",
+    "title": "The Two Sons Sent to the Vineyard",
+    "author": "Bible & Torah Stories",
+    "category": "flash",
+    "content": "But what think ye? A certain man had two sons; and he came to the first, and said, Son, go work to day in my vineyard. He answered and said, I will not: but afterward he repented, and went. And he came to the second, and said likewise. And he answered and said, I go, sir: and went not.\n\nWhether of them twain did the will of his father? They say unto him, The first. Jesus saith unto them, Verily I say unto you, That the publicans and the harlots go into the kingdom of God before you. For John came unto you in the way of righteousness, and ye believed him not: but the publicans and the harlots believed him: and ye, when ye had seen it, repented not afterward, that ye might believe him.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Matthew 21:28–32",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Matthew (21:28–32)."
+    }
+  },
+  {
+    "id": "bible-torah-ten-virgins",
+    "title": "The Ten Virgins",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "Then shall the kingdom of heaven be likened unto ten virgins, which took their lamps, and went forth to meet the bridegroom. And five of them were wise, and five were foolish. They that were foolish took their lamps, and took no oil with them: But the wise took oil in their vessels with their lamps. While the bridegroom tarried, they all slumbered and slept. And at midnight there was a cry made, Behold, the bridegroom cometh; go ye out to meet him. Then all those virgins arose, and trimmed their lamps.\n\nAnd the foolish said unto the wise, Give us of your oil; for our lamps are gone out. But the wise answered, saying, Not so; lest there be not enough for us and you: but go ye rather to them that sell, and buy for yourselves. And while they went to buy, the bridegroom came; and they that were ready went in with him to the marriage: and the door was shut. Afterward came also the other virgins, saying, Lord, Lord, open to us. But he answered and said, Verily I say unto you, I know you not. Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Matthew 25:1–13",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Matthew (25:1–13)."
+    }
+  },
+  {
+    "id": "bible-torah-sheep-and-goats",
+    "title": "The Sheep and the Goats",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "When the Son of man shall come in his glory, and all the holy angels with him, then shall he sit upon the throne of his glory: And before him shall be gathered all nations: and he shall separate them one from another, as a shepherd divideth his sheep from the goats: And he shall set the sheep on his right hand, but the goats on the left. Then shall the King say unto them on his right hand, Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world: For I was an hungred, and ye gave me meat: I was thirsty, and ye gave me drink: I was a stranger, and ye took me in: Naked, and ye clothed me: I was sick, and ye visited me: I was in prison, and ye came unto me.\n\nThen shall the righteous answer him, saying, Lord, when saw we thee an hungred, and fed thee? or thirsty, and gave thee drink? When saw we thee a stranger, and took thee in? or naked, and clothed thee? Or when saw we thee sick, or in prison, and came unto thee? And the King shall answer and say unto them, Verily I say unto you, Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Matthew 25:31–40",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Matthew (25:31–40)."
+    }
+  },
+  {
+    "id": "bible-torah-blind-bartimaeus",
+    "title": "Blind Bartimaeus by the Wayside",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And they came to Jericho: and as he went out of Jericho with his disciples and a great number of people, blind Bartimaeus, the son of Timaeus, sat by the highway side begging. And when he heard that it was Jesus of Nazareth, he began to cry out, and say, Jesus, thou son of David, have mercy on me. And many charged him that he should hold his peace: but he cried the more a great deal, Thou son of David, have mercy on me. And Jesus stood still, and commanded him to be called. And they call the blind man, saying unto him, Be of good comfort, rise; he calleth thee.\n\nAnd he, casting away his garment, rose, and came to Jesus. And Jesus answered and said unto him, What wilt thou that I should do unto thee? The blind man said unto him, Lord, that I might receive my sight. And Jesus said unto him, Go thy way; thy faith hath made thee whole. And immediately he received his sight, and followed Jesus in the way.",
+    "source": {
+      "tradition": "New Testament (Gospel Narratives)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Mark 10:46–52",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Mark (10:46–52)."
+    }
+  },
+  {
+    "id": "bible-torah-two-debtors",
+    "title": "The Two Debtors",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And Jesus answering said unto him, Simon, I have somewhat to say unto thee. And he saith, Master, say on. There was a certain creditor which had two debtors: the one owed five hundred pence, and the other fifty. And when they had nothing to pay, he frankly forgave them both. Tell me therefore, which of them will love him most? Simon answered and said, I suppose that he, to whom he forgave most. And he said unto him, Thou hast rightly judged.\n\nAnd he turned to the woman, and said unto Simon, Seest thou this woman? I entered into thine house, thou gavest me no water for my feet: but she hath washed my feet with tears, and wiped them with the hairs of her head. Thou gavest me no kiss: but this woman since the time I came in hath not ceased to kiss my feet. My head with oil thou didst not anoint: but this woman hath anointed my feet with ointment. Wherefore I say unto thee, Her sins, which are many, are forgiven; for she loved much: but to whom little is forgiven, the same loveth little.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Luke 7:40–47",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Luke (7:40–47)."
+    }
+  },
+  {
+    "id": "bible-torah-martha-and-mary",
+    "title": "Martha and Mary",
+    "author": "Bible & Torah Stories",
+    "category": "flash",
+    "content": "Now it came to pass, as they went, that he entered into a certain village: and a certain woman named Martha received him into her house. And she had a sister called Mary, which also sat at Jesus’ feet, and heard his word. But Martha was cumbered about much serving, and came to him, and said, Lord, dost thou not care that my sister hath left me to serve alone? bid her therefore that she help me. And Jesus answered and said unto her, Martha, Martha, thou art careful and troubled about many things: But one thing is needful: and Mary hath chosen that good part, which shall not be taken away from her.",
+    "source": {
+      "tradition": "New Testament (Gospel Narratives)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Luke 10:38–42",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Luke (10:38–42)."
+    }
+  },
+  {
+    "id": "bible-torah-friend-at-midnight",
+    "title": "The Friend at Midnight",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And he said unto them, Which of you shall have a friend, and shall go unto him at midnight, and say unto him, Friend, lend me three loaves; For a friend of mine in his journey is come to me, and I have nothing to set before him? And he from within shall answer and say, Trouble me not: the door is now shut, and my children are with me in bed; I cannot rise and give thee. I say unto you, Though he will not rise and give him, because he is his friend, yet because of his importunity he will rise and give him as many as he needeth.\n\nAnd I say unto you, Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you. For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Luke 11:5–10",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Luke (11:5–10)."
+    }
+  },
+  {
+    "id": "bible-torah-great-supper",
+    "title": "The Great Supper",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "Then said he unto him, A certain man made a great supper, and bade many: And sent his servant at supper time to say to them that were bidden, Come; for all things are now ready. And they all with one consent began to make excuse. The first said unto him, I have bought a piece of ground, and I must needs go and see it: I pray thee have me excused. And another said, I have bought five yoke of oxen, and I go to prove them: I pray thee have me excused. And another said, I have married a wife, and therefore I cannot come.\n\nSo that servant came, and shewed his lord these things. Then the master of the house being angry said to his servant, Go out quickly into the streets and lanes of the city, and bring in hither the poor, and the maimed, and the halt, and the blind. And the servant said, Lord, it is done as thou hast commanded, and yet there is room. And the lord said unto the servant, Go out into the highways and hedges, and compel them to come in, that my house may be filled. For I say unto you, That none of those men which were bidden shall taste of my supper.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Luke 14:16–24",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Luke (14:16–24)."
+    }
+  },
+  {
+    "id": "bible-torah-lost-coin",
+    "title": "The Lost Piece of Silver",
+    "author": "Bible & Torah Stories",
+    "category": "flash",
+    "content": "Either what woman having ten pieces of silver, if she lose one piece, doth not light a candle, and sweep the house, and seek diligently till she find it? And when she hath found it, she calleth her friends and her neighbours together, saying, Rejoice with me; for I have found the piece which I had lost. Likewise, I say unto you, there is joy in the presence of the angels of God over one sinner that repenteth.",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Luke 15:8–10",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Luke (15:8–10)."
+    }
+  },
+  {
+    "id": "bible-torah-persistent-widow",
+    "title": "The Unjust Judge and the Persistent Widow",
+    "author": "Bible & Torah Stories",
+    "category": "flash",
+    "content": "And he spake a parable unto them to this end, that men ought always to pray, and not to faint; Saying, There was in a city a judge, which feared not God, neither regarded man: And there was a widow in that city; and she came unto him, saying, Avenge me of mine adversary. And he would not for a while: but afterward he said within himself, Though I fear not God, nor regard man; Yet because this widow troubleth me, I will avenge her, lest by her continual coming she weary me.\n\nAnd the Lord said, Hear what the unjust judge saith. And shall not God avenge his own elect, which cry day and night unto him, though he bear long with them? I tell you that he will avenge them speedily. Nevertheless when the Son of man cometh, shall he find faith on the earth?",
+    "source": {
+      "tradition": "New Testament (Gospel Parables)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Luke 18:1–8",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Luke (18:1–8)."
+    }
+  },
+  {
+    "id": "bible-torah-zacchaeus-sycamore",
+    "title": "Zacchaeus in the Sycamore Tree",
+    "author": "Bible & Torah Stories",
+    "category": "mid",
+    "content": "And Jesus entered and passed through Jericho. And, behold, there was a man named Zacchaeus, which was the chief among the publicans, and he was rich. And he sought to see Jesus who he was; and could not for the press, because he was little of stature. And he ran before, and climbed up into a sycomore tree to see him: for he was to pass that way. And when Jesus came to the place, he looked up, and saw him, and said unto him, Zacchaeus, make haste, and come down; for to day I must abide at thy house.\n\nAnd he made haste, and came down, and received him joyfully. And when they saw it, they all murmured, saying, That he was gone to be guest with a man that is a sinner. And Zacchaeus stood, and said unto the Lord: Behold, Lord, the half of my goods I give to the poor; and if I have taken any thing from any man by false accusation, I restore him fourfold. And Jesus said unto him, This day is salvation come to this house, forsomuch as he also is a son of Abraham. For the Son of man is come to seek and to save that which was lost.",
+    "source": {
+      "tradition": "New Testament (Gospel Narratives)",
+      "book": "The Holy Bible, King James Version (1611)",
+      "authorOrCompiler": "Traditional Biblical & Torah Scriptures",
+      "translator": "King James Version (1611 Authorized English Translation)",
+      "publication": "London: Robert Barker, 1611 (Project Gutenberg eBook #10)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "storyRef": "New Testament — Gospel According to Saint Luke 19:1–10",
+      "copyright": "Public Domain (US, India, and worldwide; 1611 Authorized Version; Project Gutenberg boilerplate removed)",
+      "attributionNote": "Exact King James Bible verses from the Gospel of Luke (19:1–10)."
     }
   }
 ];

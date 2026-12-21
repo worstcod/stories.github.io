@@ -380,5 +380,575 @@ const STORIES_RAMAYANA = [
       "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
       "attributionNote": "Narrative condensation based faithfully on Ralph T. H. Griffith's English verse translation The Rámáyan of Válmíki (1870–1874). Episode reference: Book VI (Yuddha Kanda), Canto LXXIV (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
     }
+  },
+  {
+    "id": "ramayana-valmiki-and-the-first-verse",
+    "title": "Valmiki and the Birth of the First Verse",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Having heard the outline of Rama's steadfast life from the travelling sage Narada, the hermit Valmiki walked down to the crystal-clear shallows of the Tamasa river with his pupil Bharadwaja, admiring the sunlit water sparkling over bright pebbles.\n\nNear the bank, in the green canopy of a forest tree, two gentle krauncha herons soared and sang side by side in effortless companionship. Before their very eyes, a stealthy fowler raised his bow and let fly a sharp arrow. Pierced through the breast, the male bird dropped fluttering upon the earth bathed in blood, while his grief-stricken mate circled above, filling the silent grove with heart-rending cries.\n\nFlooded with sudden compassion at that needless cruelty, Valmiki's heart broke open—and spontaneously from his lips poured words neither planned nor carved by rule, falling into four balanced lines of pure musical sorrow against him who strikes love down in peace. Walking quietly homeward, the sage sat silent in wonder at the strange rhythmic measure that had sprung unbidden from pity.\n\nThen Brahma, creator of the worlds, appeared smiling in the simple hut and forbade the hermit to call his words a slip of anger. \"From sorrow—shoka—was born the living verse—sloka,\" declared the Lord of Creation. \"In this very measure born of empathy for suffering, compose the whole bright chronicle of Rama, and as long as mountains stand and rivers flow to sea, men shall remember your song.\" Thus epic poetry entered the world not through conquest, but through sorrow shared with a grieving bird.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book I (Bala Kanda), Canto II",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Valmiki composing the first sloka in Bala Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book I (Bala Kanda), Canto II (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-tathaka-wild-wood",
+    "title": "Young Rama in the Forest of Tataka",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Young Rama and Lakshmana were still untried youths in Ayodhya's sheltered palace when the stern sage Vishwamitra led them across the rushing Sarayu into a shadowed wilderness where birds fell silent and trees grew twisted in dread.\n\nOnce, the hermit told the boys, that wide countryside had smiled with gardens, shrines, and thriving villages. Now a single fierce demoness named Tataka haunted its thickets—once strong as a thousand elephants and poisoned by anger until she devoured wandering pilgrims and turned peaceful fields into desolate thorns. Hearing his teacher's voice echo across the dark glade, the towering fiend burst forward amidst swirling dust and falling boulders, trying with shape-shifting darkness to break the brothers' nerve.\n\nFor a brief moment Rama hesitated, unwilling by knightly law to strike down any woman—hoping instead only to shear her weapons and disarm her rage. Seeing sunset deepen the shadows when her dark magic multiplied in twilight, Vishwamitra called steadily across the mist: kindness shown to a predator who preys upon helpless communities becomes cruelty to every innocent family waiting in fear.\n\nAccepting duty over soft hesitation, Rama drew his bow by sound alone through the whistling dark and sent a single unerring shaft through Tataka's chest. As her wild cry faded, cool breezes stirred the heavy leaves once more, bird-song returned to the high branches, and the grateful sage kissed the young prince's brow—blessing a grove freed from terror to shine again like morning.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book I (Bala Kanda), Cantos XXVI–XXVIII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of the Tataka episode in Bala Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book I (Bala Kanda), Cantos XXVI–XXVIII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-churning-of-the-ocean",
+    "title": "The Churning of the Ocean and Shiva's Compassion",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "As Vishwamitra guided Rama and Lakshmana toward Mithila through quiet starlight, he told them how gods and Asuras long ago agreed to set aside ancient rivalries for one great task: churning the vast Milk Ocean to win amrita, the nectar of immortality.\n\nUprooting majestic Mount Mandara as their churning-rod and twisting the giant serpent Vasuki around its slopes for a cord, hosts of bright celestials and mighty demons pulled back and forth until ocean waves thundered against the sky. First, however, came neither treasure nor immortality—from the bruised depths rose burning Halahala poison, rolling like black smoke across earth and heaven, threatening to choke every creature alive.\n\nWhile frightened claimants fled their treasure-hunt, serene Lord Shiva stepped calmly forward out of sheer compassion, gathered the world-destroying venom in one open palm, and drank it down himself so fragile creation might survive, wearing its dark blue stain forever at his throat. Only after poison was swallowed in mercy did the deep yield its wonders: white Airavata, the seven-headed horse, the radiant goddess Sri rising upon a lotus, and at last Dhanwantari bearing the golden pot of nectar. When quarrelling hands immediately fought once more over the prize, peaceful balance prevailed over greed—leaving behind the quiet truth that great undertakings test who will shoulder poison first before anyone tastes sweet reward.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book I (Bala Kanda), Canto XLV",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of the Amrita-manthana episode in Bala Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book I (Bala Kanda), Canto XLV (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-king-trishanku-in-heaven",
+    "title": "King Trishanku Suspended Between Earth and Sky",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "King Trishanku cherished one impossible ambition: to climb physically into Indra's starry heaven still clothed in his earthly mortal frame. Refused gently by his wise guru Vasishtha as contrary to cosmic law, the stubborn monarch appealed elsewhere, growing angry when Vasishtha's sons cursed him out of the kingdom as an outcast wanderer.\n\nStripped of his crown and wandering lonely woods, Trishanku threw himself at the feet of Vasishtha's fierce rival, Vishwamitra—who welcomed the challenge out of pride and oath alike. Marshalling immense sacrificial austerity, the hermit summoned the great gods to descend and receive his sacred offerings, commanding Trishanku to soar skyward.\n\nRising straight through silver clouds by force of his master's vow, Trishanku reached heaven's shining gate—only for Indra himself to thrust him back down: no mortal bound by flesh and ego may cross into immortal peace unchanged. Plunging headlong back toward earth crying for rescue, Trishanku caught Vishwamitra's gaze in mid-air. Refusing to see his given promise broken, the furious sage cried \"Stay!\"—freezing the terrified king midway across the firmament, and in proud defiance began weaving new stars and another sun in the southern sky to crown a rival heaven.\n\nAlarmed at the unraveling order of the cosmos, the celestials descended to yield a gentle compromise: let Vishwamitra's creation stand without shattering the universe, leaving Trishanku shining head-downward forever among southern constellations—an eternal emblem of how human pride can hang stranded between earthly honesty and borrowed heaven.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book I (Bala Kanda), Cantos LVII–LX",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of the Trishanku episode in Bala Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book I (Bala Kanda), Cantos LVII–LX (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-sunahsepha-saved-at-altar",
+    "title": "Sunahsepha and the Power of Gentle Mercy",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "King Ambarisha once lost his precious sacrificial steed to Indra's mischief and was told by austere priests that only an unmatched offering—or a human victim brought willingly—could mend the broken rite and save the realm. Searching desperately through starving countryside with golden herds in tow, royal messengers encountered an impoverished hermit who agreed to sell his middle son, young Sunahsepha, for a hundred thousand kine.\n\nResting near Pushkara Lake on the grim journey back to the palace, terrified young Sunahsepha beheld great sage Vishwamitra sitting deep in meditation beside the trees. Breaking free in tears, the boy ran straight to the ascetic's knees and begged: \"Protect me, holy father! My parents have sold my breath for gold, yet I wish only to live gently and follow truth. Be a refuge for one who has none on earth!\"\n\nDeeply touched, Vishwamitra urged his own sons to stand in the stranger's place—and when they recoiled, taught trembling Sunahsepha two secret, luminous hymns addressed directly to Indra and Agni. \"When they bind you by the altar,\" whispered the sage, \"sing these calmly with an undivided heart.\"\n\nClothed in red garlands beside the sacred post, young Sunahsepha lifted his pure voice in clear melody instead of weeping. Moved beyond sacrificial rules by innocence trusting grace, Lord Indra himself descended before the court, untied the boy's crimson bonds with his own hand, granted Ambarisha full blessing without spilling a drop of innocent blood, and restored life—teaching proud kings that mercy pleases heaven far more than frightened cruelty.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book I (Bala Kanda), Cantos LXI–LXII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of the Sunahsepha episode in Bala Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book I (Bala Kanda), Cantos LXI–LXII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-vishwamitra-conquers-anger",
+    "title": "Vishwamitra Conquers His Own Wrath",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "For thousands of years proud warrior-king Vishwamitra strove through fierce austerities to earn the highest title of Brahmarshi—Seer of Supreme Truth—equal to serene Vasishtha. Yet every time he nearly touched calm perfection, one secret flaw broke him undone: lingering anger.\n\nWhen the heavenly nymph Menaka danced through his grove, passion scattered years of penance; when proud Rambha came later to disturb him, fury made him turn her to stone—and each flash of rage burned away centuries of patient stillness in a single breath, leaving him starting from dust again.\n\nResolved at last to master what armies could never conquer, Vishwamitra walked into the silent eastern Himalayas and stood motionless beneath a vow of unbroken silence and patience for a thousand years. Storms howled around his gaunt, wooden-dry frame; cruel trials tested his calm until he breathed neither complaint nor curse. When starving at the end of his thousand-year fast, he bowed politely to hold out his bowl of simple boiled rice, an unexpected hungry stranger appeared and asked for it all—and without a flicker of annoyance, Vishwamitra joyfully handed over his only meal and kept silent still.\n\nLooking down from heaven, the gods saw anger extinguished not by force, but by quiet patience—and Indra himself descended beside Brahma to hail the former warrior as Brahmarshi at last. Hearing his lifelong rival Vasishtha warmly embrace him and confirm the title with a gentle smile, Vishwamitra bowed his head peacefully: his true victory lay not in subduing kings, but in mastering himself.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book I (Bala Kanda), Canto LXV",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Vishwamitra attaining Brahmarshi in Bala Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book I (Bala Kanda), Canto LXV (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-four-royal-weddings-mithila",
+    "title": "The Four Sisters of Mithila",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "After Rama effortlessly bent and snapped Shiva's ancient iron bow in King Janaka's open assembly, joyful messengers sped swiftly from Mithila back to Ayodhya to invite aged King Dasharatha for his eldest son's wedding.\n\nRiding into Mithila amid fluttering banners and welcoming music, Dasharatha and sage Vasishtha found Janaka eager to bind both noble houses closer still—not through pomp, but through lasting harmony among brothers and sisters alike. Leading four radiant brides adorned in bridal silk into the courtyard beside the sacred fire, Janaka spoke gently of equal honour for all four sons of Ayodhya.\n\nWhile noble Rama clasped Sita's palm in eternal covenant, generous Janaka placed Sita's tender sister Urmila's hand into loyal Lakshmana's; and his brother's two loving daughters, Mandavi and Shrutakirti, stepped beside faithful Bharata and quiet Shatrughna, knitting four households into one unbroken family.\n\nThree times the four pairs circled the glowing altar fire with downcast, reverent eyes while showers of fragrant blossoms drifted softly through clear sky and court minstrels sang blessings of peace. Though long seasons of exile, separation, and shadowed palaces awaited those young brides and brothers in years to come, that tranquil morning at Mithila bound their hearts so faithfully that neither distance, lonely vigil, nor golden crowns could ever divide their shared loyalty.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book I (Bala Kanda), Canto LXXIII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of the royal nuptials in Bala Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book I (Bala Kanda), Canto LXXIII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-parashurama-challenges-rama",
+    "title": "Parashurama and the Bow of Vishnu",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "As Dasharatha's glittering wedding procession marched happily homeward from Mithila, ill winds suddenly darkened the sun, birds wheeled crying overhead, and down the forest road strode Parashurama—fierce warrior-sage bearing his great battle-axe and Vishnu's mighty bow slung across his shoulder.\n\nTrembling at the sight of the terrible ascetic who had humbled twenty-one generations of arrogant kings, Dasharatha knelt pleading in the dust for his young sons' lives. Ignoring the old king completely, Parashurama fixed blazing eyes upon young Rama and threw down a challenge in scorn: breaking ancient Shiva's weathered bow was mere child's play—let the prince dare string Vishnu's living weapon instead, or prove himself no better than a braggart!\n\nSpeaking calmly without heat or boast, Rama bowed politely before the elder hermit yet refused to watch humility mistaken for fear. Stepping quietly forward, he lifted Vishnu's immense bow with effortless grace, bent it in one fluid arc, notched a celestial arrow upon the string, and paused smiling: \"You are a respected sage and kinsman to our teacher—I cannot aim at you. Shall this arrow cut away your swift passage through heaven, or destroy the shining worlds your long penances have earned?\"\n\nAwed as his own heroic strength drained mysteriously from his limbs into the quiet young prince before him, Parashurama bowed his head peacefully: \"Let my pride of heavenly regions fall, O true Rama, and leave only my path to simple stillness open.\" Releasing his fiery dart skyward without shedding blood, Rama watched the sage walk calmly back toward Mahendra peak—showing true strength needs no loud boast to prevail.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book I (Bala Kanda), Cantos LXXIV–LXXVI",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Rama's encounter with Bhargava Parashurama in Bala Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book I (Bala Kanda), Cantos LXXIV–LXXVI (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-manthara-poisons-kaikeyis-mind",
+    "title": "Manthara's Whisper in the Chamber of Wrath",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "On the eve of Rama's long-awaited coronation, Ayodhya gleamed with fresh garlands, sandalwood paste, and fluttering silk flags—until the hunchbacked maid Manthara climbed to the palace roof, saw the joyful streets below, and hurried angrily into Queen Kaikeyi's quiet chamber.\n\nAt first Kaikeyi delighted sincerely in the tidings, unclasping a priceless jewel from her neck to reward her old nurse—for to the loving queen, gentle Rama was every bit as dear as her own distant son Bharata. Yet Manthara hurled the bright gem scornfully across the marble floor and planted poison where pure affection had lived moments before. \"Foolish queen!\" she hissed. \"Tomorrow Kausalya becomes Queen Mother forever, while your own son is quietly sidelined to his uncle's house and stripped of birthright!\"\n\nSlowly fear and jealousy crept into Kaikeyi's open heart like ink spreading through clear water. Reminding her mistress of two forgotten boons old King Dasharatha had once sworn to grant her after she saved his life on a distant battlefield, Manthara urged her to strike while joy still blinded the palace.\n\nClouded by suspicion she had never known till dawn, Kaikeyi stripped off her gold bracelets and rich silks, scattered pearls across the floor, and stretched herself silently upon the bare stones of the gloomy Chamber of Wrath—proving how swiftly one envious whisper can turn a loving home into a fortress of sorrow.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book II (Ayodhya Kanda), Cantos VIII–IX",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Manthara persuading Kaikeyi in Ayodhya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book II (Ayodhya Kanda), Cantos VIII–IX (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-sita-insists-on-exile",
+    "title": "Sita Refuses Comfort Without Exile",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "When Rama walked calmly into his apartments to bid Sita farewell before leaving Ayodhya for fourteen years in the wild Dandaka forest, he spoke tenderly of thorns, biting beasts, freezing rains, and rocky beds—urging her gently to remain sheltered beside his weeping mothers until his banishment ended.\n\nStanding tall with quiet fire in her clear eyes, Sita dismissed his fearful counsel with gentle dignity: \"A husband and wife do not walk separate roads when sunshine turns to storm! Neither mother, father, nor golden palace creates home where you are not; even the rough wilderness strewn with thorns turns softer than carpets under my feet when I walk beside your shadow.\"\n\nPausing thoughtfully as Rama still tried to dissuade her from hardship, Sita smiled calmly through unshed tears. Long ago, she reminded him softly, forest wise men had foretold that she would dwell happily among woodland groves—and besides, sharing rough fruit and cold spring water beside him meant joy, while sitting comfortably crowned in Ayodhya without him felt worse than death.\n\nSeeing a steadfast heart neither frightened by danger nor tempted by soft ease, Rama folded his beloved wife silently into his arms and bade her distribute their jewels among eager servants and humble neighbours before morning—learning from Sita's serene courage that love measures shelter not by stone walls, but by companionship unbent through every turn of fortune.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book II (Ayodhya Kanda), Canto XXVII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Sita's speech choosing exile in Ayodhya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book II (Ayodhya Kanda), Canto XXVII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-lakshmana-vow-of-devotion",
+    "title": "Lakshmana Leaves His Crown Behind",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Scarcely had Sita won Rama's consent to share his fourteen-year banishment when younger brother Lakshmana entered the room, heard their solemn purpose, and sank instantly to clasp his brother's feet with streaming eyes.\n\n\"If today you take the wilderness path where wild beasts roam,\" declared Lakshmana firmly, \"take me ahead of you with strung bow to clear every briar! Neither royal wealth, nor Ayodhya's halls, nor even heaven itself without your presence holds a single charm for me.\"\n\nGently Rama urged him to stay behind in the grief-stricken city to care for weeping Queen Kausalya and lonely Sumitra, reminding him that Bharata was still far off and aging Dasharatha brokenhearted. Yet Lakshmana stood steadfast beside Sita's plea: wise mothers would be guarded by gentle duty, while in lonely forest dark his own sleepless watch must scout trails, fetch cool river water, gather wild fruits, and stand guard every night while Rama and Sita slept beneath silent trees.\n\nWon over by brotherly love louder than command, Rama smiled lovingly and sent Lakshmana to bring Vasishtha's worthy scholars and faithful attendants so the brothers might give away all their gold, robes, and palace wealth before walking out barefoot at dawn. Casting aside gilded privilege like dust, Lakshmana proved that true royalty lies not in keeping a seat near a throne, but in standing tirelessly beside truth when crowds turn away.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book II (Ayodhya Kanda), Canto XXXI",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Lakshmana's plea to join exile in Ayodhya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book II (Ayodhya Kanda), Canto XXXI (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-sumantra-returns-alone",
+    "title": "Sumantra Returns to a Silent City",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Across the rushing Ganga at Shringavera, Rama, Sita, and Lakshmana stepped gently out of the golden royal chariot into a waiting ferryman's wooden boat, bidding old charioteer Sumantra turn his reluctant horses homeward to Ayodhya.\n\nStanding silently by the river bank long after the little craft vanished under leafy southern shadows, Sumantra watched through blinded eyes as his horses whinnied softly, refusing to run back down an empty road. Driving heavily back through lonely gates on the third evening, the old minister found Ayodhya unrecognizable: shops stood shut, banners hung untied, lamps flickered dim in silent halls, and weeping citizens chased after the chariot hoping Rama rode inside—only to sink weeping along the dust when they beheld empty cushions.\n\nClimbing slowly into King Dasharatha's dimly lit chamber, Sumantra bowed low and delivered Rama's serene parting words: the princes sent dutiful love to father, mothers, and even Bharata, grieving not at all for lost crowns, asking only that the aging king spare his own failing heart from despair.\n\nHearing that gentle message spoken without a single word of bitterness, fragile Dasharatha fainted silently beside trembling Kausalya, leaving Kaikeyi's lonely victory hollow before an empty courtyard—a quiet reminder that power seized at the cost of others' love leaves even a golden palace colder than the forest.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book II (Ayodhya Kanda), Cantos LVII–LVIII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Sumantra's return to Ayodhya in Ayodhya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book II (Ayodhya Kanda), Cantos LVII–LVIII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-bharata-rebukes-kaikeyi",
+    "title": "Bharata Rejects the Stolen Crown",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Rushed swiftly home from his uncle's distant kingdom amid dark dreams without knowing why he had been summoned, young Bharata rode into an uncannily hushed Ayodhya and stepped straight into his mother Kaikeyi's joyful room—only to hear her boast proudly how she had swept his path clear to the throne by banishing Rama and inadvertently breaking old King Dasharatha's heart into death.\n\nStung as though struck by poisoned arrows, Bharata staggered back, refusing both embrace and crown alike. \"What evil spirit entered this quiet palace,\" he cried in anguish, \"that you tore away our father's life and drove away the eldest brother who loved me better than his own breath? You thought to buy glory for your son—yet in truth you have buried my name under shame across the world!\"\n\nFalling weeping at heartbroken Kausalya's feet to swear his complete innocence before every sage and citizen, Bharata silenced every cruel suspicion across the court. Calling the royal ministers together next morning, he rejected the gleaming throne outright: \"Rama is king by law, virtue, and Ayodhya's undivided love. I will walk barefoot into the forest myself until he returns—or stand as humble caretaker till every hour of fourteen years is fulfilled.\" By turning away an unearned prize without a moment's hesitation, Bharata won a glory greater than any crown.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book II (Ayodhya Kanda), Cantos LXXIII–LXXIV",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Bharata reproaching Kaikeyi in Ayodhya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book II (Ayodhya Kanda), Cantos LXXIII–LXXIV (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-bharadwaja-wonderful-feast",
+    "title": "Sage Bharadwaja's Feast in the Woods",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Searching the southern riverbanks for Rama's hidden hut, Bharata led an immense procession of ministers, mothers, elders, horses, and weary citizens into the quiet woodland hermitage of ancient sage Bharadwaja near Prayaga.\n\nPleased to see Bharata come in simple bark garments devoid of royal pride—bent solely on restoring his elder brother to his rightful throne—Bharadwaja offered simple roots and cool spring water first, then invited the entire footsore multitude to spend the night as honoured guests inside his forest grove. Protesting gently that even simple forest roots were feast enough for mourners, Bharata soon watched in silent wonder at what calm ascetic hospitality could summon.\n\nInvoking heavenly grace with gentle joy, the hermit called down cooling rivers flowing sweet as nectar beside rows of crystal pavilions and sunlit orchards; fragrant rice, cool milk, lotus garlands, and soft couches stretched gently along green lawns; even the tired horses and elephants munched heaps of sweet golden grain glowing like sapphires under starlit branches while musicians of heaven played soothing melodies for troubled hearts.\n\nYet throughout that enchanted night of wonder, not a single weary soldier lost his humility or forgot his quest: rising cleanly at dawn after returning grateful thanks to their quiet host, Bharata and his silent company stepped straight back onto the rugged forest path toward Chitrakuta, proving hospitality refreshes duty best when guests know how to walk on.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book II (Ayodhya Kanda), Canto XCI",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Bharadwaja entertaining Bharata's host in Ayodhya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book II (Ayodhya Kanda), Canto XCI (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-anasuya-blesses-sita",
+    "title": "Anasuya and Sita in the Forest Hermitage",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Lest grief-stricken memories of Bharata's weeping farewell linger too heavily at Chitrakuta, Rama, Sita, and Lakshmana walked deeper southward until they entered the tranquil forest refuge of aged sage Atri and his revered wife Anasuya.\n\nSilver-haired, frail with long decades of fasting and kindness—whose quiet goodness had once brought cool rain during ten terrible years of drought—Anasuya folded young Sita into a gentle grandmother's embrace. Leading the princess aside under dappled leaf-shade while the brothers conversed with Atri, she admired Sita's serene smile amidst bark robes and rough paths: many follow companions while trumpets play and halls shine with lamps, observed the old hermitess tenderly, yet true loyalty blooms quietly when kingdoms vanish into wild woods.\n\nHanding Sita spotless fragrant garments, fresh unfading forest garlands, and celestial unguents born of pure contentment, Anasuya asked gently to hear how young Sita had first met Rama in distant Mithila. Smiling shyly in the quiet hut, Sita recounted her childhood found in the earth's furrow and that breathless afternoon when Rama alone lifted and broke Shiva's mighty bow while kings watched open-mouthed.\n\nAs evening darkened into golden dusk outside, Anasuya blessed her with enduring grace and calm strength for the perilous unknown road ahead—showing how silent kindness passed between two brave women lights a lantern across darkest exile.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book II (Ayodhya Kanda), Cantos CXVII–CXVIII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Anasuya welcoming Sita at Atri's hermitage in Ayodhya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book II (Ayodhya Kanda), Cantos CXVII–CXVIII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-agastya-points-panchavati",
+    "title": "Sage Agastya Points the Way to Panchavati",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Deep inside the southern wilderness where wandering sages still whispered tales of giant Agastya's ancient power, Rama, Lakshmana, and Sita walked up a blossom-bright trail flanked by tame deer and quiet streams to pay homage at the great hermit's threshold.\n\nBefore sending Lakshmana ahead to announce them, Rama spoke with affectionate reverence of how Agastya long ago tamed arrogant mountains and cleared wild southern forests of monstrous cruelty so peaceful seekers might dwell safely along calm rivers. Welcoming the royal exiles with shining eyes, tall sage Agastya honoured Sita warmly and blessed both brothers with timeless gifts crafted by Vishwakarma himself: Vishnu's peerless bow, two quiver-chests whose arrows never run dry, and a gleaming scabbarded sword forged for protecting the helpless.\n\nAsking the radiant guest where three quiet pilgrims might build a peaceful hut during their remaining years in exile, Rama listened closely as Agastya pointed gently toward Panchavati—a serene bend beside the Godavari river shaded by five ancient banyan trees, rich in wild berries, lotus ponds, and friendly forest deer, yet standing watchful near danger.\n\nWith folded palms, Rama, Sita, and Lakshmana bowed low before the smiling sage and marched southward along the cool mountain path, carrying not merely celestial arms, but a wise elder's steady confidence to meet whatever trials awaited inside the shadowed woods.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book III (Aranya Kanda), Cantos XI–XIII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Agastya's counsel and gift of weapons in Aranya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book III (Aranya Kanda), Cantos XI–XIII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-shurpanakha-vanity-and-anger",
+    "title": "Shurpanakha at Panchavati",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Beside the sparkling Godavari at Panchavati, Rama and Sita dwelt peacefully inside their leaf-thatched cottage while watchful Lakshmana guarded their clearing—until one morning the wandering demoness Shurpanakha, fierce sister of King Ravana of Lanka, caught sight of serene Rama upon the riverbank and burned with sudden desire.\n\nChanging quickly into an alluring form, she approached Rama offering herself as his bride and boasting loudly that she would devour thin human Sita like a bird so he could wander carefree through enchanted skies with her. Unsettled by her brazen cruelty yet trying gently to turn aside without wrath, Rama pointed playfully toward single-hearted Lakshmana standing nearby. When Lakshmana likewise answered with mocking banter and sent her smiling back again, Shurpanakha's thin disguise snapped into fury.\n\nResuming her terrifying giant form, eyes rolling like embers, she sprang straight toward terrified Sita with open jaws—only for Rama to cry a swift warning and Lakshmana to leap forward with drawn sword, slicing cleanly across her ears and nose before she could touch a hair of Sita's head.\n\nHowling like thunder across the panicked trees, bleeding Shurpanakha fled straight to Janasthana and later onward to golden Lanka—not to seek justice, but to inflame her proud brother Ravana's ears with tales of Sita's peerless beauty, sparking from bruised vanity and wrath the terrible war that toppled an empire.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book III (Aranya Kanda), Cantos XVII–XVIII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Shurpanakha's encounter at Panchavati in Aranya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book III (Aranya Kanda), Cantos XVII–XVIII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-ravana-disguised-as-mendicant",
+    "title": "The False Mendicant at the Forest Door",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Cruel cries echoing from distant thickets—Maricha's dying mimicry of Rama's voice—drove loyal Lakshmana at Sita's frantic insistence away from the little hut at Panchavati, leaving her utterly unguarded beneath silent trees.\n\nWaiting until every forest breeze held its breath, proud ten-headed Ravana stepped out from shadow, wearing not golden armour, but the humble ochre robe of a pious wandering monk, carrying a water-pot, staff, and wooden sandals. Even birds fell mute and the Godavari slowed its current in dread as the false ascetic approached Sita's quiet porch praising her beauty in smooth, honeyed verses.\n\nTrained from childhood never to leave a weary mendicant unfed at dusk, gentle Sita stepped respectfully out with simple roots, cool spring water, and a woven seat, answering honestly that she waited faithfully for her noble exiled husband Rama and brother Lakshmana. Dropping his saintly disguise the next instant like an ugly mask, Ravana swelled in blazing golden terror, proclaiming himself Lord of Lanka and demanding she forget her mortal forest wanderer to reign beside him.\n\nDrawing straight back in fearless scorn, Sita declared that sooner would a jackal mate with a lioness or weak fire touch the sun than she abandon Rama's truth—even if torn limb from limb. Enraged, Ravana seized her forcefully into his flying chariot as she cried out across trembling forests to trees, streams, and noble old Jatayu to carry tidings to Rama.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book III (Aranya Kanda), Cantos XLVI–XLIX",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Ravana abducting Sita in beggar guise in Aranya Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book III (Aranya Kanda), Cantos XLVI–XLIX (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-seven-palm-trees",
+    "title": "The Arrow Through Seven Palm Trees",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Walking alongside exiled Vanara chief Sugriva in the hills above Kishkindha after forging a silent pact of friendship before fire, Rama noticed lingering doubt shadow his new companion's eyes whenever he spoke of giant King Vali's terrible strength.\n\n\"See yonder huge whitening skeleton?\" whispered Sugriva nervously, pointing to a towering buffalo-demon Vali had once hurled half a league through the air. \"And look at those seven massive sal palm trees towering in line across the ridge—if one arrow from your bow could pierce even one trunk deeply, my trembling heart might dare believe you match my fierce brother!\"\n\nAsking neither boast nor applause, Rama first flicked the monstrous skeleton easily ten miles off with one touch of his great toe—before calmly stringing his shining bow beside the silent valley. Standing steady as the earth beneath his feet, he fixed his eye down the unbroken line of seven towering trunks and released a single golden-feathered shaft.\n\nWith a roar like thunder splitting clouds, the blazing arrow sheared straight through all seven massive palm trees cleanly in one unbroken stroke, pierced deep through the solid granite mountain ridge beyond them, plunged swiftly down into seven subterranean depths, and looped gently back upward through empty air to settle calmly back inside Rama's quiver. Humbled and filled with breathless wonder, Sugriva dropped at Rama's feet—discovering that true power speaks loudest when stillness rests behind its stroke.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book IV (Kishkindha Kanda), Canto XII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Rama proving his strength to Sugriva in Kishkindha Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book IV (Kishkindha Kanda), Canto XII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-tara-pacifies-lakshmana",
+    "title": "Queen Tara Calms Angry Lakshmana",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "When four months of monsoon rains finally cleared to crisp autumn skies without word from newly crowned King Sugriva, fiery Lakshmana marched straight into Kishkindha's golden halls with clenched bow and eyes blazing like red embers, furious that their ally seemed sunk in palace ease while Sita still suffered alone in Lanka.\n\nHearing Lakshmana's stern rebuke shake the frightened assembly while Vanara elders shrank behind pillars, wise Queen Tara—widow of slain Vali and clear-eyed counsellor of the kingdom—stepped serenely forward between wrath and war.\n\nRefusing to answer anger with pride or panic, Tara addressed the raging prince in a steady, measured voice: \"A prince so just as you must never crush a grateful friend with bitter words, Lakshmana! Sugriva has neither broken faith nor forgotten the debt he owes noble Rama. Even now his swift messengers have crossed every distant mountain and shore summoning millions of monkey and bear warriors who converge before sunrise to lay down their lives for Sita's search.\"\n\nGently pointing toward trembling elders nearby, she added calmly that royal firmness need not terrify loyal allies who already stand pledged to help. Disarmed by calm truth spoken without heat or servility, Lakshmana lowered his knotted bowstring, bowed courteously before Tara's wise poise, and walked quietly onward beside Sugriva—proving that one measured, fearless voice can cool a storm before blood spills among friends.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book IV (Kishkindha Kanda), Canto XXXV",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Tara addressing Lakshmana at Kishkindha from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book IV (Kishkindha Kanda), Canto XXXV (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-sampati-regains-his-wings",
+    "title": "Old Sampati Regains His Burned Wings",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Exhausted and near despair after searching every southern forest without trace of Sita, Hanuman, Prince Angada, and their Vanara band sat down beside the booming ocean intending to fast unto death rather than return empty-handed. High in a rocky cavern above them stirred the massive, ragged shape of wingless old vulture Sampati—brother to slain Jatayu—whispering eagerly at the sight of waiting prey.\n\nOverhearing Angada mourn noble Jatayu's death defending Sita from Ravana, Sampati cried out painfully for the monkeys to tell him every word about his younger brother. Climbing down carefully onto the sunlit ledge, the weeping giant told them how in reckless youth he and Jatayu had raced upward toward the blazing sun; when fierce noon fire threatened to burn Jatayu alive, Sampati spread his own broad wings silently over his brother, losing both pinions burned away to ash before crashing powerless onto that lonely crag.\n\nYears later a compassionate sage had prophesied that he would remain helpless until he performed one pure service for Rama's messengers—at which moment new feathers would bloom. Looking down across the gleaming southern sea with vulture-sharp vision far keener than mortal sight, Sampati pointed steadily across a hundred leagues of surf: \"Look south across the waves! Upon Lanka's isle inside a silent garden of ashoka trees sits weeping Sita guarded by giant women!\"\n\nEven as he spoke those life-saving tidings honestly, fresh russet feathers sprouted warmly across Sampati's scarred shoulders until he sprang joyfully skyward—proving sorrow shared in service restores strength long thought lost.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book IV (Kishkindha Kanda), Cantos LVIII–LXIII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of the Sampati episode in Kishkindha Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book IV (Kishkindha Kanda), Cantos LVIII–LXIII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-hanuman-meets-lankini",
+    "title": "Hanuman Humbles Lanka's Guardian Goddess",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Resting briefly atop Trikuta's peak at dusk after his vast leap across the southern sea, Hanuman shrank himself to the size of a quiet cat and crept silently beneath silver moonbeams toward golden Lanka's towering ramparts, bright with crystal gates and gems.\n\nJust as he prepared to slip softly over the outer wall, a towering guardian spirit in terrifying form stepped out of shadow across his path, roaring with fury like a storm-cloud: she was Lankini, the protecting goddess of the island fortress, sworn to bar every uninvited foot from crossing her threshold. Raising a massive iron palm, she struck the tiny intruder fiercely across the face with a boast that none lived inside Lanka undetected.\n\nSteady as granite yet careful never to strike a woman with lethal force, Hanuman closed only his left fist and delivered one measured, restraining blow that knocked proud Lankini stumbling breathless into the dust.\n\nSpitting blood in astonishment yet gazing clearly into his calm eyes, the fallen goddess let go of anger and laughed softly in recognition. \"Enough, mighty hero!\" she whispered gently. \"Long ago Creator Brahma spoke this secret sign to Lanka: 'On the evening when a lone Vanara strikes you low in honest trial, know that wicked Ravana's long reign is measured to its end!' Walk freely inside my gates—truth no longer stands on Lanka's side.\" Passing calmly beneath unlocked arches, Hanuman proved one gentle, unshakeable blow of righteousness dissolves walls built of arrogance.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book V (Sundara Kanda), Canto III",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Hanuman overcoming Lankini at the city gates from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book V (Sundara Kanda), Canto III (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-sita-fearless-scorn",
+    "title": "Sita Speaks Truth to Tyrant Power",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Seated hidden high among dark, fragrant blossoms of an ashoka tree in Lanka's palace garden, Hanuman watched breathless as proud ten-headed Ravana marched into the moonlit grove surrounded by torchbearers to tempt his lonely prisoner Sita one more time with promises of silk, jewels, and sovereignty over the world.\n\nWorn thin by sorrow, dressed only in her single faded forest robe, and without spear, army, or friend visible anywhere on earth, Sita did not shrink away or plead for pity. Placing a humble dry blade of grass gently between her downcast eyes and the glittering tyrant before her—disdaining even to meet his boastful stare—she spoke softly yet clearly enough to shake golden Lanka's walls.\n\n\"Cease your foolish prayers, King of Giants,\" she answered steadily. \"Never can a wife loyal to truth be bought with stolen gold, nor will unrighteousness bring you victory. Turn your heart back toward honest repentance while mercy remains; restore me peacefully to my Rama before your glittering city turns to ash! Better by far for you to ask fire to spare dry stubble or Death to lay down his rod than hope charm or throne will shield wrong when my lord bends his bow.\"\n\nFuming with wounded vanity yet strangely unable to touch her unbroken calm, Ravana stalked away through his silent guards—leaving Hanuman weeping quietly with joy above, beholding how an unarmed heart anchored in integrity towers higher than an emperor.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book V (Sundara Kanda), Canto XXI",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Sita rebuking Ravana in the Ashoka grove from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book V (Sundara Kanda), Canto XXI (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-trijata-prophetic-dream",
+    "title": "Trijata's Compassionate Dream",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "The moment furious Ravana stormed out of the Ashoka garden leaving Sita two short months before death, his cruel demoness guards crowded round the exhausted princess with mocking taunts, brandishing sharp teeth and threats to devour her where she sat.\n\nThen stepped forward white-haired Trijata—an elder Rakshasa matron whose weathered heart had never surrendered kindness to blind cruelty. Raising one firm hand between the snarling crowd and weeping Sita, she cried sharply: \"Eat me first if blood you want, but touch not one strand of Dasaratha's daughter's hair!\"\n\nSilencing the startled women around Sita's tree, Trijata softly told of an unmistakable dream she had seen before dawn: Rama, clad in spotless white garments, riding proudly overhead on a dazzling four-tusked elephant to lift faithful Sita gently into bright sky—while proud Ravana appeared shaven, smeared in dark oil, plunging headlong into mire beside sinking Lanka as red flames engulfed his halls. \"Look well upon her quiet dignity,\" whispered wise Trijata kindly, \"and make your peace quickly with her grace, for morning mercy spares only those who never crushed the helpless!\"\n\nAbashed and afraid, the snarling guards slunk quietly off to sleep in corners, leaving gentle peace beneath the shadowy branches while Sita breathed freely beside one faithful friend found even within an enemy's dark wall.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book V (Sundara Kanda), Canto XXVII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Trijata silencing the demonesses in Sundara Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book V (Sundara Kanda), Canto XXVII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-angada-fearless-envoy",
+    "title": "Prince Angada Before Ravana's Throne",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Once Rama's vast Vanara host had crossed Nala's ocean bridge and encamped under Lanka's towering golden walls, merciful Rama sent one final messenger across the gate before all-out slaughter began: brave young Prince Angada, son of mighty Vali, carrying a clear ultimatum of peace or ruin.\n\nSoaring cleanly over the high battlements into Ravana's jewel-strewn council chamber, Angada walked calmly up before the tyrant's throne completely unarmed while menacing giants lowered their spears. Declaring himself messenger of righteous Rama, the youth offered one honourable last door: surrender stolen Sita humbly today, yield vanity before war consumes Lanka, and save citizens, sons, and ancient city alike.\n\nTrembling with wounded pride, Ravana roared aloud for four giant guards to seize and execute the brazen envoy where he stood. Waiting calmly until all four giants gripped his arms tight, young Angada sprang laughing cleanly into the rafters with all four captors dangling beneath his knees, shook them crashing down across the startled hall, and shattered the golden palace roof-turret in a single parting sweep of his hand—carrying warning unhurt straight back to Rama that only pride, not strength, guarded Lanka's gates.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book VI (Yuddha Kanda), Canto XLI",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Angada's embassy to Ravana's court from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book VI (Yuddha Kanda), Canto XLI (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-rama-spares-exhausted-ravana",
+    "title": "Rama Spares a Fallen Adversary",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Seeing his proud commanders fall before Rama's storm of arrows, King Ravana himself thundered out of Lanka's great gate upon a blazing chariot, shaking the battlefield with celestial weapons until Hanuman, Nila, and Lakshmana staggered wounded around the sand.\n\nStepping gently onto Hanuman's broad shoulders like Vishnu atop Garuda, Rama rode straight through the giant's deadly rain of shafts and met Ravana face to face. Bowstring answering bowstring like colliding thunderclouds, Rama shattered Ravana's gleaming chariot wheels, felled his bright canopy, split his standard, and sent one whistling crescent arrow straight through the king's jewel-set crown.\n\nUnhelmeted, bleeding, weaponless, and swaying faintly on shattered timbers, the dreaded Emperor of Lanka stood utterly helpless before Rama's drawn bow, waiting silently for death.\n\nYet Rama lowered his glistening shaft completely without hesitation. Stepping calmly forward beside his beaten enemy, he spoke with clear, unhurried honour: \"Nobly and fiercely have you fought today, Lord of Lanka. You stand exhausted, unarmed, and spent—and knightly truth strikes no weary, fallen foe. Go safely home through your gates tonight, rest your bruised limbs, and return tomorrow morning in a fresh chariot with bright bow to meet me on fair ground.\" Humbled beyond words by mercy sharper than any dart, Ravana turned slowly back toward silent Lanka with bowed head.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book VI (Yuddha Kanda), Canto LIX",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Rama sparing fainting Ravana in Yuddha Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book VI (Yuddha Kanda), Canto LIX (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-kumbhakarna-speaks-honest-truth",
+    "title": "Kumbhakarna's Honest Counsel Before Battle",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "When terror shook Lanka's council hall after Rama spared Ravana, the panicked king ordered soldiers with drums, trumpets, and mountains of roasted meat to wake his colossal younger brother Kumbhakarna—cursed long ago to sleep six months at a time.\n\nRising like a walking mountain to hear Lanka besieged, towering Kumbhakarna did not flatter royal vanity for a single moment. Before all trembling ministers, he rebuked Ravana sternly face-to-face: \"We warned you, my brother—Vibhishana warned you in truth—yet you closed your ears to wisdom and chased a stolen prize! Sovereigns blinded by arrogance invite their own ruin. Yield Sita even now, ask peace of virtuous Rama, and save our innocent city!\"\n\nLaughing scornfully, Ravana mocked honest caution as cowardice and threw a royal chain over his brother's neck. Sighing deeply—too wise to believe the cause was just, yet too loyal to abandon his foolish brother when ruin stood at the gate—Kumbhakarna picked up his huge black iron spear and marched out through Lanka's gate with steady steps.\n\nLike fire sweeping dry grass, the giant shattered panicked Vanara ranks until brave Angada rallied them to stand—and only after fierce, honourable battle did Rama's golden Indra-dart lay the mighty giant peacefully across the ocean surf, remembered for loyalty that kept neither silence in council nor distance in danger.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book VI (Yuddha Kanda), Cantos LXIII–LXVII",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Kumbhakarna's counsel and loyal death from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book VI (Yuddha Kanda), Cantos LXIII–LXVII (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-agastya-hymn-to-the-sun",
+    "title": "Indra's Chariot and the Hymn to the Sun",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Day after terrible day in final combat before Lanka's gates, ten-headed Ravana fought relentlessly atop a swift war-chariot while Rama fought weary and wounded upon bare ground below. Watching that unequal struggle from high heaven, Lord Indra summoned his trusty charioteer Matali down through golden clouds to lay heaven's sparkling car, bright armour, and unfailing bow humbly at Rama's feet.\n\nYet even mounted upon celestial wheels, Rama stood pausing for one hushed, breathless moment amidst swirling dust—bleeding, fatigued, and facing an adversary whose severed heads grew back instantly with redoubled rage. Walking calmly onto the scarred plain through silent air came ancient sage Agastya once again to whisper timeless strength into the weary hero's heart.\n\n\"Hear the eternal truth, Rama,\" spoke the sage gently. \"Raise your eyes and adore the golden, tireless Sun—Aditya, witness of every quiet effort, lamp of all worlds, life within fire, wind, time, and steady courage alike. He who stills fear in the sun's unchanging light wins clear focus when shadows close thickest around.\"\n\nDrawing slow, quiet breath beneath morning rays after murmuring that serene solar hymn three times with calm mind, Rama felt every weariness melt like mist before dawn. Standing erect within Indra's bright chariot with eyes clear as mountain water, he lifted his golden bow once more—anchored in inner stillness deeper than strength of arm.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book VI (Yuddha Kanda), Cantos CIII & CVI",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Matali bringing Indra's chariot and Sage Agastya imparting the Aditya-Hridayam in Yuddha Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book VI (Yuddha Kanda), Cantos CIII & CVI (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-hatred-ends-with-death",
+    "title": "Ravana's Fall and Enmity Ending at Death",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Guided at last by wise charioteer Matali to unleash Brahma's radiant dart forged of wind, sun, and fire, Rama sent a blazing arrow humming through clear sky that pierced Ravana's mighty chest and stretched the proud Lord of Lanka lifeless across the plain—while fragrant blossoms rained gently down from relieved heavens.\n\nSeeing his slain elder brother lie dusty and cold beneath broken crowns, noble Vibhishana sank weeping bitterly beside the body: \"Here sleeps one skilled in sacred lore and fierce in valor, ruined solely by pride that scorned faithful friends! O Rama, our sure bulwark has fallen like ocean shattering on rock—let me still mourn and offer last honours due a dead king.\"\n\nHearing harsh voices murmur that so cruel a tyrant deserved no funeral flame, serene Rama stepped calmly down to raise weeping Vibhishana gently to his feet and hush the watching host forever with words shining brighter than conquest:\n\n\"Peace, friend. Hatred dies the instant a foe lies still in dust. Courageously he fought to the end, and his faults ended with his breath—he is now as much my kinsman as yours. Perform all noble royal rites beside the sandalwood pyre, and let me help honour the dead.\" Standing beside his fallen enemy's brother in quiet compassion, victorious Rama proved himself master not only of war, but of his own generous heart.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book VI (Yuddha Kanda), Cantos CX–CXI",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Ravana's death and Rama's words to Vibhishana in Yuddha Kanda from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book VI (Yuddha Kanda), Cantos CX–CXI (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
+  },
+  {
+    "id": "ramayana-homecoming-and-consecration",
+    "title": "Indra's Boon and the Homecoming to Ayodhya",
+    "author": "Ramayana Stories",
+    "category": "mid",
+    "content": "Before turning homeward after fourteen long years of exile, Rama looked out over the silent plains beside Lanka where countless gentle Vanaras and bears lay cold who had given their breath solely out of love for a stranger's sorrow. When grateful Lord Indra descended from heaven offering any boon Rama wished, the hero asked not for jewels, long life, or endless dominion: \"Bring back every fallen Vanara friend alive to see sweet sunlit homes again, and make barren seasons bloom along their path!\" Smiling softly at such selfless love, Indra restored every sleeping comrade healthy and unscarred upon joyful meadows.\n\nBoarding the swift celestial car Pushpaka beside rescued Sita, loyal Lakshmana, Vibhishana, Sugriva, and faithful Hanuman, Rama sped northward across rivers and hermitages back toward Nandigrama—sending Hanuman swiftly ahead to calm loving Bharata's long fourteen-year vigil before sunset of the promised final day.\n\nWaiting barefoot in matted bark robes with Rama's worn wooden sandals set reverently upon the throne before him, Bharata saw the white Pushpaka car glide peacefully out of sunset clouds and wept for pure joy as brothers ran into brothers' arms without a shadow of resentment left between them.\n\nRiding together into joyful, lantern-lit Ayodhya next morning, Rama and Sita received the sacred consecration drops poured reverently by sage Vasishtha over cheering streets—and under a rule anchored in gratitude, humility, and shared trust, peace lingered through every household in the land.",
+    "source": {
+      "tradition": "Indian Epic Tradition (Itihasa)",
+      "book": "The Rámáyan of Válmíki",
+      "authorOrCompiler": "Valmiki",
+      "translator": "Ralph T. H. Griffith (1826–1906)",
+      "publication": "London: Trübner & Co. / Benares: E. J. Lazarus & Co., 1870–1874",
+      "library": "Wikisource & Project Gutenberg",
+      "url": "https://en.wikisource.org/wiki/The_Ramayana",
+      "storyRef": "Book VI (Yuddha Kanda), Cantos CXXII & CXXIX–CXXX",
+      "copyright": "Public Domain (US, India, and worldwide; translator Ralph T. H. Griffith d. 1906); Wikisource edition formatting under CC BY-SA 4.0; also archived on Project Gutenberg #24869",
+      "attributionNote": "Narrative condensation of Indra's boon restoring the fallen Vanaras and Rama's reunion with Bharata and consecration from Ralph T. H. Griffith's verse translation (1870). Episode reference: Book VI (Yuddha Kanda), Cantos CXXII & CXXIX–CXXX (PG #24869 / Wikisource CC BY-SA 4.0 edition)."
+    }
   }
 ];

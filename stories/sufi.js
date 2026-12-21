@@ -438,22 +438,22 @@ const STORIES_SUFI = [
     }
   },
   {
-    "id": "sufi-hodja-wind-garden",
-    "title": "Cogia Nasruddin and the Wind in the Garden",
+    "id": "sufi-saadi-patched-cloak",
+    "title": "Holiness Is Not in a Coarse Cloak",
     "author": "Sufi Stories",
-    "category": "flash",
-    "content": "Cogia Efendi one day went into a garden, pulled up some carrots and turnips and other kinds of vegetables, which he found, putting some into a sack and some into his bosom; suddenly the gardener coming up, laid hold of him, and said, 'What are you seeking here?' The Cogia, being in great consternation, not finding any other reply, answered, 'For some days past a great wind has been blowing, and that wind blew me hither.'But who pulled up these vegetables?' said the gardener. 'As the wind blew very violently,' replied the Cogia, 'it cast me here and there, and whatever I laid hold of in the hope of saving myself remained in my hands.'Ah,' said the gardener, 'but who filled the sack with them?'Well,' said the Cogia, 'that is the very question I was about to ask myself when you came up.'",
+    "category": "mid",
+    "content": "Some travelling dervishes had agreed to walk together as a fellowship, sharing hardships along the road. When I asked to join their company, they gently declined. Thinking such refusal strange among generous mendicants, I pleaded: \"If I cannot ride among the elders, at least let me carry your saddle-cloths!\"\n\nOne of them smiled sadly and explained: \"Do not take it ill, friend — some days ago a stranger approached us wearing the coarse patched frock and threadbare hood of a dervish. Trusting his outward habit, we welcomed him gladly as a brother.\n\n\"How can anyone read a letter merely by staring at its envelope? That night as we slept beneath a castle wall, our fine companion picked up another man's ewer pretending to go perform his evening prayers — scaled the bastion instead, stole a jewel casket, and fled before dawn, leaving all of us innocent wanderers thrown together into the citadel dungeon at sunrise!\n\n\"True sanctity does not dwell in a rough wool frock,\" added the elder. \"Let a seeker keep a pure, unattached heart, and he may dress in fine silk — whereas clothing a thief in a saint's cloak only stains the whole brotherhood.\"",
     "source": {
-      "tradition": "Sufi & Turkish/Persian Wisdom Tradition (Khoja Nasruddin)",
-      "book": "The Turkish Jester; or, The Pleasantries of Cogia Nasr Eddin Effendi",
-      "authorOrCompiler": "Traditional Turkish folklore (compiler anonymous; printed from Turkish lithograph)",
-      "translator": "George Borrow (1803–1881)",
-      "publication": "W. Webber, Ipswich, 1884 (Project Gutenberg eBook #16244)",
+      "tradition": "Persian Classical Sufi Literature",
+      "book": "The Gulistan, or Rose Garden",
+      "authorOrCompiler": "Saadi of Shiraz (c. 1210–c. 1292)",
+      "translator": "James Ross (1759–1831)",
+      "publication": "Walter Scott Ltd., London (based on 1823 edition; PG #13060)",
       "library": "Project Gutenberg",
-      "url": "https://www.gutenberg.org/ebooks/16244",
-      "storyRef": "Jest No. 3 (pp. 4–5)",
-      "copyright": "Public domain worldwide (published 1884; translator George Borrow d. 1881 — US & India life+60 expired)",
-      "attributionNote": "Traditional Khoja Nasruddin tale in George Borrow's 1884 translation; verified distinct from existing Nasruddin collection."
+      "url": "https://www.gutenberg.org/ebooks/13060",
+      "storyRef": "Chapter II, Tale V: Of the Morals of Dervishes",
+      "copyright": "Public domain worldwide (Saadi d. c. 1292; translator James Ross d. 1831 — US & India life+60 expired)",
+      "attributionNote": "Classic Saadi tale warning against judging inner character by outward religious dress."
     }
   },
   {
@@ -474,5 +474,480 @@ const STORIES_SUFI = [
       "copyright": "Public domain worldwide (published 1884; translator George Borrow d. 1881 — US & India life+60 expired)",
       "attributionNote": "Traditional Khoja Nasruddin tale in George Borrow's 1884 translation; verified distinct from existing Nasruddin collection."
     }
+  },
+  {
+    "id": "sufi-oilman-and-bald-parrot",
+    "title": "The Oilman and His Bald Parrot",
+    "author": "Sufi Stories",
+    "content": "An oilman owned a bright green parrot whose cheerful chatter kept customers lingering in his shop and whose watchful eye minded the jars whenever he stepped out. One afternoon, while the bird perched alone above the shelves, a darting cat leapt onto a beam and overturned a heavy jar of sesame oil. Hearing the crash, the oilman hurried back in fury, assumed the parrot had caused the ruin, and struck it such a blow upon the head that all its feathers fell out—leaving it stunned and silent for several days. One morning as the bare-pated bird moped quietly by the window, a bald-headed dervish strolled down the bazaar past the shop. Instantly finding its voice, the parrot leaned forward and called out eagerly: \"Pray, brother—whose oil-jar did you upset?\" Passers-by burst out laughing at the bird's certainty that baldness from age must share the same cause as feathers lost beneath an angry blow—and Rumi adds a gentle warning: do not confuse outward likeness with inner truth, lest we measure two wholly different souls by a single feather.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book I, Story II (orig. p. 10): The Oilman and His Parrot",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-omar-and-roman-envoy",
+    "title": "Caliph 'Omar and the Roman Envoy Under the Palm",
+    "author": "Sufi Stories",
+    "content": "An ambassador from the Emperor of Rome rode into Medina bearing royal dispatches and expected to find the Caliph of Islam enthroned inside gilded walls guarded by soldiers and velvet curtains. Searching the streets in vain for a palace, he asked a townswoman where 'Omar dwelt. \"What business have you with a palace?\" she answered simply. \"He lives inside an invisible pavilion whose doors open only to pure hearts. Look outside the town beneath the date-palms.\" Walking quietly toward the grove, the ambassador found the ruler of vast provinces fast asleep in plain wool upon the warm sand with only his staff for a pillow. Trembling with sudden awe where royal splendour had never moved him, the envoy sat silently until 'Omar woke, welcomed him with kindness, and answered his deepest questions upon how the soul enters body and returns to the Unseen. Long before diplomatic letters were sealed, the envoy learned what no fortress can house: true majesty carries no walls to protect itself.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book I, Story VI (orig. p. 38): 'Omar and the Ambassador",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-old-harper-in-graveyard",
+    "title": "The Old Harper Who Played for God",
+    "author": "Sufi Stories",
+    "content": "In the days of Caliph 'Omar lived a musician whose harp had once enchanted every feast in Medina. With passing years, however, his fingers stiffened and his voice cracked until no host invited him anymore. Penniless and forsaken at last, the old harper carried his instrument to the quiet graveyard of Yathrib. Sitting among silent stones at dusk, he wept and played with all his failing strength: \"Until today I sang for gold and human applause; tonight, Lord, I am Thy minstrel—and I look for my wages only from Thee.\" Exhausted, he laid his head upon his harp and fell asleep. That very night a quiet call woke Caliph 'Omar: \"Rise, carry seven hundred gold pieces from the treasury to the burial-ground, and soothe an aged servant of Mine sleeping there.\" Finding the trembling musician among the tombs, 'Omar delivered the gold and promised further care whenever want returned. Humbled to tears, the old man shattered his harp strings against the earth, ashamed that music had once kept him from remembrance—until 'Omar gently stayed his hand, teaching that even remorse must yield when Mercy turns past sorrow into peace.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book I, Story VIII (orig. p. 50): The Harper",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-ali-sheathes-his-sword",
+    "title": "'Ali's Forbearance in the Heat of Battle",
+    "author": "Sufi Stories",
+    "content": "Locked in single combat on a battlefield, 'Ali—known across the land as the Lion of God—overpowered an opposing champion and raised his blade. Sensing defeat, the fallen warrior spat squarely into 'Ali's face. To the astonishment of both armies, 'Ali lowered his sword at once, stepped back, and sheathed it. Staggered by this sudden mercy, his enemy scrambled up and cried out: \"Why did you stay your hand when my life lay at your feet? In battle no insult stays a warrior's stroke!\" 'Ali answered calmly: \"I lift the sword solely for justice, never for wounded pride. When you spat in my face, anger surged in my heart—had I struck you then, half the blow would have been mine and not God's. A man who draws a blade for himself ceases to be a servant of truth.\" Deeply moved by a mastery stronger than steel, the champion laid down his own arms—discovering that conquering rage wins battles no sword can end.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book I, Story XVI (orig. p. 92): 'Ali's Forbearance",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-gardener-and-three-friends",
+    "title": "The Gardener and the Three Disunited Friends",
+    "author": "Sufi Stories",
+    "content": "A walled orchard once received three companions—a scholar, a jurist, and a nobleman's heir—who strolled beneath its fruit trees together, plucking ripe figs and pomegranates as if the garden were their own. Seeing three vigorous guests stand shoulder to shoulder, the wary gardener knew open force would fail. Instead, he approached them with soft smiles, praised the nobleman to the skies while whispering politely that scholars and jurists belonged in a lesser class, and drew the flattered youth gently aside on a side path until he stood alone. Then, picking up a sturdy stick, the gardener quickly drove him out the gate, muttering: \"Wait—how does a fine gentleman stoop to walk with beggars?\" Returning to the remaining two with equally honeyed praise, he pitted the jurist's learning against the scholar's wit until they separated in suspicion—and chased them both out one by one. Bruised and wiser beyond the wall, the third companion sighed aloud: \"Fools that we were! Only when we parted did each of us fall into a stranger's hands.\"",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book II, Story IX (orig. p. 148): The Gardener and the Three Friends",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-bayazid-and-hidden-saint",
+    "title": "Bayazid Bastami and the Living Ka'ba",
+    "author": "Sufi Stories",
+    "content": "Setting out on pilgrimage from Khorasan toward Mecca, the famous mystic Bayazid of Bastam visited every wise seeker along the caravan road until, beside an open stretch of desert, he met an aged dervish whose quiet gaze shone like clear water. \"Where are you travelling with such earnest haste, Bayazid?\" asked the sage. \"At dawn I press onward to circumambulate the sacred Ka'ba,\" Bayazid replied. \"And what provision carry you?\" \"Two hundred silver dirhams tied neatly into the corner of my cloak.\" Gently the old sage smiled: \"Walk seven times around a humble heart that seeks nothing for itself, empty those silver coins into the hand of the needy along your road, and know your pilgrimage has already reached its goal! God built the stone sanctuary in Mecca as a sign—yet He has never dwelled in stone as closely as in the awakened, loving heart of a faithful human being. Open your eyes to the light resting beside you on the road.\" Humbled and enlightened, Bayazid treasured those words as golden earrings to the end of his days.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book II, Story X (orig. p. 149): Bayazid and the Saint",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-muawiya-awakened-by-iblis",
+    "title": "Mu'awiya, Iblis, and the Worth of a Contrite Sigh",
+    "author": "Sufi Stories",
+    "content": "At dawn inside the Caliph's quiet palace in Damascus, a strange hand shook Mu'awiya softly by the shoulder until he started awake and saw Iblis himself standing by his bed. \"Rise—the hour of morning prayer is slipping past!\" urged the intruder. Guarded and astonished, Mu'awiya challenged him: \"How could the enemy of mankind wake a ruler to pray? You must be hiding a trap beneath fair words!\" Iblis argued smoothly like a fallen scholar—blaming human weakness rather than himself—until Mu'awiya pressed him for the plain truth. At last the tempter sighed reluctantly and confessed: \"If you had overslept this dawn and missed prayer, your heart would have broken with such genuine sorrow and longing that a single tearful sigh of yours would have equalled two hundred routine prayers!\" Elsewhere Rumi tells of a traveller arriving late at a mosque who offered one broken-hearted sigh in exchange for another man's finished ritual—and heard in sleep that humility of heart buys what mere habit cannot earn.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book II, Story XI (orig. p. 158): Mo'avia and Iblis",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-four-men-spoiled-prayers",
+    "title": "Four Worshipers Who Judged One Another",
+    "author": "Sufi Stories",
+    "content": "Four devout travellers entered a quiet mosque at dusk, stood shoulder to shoulder in the prayer line, and began their devotions with solemn concentration. Just as they bowed in silence, the muezzin walked across the courtyard. Unable to contain himself, the first worshiper leaned aside and whispered loudly: \"Friend, have you called the evening adhan yet, or has the hour passed?\" Immediately the second worshiper nudged him in righteous indignation: \"Ah, simpleton! By speaking worldly words mid-prayer, you have spoiled your whole worship!\" Hearing that rebuke, the third companion scowled and muttered back: \"And why must you scold him mid-prayer instead of minding your own devotion?\" At that, the fourth man closed his eyes in smug relief and exclaimed aloud: \"Praise be to God that I alone kept silent and never fell into the pit like those three fools beside me!\" One by one, every man's vigilance broke—all because each watched his neighbour's silence while forgetting his own.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book II, Story XII (orig. p. 167): The Four Hindustanis Who Censured One Another",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-arab-carrier-and-scholar",
+    "title": "The Sand Sack, the Scholar, and Ibrahim's Needle",
+    "author": "Sufi Stories",
+    "content": "An Arab caravan driver loaded his camel with two bulky saddlebags—one packed tight with wheat, the other filled entirely with sand to balance the weight. A passing theologian asked why the camel carried sand. Learning the reason, the scholar pointed out smoothly: \"Divide the wheat equally between both bags, and your beast will walk with half the burden!\" Struck by such effortless logic, the driver insisted the learned traveller climb aboard, presuming such cleverness must command palaces and wealth. Yet when the scholar admitted his learning brought only headaches and empty pockets with scarcely a crust for supper, the Arab promptly bade him climb down: \"Go your way, friend—cleverness that cannot feed its owner brings poor luck to a caravan!\" In contrast, Rumi tells how Ibrahim ibn Adham, once king of Balkh, sat on the seashore mending his patched cloak. Seeing an old nobleman stare in pity, Ibrahim tossed his iron needle into the waves and called it back—until a thousand fish surfaced, each holding a golden needle in its mouth, proving whose wisdom outweighs earthly weight.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book II, Story XIV (orig. p. 171): The Arab Carrier and the Scholar",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-villager-and-city-guest",
+    "title": "The Villager Who Closed His Door in the Rain",
+    "author": "Sufi Stories",
+    "content": "A countryman visiting the city once stayed for weeks at a kind townsman's table, showered with warm bread, fruit, and gracious company. Parting with tearful blessings, the villager pressed his host to visit his farm someday: \"Bring your whole household—my house is yours!\" Remembering the proverb that caution begins in testing fair promises, the townsman waited years before finally setting out across rough roads through autumn storms with his family. Arriving drenched at the villager's door after nightfall, he knocked joyfully—only for the farmer to peer out and shut the wooden latch, pretending he had never set eyes on such strangers! Exhausted after five cold nights shivering under the eaves, the townsman begged shelter on any terms. Reluctantly the villager handed him a bow to guard his melon garden against night wolves. Peering through blinding rain and dark, the cold townsman shot what he mistook for a lurking wolf—only to hit the farmer's pet donkey. Storming out furiously, the villager roared that only a fool could mistake an ass for a wolf on the darkest night! Calmly the townsman answered: \"Then how did you fail to recognize a friend of ten years' standing at noon outside your door?\"",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book III, Story II (orig. p. 193): The Villager Who Invited the Townsman",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-elephant-in-dark-room",
+    "title": "The Elephant in a Darkened House",
+    "author": "Sufi Stories",
+    "content": "Travellers from India once brought a great elephant to a town where none of the inhabitants had ever seen such a creature, and stabled it inside a pitch-dark hall while preparations were made for daylight. Impatient to know what marvel had arrived, crowds pressed eagerly inside the dark doorway and reached out their hands through the blackness to feel the beast. One visitor, grasping its sinuous trunk, stepped back declaring the creature was shaped unmistakably like a thick water-pipe. Another ran both palms across a wide, flapping ear and swore it was nothing more than a huge woven fan. A third embraced a sturdy column-like leg and insisted the animal resembled an enormous temple pillar; while a fourth climbed carefully across the broad ridge of its back and assured the crowd it was built just like a royal throne. Listening outside, everyone defended his own fragment with heated certainty—not one imagining the living whole before them. \"The eye of outward sense,\" Rumi reflects, \"is only like the palm of a single hand; bring the lamp of understanding inside, and quarrels of the dark vanish before one sight.\"",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book III, Story V (orig. p. 217): The Elephant in a Dark Room",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-dervish-who-forgot-inshallah",
+    "title": "The Dervish and the Windless Mountain Days",
+    "author": "Sufi Stories",
+    "content": "Wishing to dwell undisturbed in solitary prayer, a pious dervish climbed into a wooded mountain valley rich in wild orchards and swore a firm vow: he would never stretch his hand to pick a living bough, but subsist humbly upon whatever ripened fruit the mountain wind shook down onto the grass. Month after month strong breezes kept his table supplied, and his heart grew quiet in gratitude. Yet in making his solemn pledge, he had forgotten to whisper those three humble words: \"If God will.\" A season of dead calm settled over the peaks. For five whole days no leaf stirred and not a single pear or fig dropped to the earth. Half-fainting from hunger on the fifth evening, the dervish reached upward and plucked fruit from a low branch. Soon afterwards, mounted guards scouring the hills for a band of orchard thieves swept him up with the gang and severed his hand before discovering his innocence. When the commander apologized in horror, the dervish smiled serenely: \"Blame neither yourself nor your men—it was not you who struck that hand, but my own pride that vowed without remembering whose Breath moves every wind.\"",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book III, Story IX (orig. p. 225): The Darvesh Who Broke His Vow",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-bahlol-and-content-dervish",
+    "title": "Bahlol and the Dervish Whom the Stars Obeyed",
+    "author": "Sufi Stories",
+    "content": "Walking outside Baghdad in simple ragged wool, the sharp-tongued sage Bahlol met a serene old dervish resting contentedly under an archway and greeted him lightly: \"Tell me, brother—how fares the world with you today?\" With a calm twinkle in his eye, the dervish replied: \"I fare like an emperor whom the winds, the seasons, life, death, and the very stars of heaven obey—everything unfolds exactly as I wish!\" Suspecting bold exaggeration, Bahlol leaned closer and challenged him to prove such a claim. Gently the dervish smiled: \"No secret at all, brother. Surely you know that not one dry leaf detaches from a twig nor one crust passes a human throat save by the Eternal Decree of God? Well then—because I long ago aligned my heart so wholly with His will that whatever He sends becomes my own dearest choice, every winter storm, every loaf, and every empty plate arrives by my own consent. How can a man whose wish matches Destiny ever lack anything?\"",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book III, Story XI (orig. p. 232): Bahlol and the Darvesh",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-prophet-and-ungainly-guest",
+    "title": "The Prophet Who Washed His Guest's Mat",
+    "author": "Sufi Stories",
+    "content": "When a ragged band of destitute strangers knocked at dusk seeking supper and shelter, the Prophet bade his companions open their homes and each receive a guest—yet one towering, coarse-mannered traveller stood left aside whom nobody cared to invite. Calling him warmly under his own modest roof, the Prophet set before him bowls of fresh milk drawn from his seven household goats, leaving the guest alone in an inner chamber when supper ended. Unaccustomed to generous fare after long hunger, the huge stranger drank every drop, fell violently ill in the night behind a bolted door, and slipped away at daybreak overwhelmed with mortification before anyone could wake. Discovering the ruined bedding in the morning, attendants rushed to clear it away—yet the Prophet gently forbade them and began washing the soiled linen with his own hands. Minutes later the ashamed stranger crept back to retrieve a dropped keepsake and froze in tears at the doorway. Seeing true compassion where he expected fury, his arrogance melted instantly; invited to stay for evening supper once more, he drank half a bowl and rose completely satisfied—healed not by fasting alone, but by mercy.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book V, Story I (orig. p. 393): The Prophet and His Infidel Guest",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-fowler-and-orphans-wheat",
+    "title": "The Fowler Draped in Leaves and the Orphan's Wheat",
+    "author": "Sufi Stories",
+    "content": "A cunning bird-catcher wove green boughs and meadow grass around his cloak until he looked like a mossy bush, scattered plump golden grains beneath a hidden spring-net, and crouched motionless. Presently an intelligent wild bird fluttered down beside the grass, suspicious yet curious, and began questioning the strange bush. \"Why sit wrapped in leaves alone like this?\" asked the bird. \"I am an austere hermit,\" whispered the hunter sweetly, \"who retired from bustling towns to purify my soul.\" \"And whose rich wheat lies scattered beneath those twigs?\" pressed the bird. \"Ah,\" murmured the fowler with a pious sigh, \"an orphan entrusted this grain to my safe-keeping because all the district honours my honesty.\" Forgetful of caution at the taste of hunger, the bird begged permission to peck just a few crumbs, accepted the fowler's reluctant nod—and heard the iron trap snap shut around its wings! Crying out against treachery, the captive heard the hunter's sharp retort: \"Do not blame fate or my disguise—blame the greed that tempted you to eat food belonging to an orphan!\"",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book VI, Story II (orig. p. 502): The Fowler and the Bird",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-faqir-bow-and-hidden-treasure",
+    "title": "The Faqir Who Shot Arrows Too Far for Treasure",
+    "author": "Sufi Stories",
+    "content": "A destitute scholar prayed night and day for relief without degrading himself before proud patrons until a quiet voice instructed him in sleep: go to a certain scribe's house and take an old parchment folded on his desk. The paper revealed exact directions to a buried chest of gold: \"Stand beside the martyr's domed tomb beyond the gate, turn your back to the wall, draw an arrow in your bow, and dig wherever it falls.\" Before the poor man could borrow a bow, rumour of the parchment reached the king, who swiftly confiscated the map, assembled royal archers along the dome, and ordered champions to pull their mightiest bows to the cheek. For weeks soldiers dug deep trenches hundreds of paces out across the plain without unearthing a single coin until the exhausted monarch tossed the parchment back to its owner in disgust. Alone beneath the dome, the faqir prayed for guidance—and heard a whisper: \"You were told only to set an arrow on the string, never to pull with frantic force!\" Drawing lightly with a relaxed hand, he let the shaft drop gently right at his own feet—where the buried treasure lay nearer than his own neck-vein.",
+    "source": {
+      "tradition": "Sufi (Mevlevi Persian Tradition)",
+      "book": "Masnavi i Ma'navi (Abridged & Translated)",
+      "authorOrCompiler": "Jalal al-Din Rumi (1207–1273)",
+      "translator": "E. H. Whinfield (1836–1922)",
+      "publication": "Kegan Paul, Trench, Trübner & Co., London, 2nd ed., 1898",
+      "library": "Internet Archive (Columbia University Libraries)",
+      "url": "https://archive.org/details/masnaviimanavisp00jala_0",
+      "storyRef": "Book VI, Story VI (orig. p. 533): The Faqir and the Hidden Treasure",
+      "copyright": "Public domain worldwide (Rumi d. 1273; translator E. H. Whinfield d. 1922 — published 1898; US & India life+60 expired)",
+      "attributionNote": "From Rumi's Masnavi; based on the prose rendering by E. H. Whinfield (1898)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-saadi-sons-of-adam",
+    "title": "Saadi at Damascus: Limbs of One Body",
+    "author": "Sufi Stories",
+    "content": "One year in Damascus, while I sat absorbed in silent prayer beside the tomb of the prophet Yahya, a powerful desert ruler notorious for squeezing his subjects walked into the shrine seeking intercession. Humbly kneeling upon the stone carpet where beggar and prince stand equal, he turned to me and whispered: \"Dervish, unite your prayers with mine, for a ruthless rival threatens my border and fills my nights with dread!\" Looking steadily at the prince, I answered: \"Have mercy first upon the weak beneath your own hand, and you will have less to fear from the strong beyond your walls! Whoever stamps harshly upon the fallen—how can he expect a steady hand when his own foot slips? \"The sons and daughters of Adam are limbs of one single body, created from one original essence. When fate afflicts one limb with pain, the other limbs cannot remain at ease. O you who sit indifferent while neighbours weep—you scarcely deserve to bear the name of human!\"",
+    "source": {
+      "tradition": "Sufi (Classical Persian Literature)",
+      "book": "The Gulistan, or Rose Garden",
+      "authorOrCompiler": "Saadi of Shiraz (c. 1210–1291/1292)",
+      "translator": "James Ross (1759–1831)",
+      "publication": "London, 1823 (Project Gutenberg eBook #13060)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/13060",
+      "storyRef": "Chapter I, Tale X: Saadi at Damascus",
+      "copyright": "Public domain worldwide (Saadi d. c. 1292; translator James Ross d. 1831 — US & India life+60 expired)",
+      "attributionNote": "From Saadi's Gulistan (On the Customs of Kings), trans. James Ross (1823)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-feigned-ascetic-and-son",
+    "title": "The Feigned Ascetic and His Shrewd Son",
+    "author": "Sufi Stories",
+    "content": "A famously pious scholar once received an invitation to dine at the king's banquet table. Anxious that the court should admire his saintly self-denial, he pushed away rich platters after nibbling scarcely two mouthfuls—and when the household stood for evening prayers, he remained bowed far longer than was ever his custom at home, until courtiers whispered in reverence at his holiness. No sooner had he hurried back under his own roof than he called loudly for the supper cloth to be spread so he could eat a hearty meal. Sitting beside the hearth, his sharp-eyed young son watched in silence and asked politely: \"Father, did they serve nothing worthy of your appetite at the king's table tonight?\" \"Nothing to satisfy a hungry man,\" admitted the scholar hastily. \"In the king's sight I barely touched a morsel.\" The boy smiled innocently and folded his hands: \"Then perhaps you had better say your evening prayers again too, father—so nothing tonight goes unfinished for lack of purpose!\" Displaying virtues in an open palm while hiding flaws beneath the sleeve buys cold currency on any true reckoning.",
+    "source": {
+      "tradition": "Sufi (Classical Persian Literature)",
+      "book": "The Gulistan, or Rose Garden",
+      "authorOrCompiler": "Saadi of Shiraz (c. 1210–1291/1292)",
+      "translator": "James Ross (1759–1831)",
+      "publication": "London, 1823 (Project Gutenberg eBook #13060)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/13060",
+      "storyRef": "Chapter II, Tale VI: The Hypocritical Devotee at Court",
+      "copyright": "Public domain worldwide (Saadi d. c. 1292; translator James Ross d. 1831 — US & India life+60 expired)",
+      "attributionNote": "From Saadi's Gulistan (On the Morals of Dervishes), trans. James Ross (1823)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-restless-merchant-of-keish",
+    "title": "The Restless Merchant on the Island of Keish",
+    "author": "Sufi Stories",
+    "content": "One night upon the island of Keish in the Persian Gulf, a wealthy merchant who counted a hundred and fifty pack-camels and forty attendants invited me to stay as his guest. Yet instead of sleeping, he paced until dawn rehearsing mortgages in Hindustan, warehouses in Turkestan, and deeds across half a dozen ports. \"O Saadi,\" he sighed at last, \"I have just one final voyage left to complete; once finished, I shall lay commerce aside and spend my remaining years in peace.\" Curious, I asked what single journey remained. Eagerly his eyes lit up: \"First I shall carry Persian sulphur to China, where it fetches triple price; load Chinese porcelain for Greece; trade Greek brocades for Indian steel; carry Indian steel to Aleppo for fine glass; sail Aleppo glass to Yemen for striped cloaks—and then return home at last to rest in my garden!\" When he finished, nearly breathless, and asked what wisdom I had seen on my travels, I replied softly: \"In the desert of Ghor, I heard a chief merchant murmur as he fell exhausted from his camel: Nothing will ever fill the greedy eye—except simple contentment, or the dust of the grave.\"",
+    "source": {
+      "tradition": "Sufi (Classical Persian Literature)",
+      "book": "The Gulistan, or Rose Garden",
+      "authorOrCompiler": "Saadi of Shiraz (c. 1210–1291/1292)",
+      "translator": "James Ross (1759–1831)",
+      "publication": "London, 1823 (Project Gutenberg eBook #13060)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/13060",
+      "storyRef": "Chapter III, Tale XXII: The Merchant of Keish",
+      "copyright": "Public domain worldwide (Saadi d. c. 1292; translator James Ross d. 1831 — US & India life+60 expired)",
+      "attributionNote": "From Saadi's Gulistan (On the Excellence of Contentment), trans. James Ross (1823)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-persian-physician-medina",
+    "title": "The Persian Physician Sent to Medina",
+    "author": "Sufi Stories",
+    "content": "Desiring goodwill, a Persian sovereign dispatched his finest court physician across the desert to serve the community of Medina. Months stretched into years, yet the doctor sat idle in his tent: scarcely a patient knocked at his door seeking powders, syrups, or bleedings. Hurt in his professional pride at last, the physician presented himself before the Prophet and asked why nobody had tested his medical skill. With a warm smile, the Prophet explained gently: \"It is a simple rule among my companions never to sit down to eat until genuine hunger summons them—and always to rise from the dish while a touch of appetite still remains.\" Recognizing wisdom greater than any apothecary chest, the physician bowed low, kissed the earth in respect, and rode home content—reflecting that restraint at the table cures most ills before medicine can ever touch them.",
+    "source": {
+      "tradition": "Sufi (Classical Persian Literature)",
+      "book": "The Gulistan, or Rose Garden",
+      "authorOrCompiler": "Saadi of Shiraz (c. 1210–1291/1292)",
+      "translator": "James Ross (1759–1831)",
+      "publication": "London, 1823 (Project Gutenberg eBook #13060)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/13060",
+      "storyRef": "Chapter III, Tale IV: The Persian Physician at Medina",
+      "copyright": "Public domain worldwide (Saadi d. c. 1292; translator James Ross d. 1831 — US & India life+60 expired)",
+      "attributionNote": "From Saadi's Gulistan (On the Excellence of Contentment), trans. James Ross (1823)."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "sufi-miser-livestock-and-scripture",
+    "title": "The Miser's Sacrifice and the Ready Scripture",
+    "author": "Sufi Stories",
+    "content": "A wealthy miser lay tormented beside the bed of his only son, who had fallen dangerously ill. Concerned neighbours urged him kindly: \"At an hour like this, either read the whole sacred Scripture straight through with a humble heart, or slaughter a sheep from your flocks as a charitable thank-offering to feed the poor so Heaven may restore your boy.\" The miser fell silent for a long moment, weighing both choices behind knitted brows, and at last answered solemnly: \"I will recite the Scripture! Here it lies right beside my hand—whereas my herds are grazing miles away across the pasture.\" Overhearing his thrifty devotion, a quiet holy man shook his head and sighed: \"Notice how lightly his tongue races over holy verses while his purse clings like an ass sunk in mud! Prayer that refuses to loosen a clenched hand buys comfort cheaply—yet never touches the sickness of the heart.\"",
+    "source": {
+      "tradition": "Sufi (Classical Persian Literature)",
+      "book": "The Gulistan, or Rose Garden",
+      "authorOrCompiler": "Saadi of Shiraz (c. 1210–1291/1292)",
+      "translator": "James Ross (1759–1831)",
+      "publication": "London, 1823 (Project Gutenberg eBook #13060)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/13060",
+      "storyRef": "Chapter VI, Tale VII: The Rich Miser and His Sick Son",
+      "copyright": "Public domain worldwide (Saadi d. c. 1292; translator James Ross d. 1831 — US & India life+60 expired)",
+      "attributionNote": "From Saadi's Gulistan (On Weakness and Old Age), trans. James Ross (1823)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-rabia-of-basra-free-at-dawn",
+    "title": "Rabia of Basra and the Breaking of Chains",
+    "author": "Sufi Stories",
+    "content": "Sold into slavery during a famine in Basra, young Rabia al-Adawiyya spent her days hauling heavy water and serving a harsh household. One dusk, hurrying to avoid a stranger's rude stare, she slipped on the cobblestones and broke her wrist. Pressing her forehead to the dust, she whispered: \"O Lord, I am an orphan, a captive, and my wrist is broken—yet none of these grieve me beside one fear: whether Thou art pleased with me.\" A quiet peace filled her chest. That very night her master woke and heard Rabia whispering from the rafters of the courtyard: \"My Lord, had I liberty, every instant would be spent in Thy service—yet Thou hast placed me beneath another's roof.\" Awed by a devotion no chain could touch, he waited only until daybreak to enter the courtyard and set her completely free. Years later, fasting through seven nights in solitude when a cat upset her single bowl of broth and a breeze snuffed out her lamp as she reached for water, Rabia sighed once in the dark—and heard within her heart: \"If you wish, I will give you the wealth of all worlds; yet love of Me and love of earthly comfort cannot share one heart.\" From that night Rabia wanted nothing more except Love for Love's own sake.",
+    "source": {
+      "tradition": "Sufi (Early Islamic Mystics / Attar & Qushayri Tradition)",
+      "book": "Mystics and Saints of Islam",
+      "authorOrCompiler": "Adapted from Fariduddin Attar, Al-Qushayri, and Aflaki by Claud Field",
+      "translator": "Claud Field (1863–1941)",
+      "publication": "Francis Griffiths, London, 1910",
+      "library": "Internet Archive (University of Michigan Libraries)",
+      "url": "https://archive.org/details/afx0932.0001.001.umich.edu",
+      "storyRef": "Chapter III: Rabia, the Woman Sufi (pp. 28–32)",
+      "copyright": "Public domain worldwide (author/translator Claud Field d. 1941 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Adapted from Fariduddin Attar and Al-Qushayri via Claud Field's Mystics and Saints of Islam (1910)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-zun-nun-blind-nestling",
+    "title": "Zu'n Nun and the Blind Nestling in the Desert",
+    "author": "Sufi Stories",
+    "content": "Asked in his old age what first turned him away from worldly ambition toward the inward path, Zu'n Nun of Egypt told of a lonely journey across the desert outside Cairo when he fell asleep beneath a solitary thorn tree. Awaking in the quiet stillness, he watched in astonishment as a blind, featherless little nestling tumbled helplessly from its branch onto the hot sand. Before he could lift a finger, the dry desert earth parted softly beside the chick, revealing two delicate trays—one bright as gold heaped with sesame seed, the other silver filled with cool sweet water. The blind bird ate, drank, and hopped safely back under shade as the sand smoothed over once more. Watching that quiet miracle, Zu'n Nun whispered: \"He who spreads trays beneath the desert for a blind bird will surely not forget a trusting human heart.\" Decades later, dragged in chains past jeering soldiers by a hostile governor, his face stayed calm: \"All this is nothing, so long as the heart remains unbroken with Thee.\"",
+    "source": {
+      "tradition": "Sufi (Early Islamic Mystics / Attar & Qushayri Tradition)",
+      "book": "Mystics and Saints of Islam",
+      "authorOrCompiler": "Adapted from Fariduddin Attar, Al-Qushayri, and Aflaki by Claud Field",
+      "translator": "Claud Field (1863–1941)",
+      "publication": "Francis Griffiths, London, 1910",
+      "library": "Internet Archive (University of Michigan Libraries)",
+      "url": "https://archive.org/details/afx0932.0001.001.umich.edu",
+      "storyRef": "Chapter VII: Zu'n Nun of Egypt (pp. 60–61)",
+      "copyright": "Public domain worldwide (author/translator Claud Field d. 1941 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Recorded in Ibn Khallikan & Attar; translated by Claud Field in Mystics and Saints of Islam (1910)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-habib-ajami-ten-days-wages",
+    "title": "Habib Ajami and the Ten Days' Wages",
+    "author": "Sufi Stories",
+    "content": "Before his awakening, Habib Ajami was a sharp moneylender in Basra who even charged his debtors extra silver for the time spent knocking at their doors. One evening, seizing a poor family's last mutton neck and turning away a hungry dervish empty-handed, he watched his wife lift the cooking-pot lid in horror to see every morsel turned dark as blood. Shaken to the core, Habib tore up every bond, gave away his accumulated silver, and built a quiet hut beside the Euphrates where he spent whole days in prayer and discipleship under Hasan Basri. Weeks later his wife asked calmly how they should buy bread or winter cloaks. \"I have begun working for a most generous Employer,\" smiled Habib, \"who promised my wages in ten days.\" On the tenth day—just as Habib sat anxious over how to face his household—four silent messengers delivered flour, meat, honey, and oil to his door, followed by a fifth bearing a purse of gold with one quiet message: \"Your husband's Master bids him stay at his work, and He will never stint his wages.\"",
+    "source": {
+      "tradition": "Sufi (Early Islamic Mystics / Attar & Qushayri Tradition)",
+      "book": "Mystics and Saints of Islam",
+      "authorOrCompiler": "Adapted from Fariduddin Attar, Al-Qushayri, and Aflaki by Claud Field",
+      "translator": "Claud Field (1863–1941)",
+      "publication": "Francis Griffiths, London, 1910",
+      "library": "Internet Archive (University of Michigan Libraries)",
+      "url": "https://archive.org/details/afx0932.0001.001.umich.edu",
+      "storyRef": "Chapter IX: Habib Ajami (pp. 79–82)",
+      "copyright": "Public domain worldwide (author/translator Claud Field d. 1941 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Traditional Sufi biography rendered by Claud Field in Mystics and Saints of Islam (1910)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "sufi-shams-tabriz-meets-rumi",
+    "title": "Shams of Tabriz Meets Jalaluddin Rumi",
+    "author": "Sufi Stories",
+    "content": "Already celebrated across Konya as a master of law and scripture, Jalaluddin Rumi rode home one afternoon on his mule surrounded by eager scholars and heavy stacks of books when a ragged wandering dervish stepped abruptly onto the dusty street and caught his bridle. It was Shams of Tabriz, who had travelled far across Anatolia seeking one heart awake enough to bear a wildfire. \"Tell me, learned master,\" demanded Shams straight to Rumi's face, \"what is the true aim of all the doctrines you teach and every ritual you perform?\" Drawing himself upright, Rumi answered gravely: \"Our teaching aims to regulate conduct according to tradition and sacred law.\" \"All that,\" replied Shams quietly, \"is only skimming the surface.\" Startled, Rumi asked what lay beneath the surface. Steadily Shams answered: \"True knowledge is union between the knower and the Known—only when knowledge frees you from yourself is it worth more than ignorance.\" Pierced like lightning by those words, Rumi dismounted, laid aside scholarly pride forever, and spent years in silent converse until sorrow at Shams's final parting awakened in him the music of the whirling dance and twenty thousand immortal verses.",
+    "source": {
+      "tradition": "Sufi (Early Islamic Mystics / Attar & Qushayri Tradition)",
+      "book": "Mystics and Saints of Islam",
+      "authorOrCompiler": "Adapted from Fariduddin Attar, Al-Qushayri, and Aflaki by Claud Field",
+      "translator": "Claud Field (1863–1941)",
+      "publication": "Francis Griffiths, London, 1910",
+      "library": "Internet Archive (University of Michigan Libraries)",
+      "url": "https://archive.org/details/afx0932.0001.001.umich.edu",
+      "storyRef": "Chapter XIV: Jalaluddin Rumi (pp. 149–150)",
+      "copyright": "Public domain worldwide (author/translator Claud Field d. 1941 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Traditional Mevlevi account (Aflaki / Hakim Sanai verse); rendered by Claud Field (1910)."
+    },
+    "category": "mid"
   }
 ];

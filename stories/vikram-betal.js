@@ -473,5 +473,480 @@ const STORIES_VIKRAM_BETAL = [
       "copyright": "Public Domain (US, India, and worldwide; Kincaid d. 1954, Ryder d. 1938)",
       "attributionNote": "Concise retelling of the cycle conclusion based on Kincaid (1921) and Ryder (1917)."
     }
+  },
+  {
+    "id": "vikram-bhartrihari-fruit-immortality",
+    "title": "King Bhartrihari and the Fruit of Immortality",
+    "author": "Vikram and Betal",
+    "content": "Before turning to the cremation grounds of the Betal, the chroniclers of Dharanagar tell why King Vikrama's elder brother, Bhartrihari, abandoned a kingdom. While Vikrama had wandered through distant lands in the garb of a simple devotee, a poor Brahman of the city practised stern austerities until a deity appeared and placed in his hand the Fruit of Immortality. Returning home, the Brahman told his wife that whoever ate it would never grow old or die. Instead of rejoicing, she wept bitterly. \"Must we then go on begging alms forever?\" she cried. \"Death is kinder than endless want! Carry this fruit to King Bhartrihari instead, and accept gold that will bless us both.\" Persuaded by her good sense, the Brahman presented the marvel at court and departed richly rewarded. King Bhartrihari looked tenderly on the gift and carried it straight to the queen he loved most, bidding her eat it so her youth and beauty might never fade. No sooner had the king returned to his hall than the queen secretly gave the fruit to a city captain whom she favoured; that officer carried it in turn to his mistress, a dancer; and the dancer, judging such a treasure fit only for a sovereign, presented herself before the throne and laid the very same fruit at Bhartrihari's feet. Recognizing it at a glance, the king grew pale. When he questioned his queen in private, she faltered, \"I ate it,\" until he drew the unbroken fruit from his robe. Without speaking another word, Bhartrihari washed the fruit, stepped down from his throne, laid aside his crown, and walked unattended into the forest to seek what never betrays the heart—leaving the realm vacant until Vikrama returned.",
+    "source": {
+      "tradition": "Indian Vetala Panchavimsati (Baital Pachisi) Tradition",
+      "book": "The Baital Pachchisi; or, Twenty-Five Tales of a Sprite",
+      "authorOrCompiler": "Mazhar Ali Khan Vila & Shri Lallu Lal (Hindustani, 1805; text ed. Duncan Forbes)",
+      "translator": "John T. Platts (1830–1904)",
+      "publication": "Wm. H. Allen & Co., London, 1871",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/baitlpachchisor01forbgoog",
+      "storyRef": "Introductory Tale, Part I (pp. 1–4): King Bhartrihari and the Fruit of Immortality",
+      "copyright": "Public Domain (US, India, and worldwide; John T. Platts d. 1904; original 1805)",
+      "attributionNote": "Concise retelling from John T. Platts's 1871 translation of the Baital Pachchisi introductory frame."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-sentinel-demon-three-births",
+    "title": "The Sentinel Demon and the Three Born Under One Star",
+    "author": "Vikram and Betal",
+    "content": "When word spread across India that King Bhartrihari had vanished into the forest, King Vikramaditya returned in secret at midnight to reclaim his empty capital. As he stepped through the gates of Dharanagar, a towering demon sentinel barred the path. \"Who dares enter here by night?\" he thundered. \"First fight with me before you cross this threshold!\" Vikrama tightened his girdle and closed with the spirit. After a fierce struggle the king threw the demon flat and pressed a knee upon his chest. Laughing at last, the guardian dropped his hostility and offered a warning more precious than treasure: \"Wait before you kill me, King, and hear why I have watched this gate. You, an oilman's son, and a potter's son were all three born at the same instant under a single conjunction of stars. You won a throne; the oilman's son mastered the realm below; and the potter's son practised fierce penance until he slew the oilman's son and hung his spirit inside a corpse upon a siris tree. Even now that disguised ascetic is coming to your court—just as another ascetic once nearly undid King Chandrabhan by patience and hidden ambition. He means to make you his third sacrifice!\" Vikrama released the demon, entered his palace before dawn, and ruled with watchful serenity—remembering that the gravest dangers rarely carry weapons when they bow.",
+    "source": {
+      "tradition": "Indian Vetala Panchavimsati (Baital Pachisi) Tradition",
+      "book": "The Baital Pachchisi; or, Twenty-Five Tales of a Sprite",
+      "authorOrCompiler": "Mazhar Ali Khan Vila & Shri Lallu Lal (Hindustani, 1805; text ed. Duncan Forbes)",
+      "translator": "John T. Platts (1830–1904)",
+      "publication": "Wm. H. Allen & Co., London, 1871",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/baitlpachchisor01forbgoog",
+      "storyRef": "Introductory Tale, Part II (pp. 4–8): The Sentinel Demon of Dharanagar",
+      "copyright": "Public Domain (US, India, and worldwide; John T. Platts d. 1904; original 1805)",
+      "attributionNote": "Concise retelling from John T. Platts's 1871 translation of the Baital Pachchisi introductory frame."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-shantshil-rubies-and-vow",
+    "title": "Shantshil's Rubies and the Unbroken Royal Promise",
+    "author": "Vikram and Betal",
+    "content": "Not long after Vikrama's return to Dharanagar, an ascetic named Shantshil entered the open court holding a single wild fruit, laid it without a word in the king's palm, spread his mat for a moment, and walked away. Remembering the sentinel demon's warning, Vikrama handed the fruit straight to his steward rather than tasting it. Day after day the ascetic came back with the same silent offering, and each day the fruit went into the royal storeroom. One morning when Vikrama visited the stables, Shantshil appeared with his daily fruit. Tossing it idly, the king accidentally let it drop. A tame monkey sprang down, cracked open the rind, and sent a priceless ruby rolling across the stone floor. Startled, Vikrama sent the steward to open every fruit stored from earlier weeks—and out of each tumbled a flawless crimson gem worth the revenue of a province. Humbled by such generosity, Vikrama led the ascetic inside, begged him to ask any boon, and heard Shantshil whisper that one solitary vigil beside him in a burning ground by the Godavari would complete a sacred rite. True to the law that nothing three pairs of ears have heard remains secret, and that a king's word outlives fear itself, Vikrama buckled on his sword on the appointed dark night—stepping willingly toward the siris tree where the Betal waited.",
+    "source": {
+      "tradition": "Indian Vetala Panchavimsati (Baital Pachisi) Tradition",
+      "book": "The Baital Pachchisi; or, Twenty-Five Tales of a Sprite",
+      "authorOrCompiler": "Mazhar Ali Khan Vila & Shri Lallu Lal (Hindustani, 1805; text ed. Duncan Forbes)",
+      "translator": "John T. Platts (1830–1904)",
+      "publication": "Wm. H. Allen & Co., London, 1871",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/baitlpachchisor01forbgoog",
+      "storyRef": "Introductory Tale, Part III (pp. 8–12): Shantshil's Ruby Fruits",
+      "copyright": "Public Domain (US, India, and worldwide; John T. Platts d. 1904; original 1805)",
+      "attributionNote": "Concise retelling from John T. Platts's 1871 translation of the Baital Pachchisi."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-maina-and-parrot-debate",
+    "title": "The Maina and the Parrot (Tale IV)",
+    "author": "Vikram and Betal",
+    "content": "As King Vikrama carried the corpse again through the dark burning ground, the Betal spoke from his shoulder: \"Hear a fourth tale, O King, so the night passes quickly.\" King Rupsen of Bhogavati owned a learned parrot named Chudamani, and his bride Princess Chandravati of Magadha brought with her an equally clever maina named Madanamanjari. Happy in their own marriage, the royal pair placed both birds in one spacious golden cage. At once the maina turned her back, declaring all husbands deceitful, and the parrot snapped back that only women were cruel and fickle. Summoned before the throne to prove their quarrel, the maina told of Pearl, a gentle merchant's daughter who rescued her ruined gambler husband, shielded his name after he threw her into a well for her jewels, and welcomed him back—only for the wretch to murder her in her sleep for fresh gold. The parrot countered with Fortune, a bride in Joyful City who slipped out by night to embrace a thief already hanged on a tree, lost her nose to a goblin inhabiting the corpse, laid a bloody knife beside her sleeping husband, and had him led toward impalement until a watching thief exposed the truth before the king. Finishing his tale, the Betal asked: \"Tell me, King Vikrama—which of the two spoke truer, the maina against men, or the parrot against women?\" Vikrama answered: \"Between one rogue and another, public shame still checks many a wicked man, yet once falsehood and ruthlessness enter any heart—man's or woman's—justice must judge the deed, not the cloak.\" At Vikrama's voice, the Betal laughed and flew straight back to the siris tree.",
+    "source": {
+      "tradition": "Indian Vetala Panchavimsati (Baital Pachisi) Tradition",
+      "book": "Tales of King Vikrama (1921) & Twenty-Two Goblins (1917)",
+      "authorOrCompiler": "Sadashiv Chatre (Marathi, 1830) / Somadeva (Sanskrit Vetala-panchavimsati)",
+      "translator": "Charles Augustus Kincaid (1870–1954) & Arthur William Ryder (1877–1938)",
+      "publication": "Oxford University Press, 1921 / J. M. Dent, 1917",
+      "library": "Internet Archive & Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/52309",
+      "storyRef": "Tale IV — The Maina and the Parrot (Kincaid pp. 36–48; Ryder Story III)",
+      "copyright": "Public Domain (US, India, and worldwide; Kincaid d. 1954, Ryder d. 1938)",
+      "attributionNote": "Skipped Tale IV of the cycle restored from C. A. Kincaid (1921) and A. W. Ryder (1917)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-indra-court-and-shalivahana",
+    "title": "Urvashi's Dance and the Passing of King Vikrama",
+    "author": "Vikram and Betal",
+    "content": "In his later years, King Vikrama's renown reached even the courts of heaven. When Indra could not decide whether Rambha or Urvashi excelled in the classical art of dance, the sage Narada declared that only King Vikrama of Ujjain possessed the discernment to judge. Flown to heaven in Indra's chariot, Vikrama watched Rambha all one day and Urvashi the next, then calmly awarded the palm to Urvashi. Overjoyed, Indra presented him with the golden throne hung with thirty-two carved figures—each a step a lesser king could never climb. Years later, comets crossed the sky and Ujjain shook with omens of the monarch's end. Remembering an ancient boon that he could die only by the hand of a child born of a two-and-a-half-year-old mother, Vikrama dispatched his spirit-servant Vetal to search the world. Far off in Pratishthan, Vetal discovered a potter's house where a child of two and a half rocked a boy infant—Shalivahana, fathered by the Serpent King. Riding straight to Pratishthan with sword drawn to forestall destiny, Vikrama raised his blade—but young Shalivahana struck first with a wooden toy club, and the mighty emperor fell. Back in Ujjain, a heavenly voice commanded the ministers to bury the thirty-two-doll throne deep beneath a rich field, never to be mounted until another ruler equal in justice and courage appeared.",
+    "source": {
+      "tradition": "Indian Vetala Panchavimsati (Baital Pachisi) Tradition",
+      "book": "Tales of King Vikrama (1921)",
+      "authorOrCompiler": "Sadashiv Chatre (Marathi, 1830) / Somadeva (Sanskrit Vetala-panchavimsati)",
+      "translator": "Charles Augustus Kincaid (1870–1954)",
+      "publication": "Oxford University Press, 1921",
+      "library": "Internet Archive & Project Gutenberg",
+      "url": "https://archive.org/details/talesofkingvikra00kincrich",
+      "storyRef": "The End of King Vikrama (pp. 152–155)",
+      "copyright": "Public Domain (US, India, and worldwide; Kincaid d. 1954, Ryder d. 1938)",
+      "attributionNote": "Concise retelling from C. A. Kincaid's Tales of King Vikrama (1921)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-malyavat-born-in-ujjayini",
+    "title": "The Celestial Malyavat Born as King Vikramaditya",
+    "author": "Vikram and Betal",
+    "content": "On Mount Kailasa, when fierce raiders overran the sacred groves of earth and cut off the offerings that nourish heaven, Indra and the gods bowed before Shiva and Parvati to implore a defender. Turning toward his attendant Gana Malyavat, Shiva commanded him to descend into Ujjayini as the son of devout King Mahendraditya and Queen Saumyadarsana. \"Wait—will mortal birth not bring me aging, grief, and separation?\" asked Malyavat. Shiva smiled and promised that throughout his earthly reign Malyavat would remain untouched by despair, and that even spirits, Yakshas, and Vetalas would acknowledge his command. That very night Shiva appeared in a dream to King Mahendraditya, announcing a boy named Vikramaditya—and Vishamasila, stern toward wicked foes. Born amid joyful drums and raised beside his wise minister's son, the young prince inherited an empire without a rival. Yet instead of growing proud, Vikramaditya guarded Ujjayini like a sleepless watchman, roaming its streets alone by night in dark garb to test the fearless and shelter the wronged—which is why heaven and earth alike remembered his name.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXX — Origin of Vikramaditya",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-anangadeva-golden-deer",
+    "title": "Anangadeva's Voyage and the Golden Deer of Lanka",
+    "author": "Vikram and Betal",
+    "content": "Sitting in his hall of audience in Ujjayini, King Vikramaditya welcomed home his trusted envoy Anangadeva from the southern campaigns of general Vikramasakti, who had brought news of victories and a marvellous golden deer fashioned in heaven. Questioned by the king, Anangadeva recounted how the ruler of Sinhala had sent him over the sea into the garden of a grateful Yakshi. There he learned the creature's lineage: when Indra's infant son Jayanta once cried for a forest fawn to play with, the divine craftsman Visvakarma forged a stag of gold and jewels and brought it to life with drops of nectar. Carried away long ago by Indrajit to Lanka, it passed after Ravana's defeat into the palace of just Vibhishana, who later gifted it to the Yakshi. She in turn ordered the deer—along with two heavenly maidens—escorted safely under a guard of spirits to general Vikramasakti's camp as tribute for Vikramaditya alone. Pleased by Anangadeva's quiet courage at sea and at court, the king honoured both general and envoy—remembering that the rarest trophies reach a throne only when those sent to represent it keep faith.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXX — Adventures of Anangadeva & The Golden Deer",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-madanamanjari-and-agnisikha",
+    "title": "Madanamanjari and the Vetala Agnisikha",
+    "author": "Vikram and Betal",
+    "content": "Madanamanjari, daughter of the Yaksha king Dundubhi and wife of Kuvera's brother Manibhadra, once woke from an afternoon nap in a garden outside Ujjayini just as a sinister sorcerer caught sight of her. Hoping to bend her to his will, the magician stole away to a cremation ground, drew a chalk circle over a prostrate corpse, and chanted fierce spells beside a sacrificial fire. Feeling herself pulled helplessly through the air toward the burning ground, Madanamanjari cried out through her husband to Brahma for rescue. The Creator answered: \"His spells hold true against spirit-kind, yet King Vikramaditya walks his realm awake even in the dark hours. Call upon his name when you reach the circle.\" Dragged trembling beside the fire while the sorcerer stepped briefly down to a river to rinse his hands, Madanamanjari lifted her voice into the night: \"Save me, noble King Vikramaditya!\" Instantly the king stepped out from the shadows sword in hand, summoned his loyal Vetala Agnisikha into the very corpse inside the magic circle, and crushed the wicked magician's plot before dawn—proving that even dark sorcery breaks against a ruler who guards his city while others sleep.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXI — Story of Madanamanjari",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-thinthakarala-and-kalavati",
+    "title": "Thinthakarala Who Challenged the Deities at Dice",
+    "author": "Vikram and Betal",
+    "content": "In Ujjayini lived an impoverished gambler nicknamed Thinthakarala—the terror of every dice hall—who regularly lost all his coins, kneaded wheat-cakes from alms cowries, baked them beside pyres, and slept on the bare stone floor of Mahakala's temple. One midnight, noticing the painted temple images tremble as magic spells drifted past from a nearby rite, the irrepressible rogue rattled his spotted cowries before the carved Mother-goddesses and proposed a wager: \"If you stay silent when the dice are thrown, by gamblers' law you accept the game!\" Throwing the dice himself and claiming vast winnings, he marched forward with a stone saw whenever they stayed mute until the startled deities actually paid him gold, which he cheerfully gambled away the next morning. At last the fierce goddess Chamunda taught the statues to call out, \"We sit out this round!\" Rebuffed by all the lesser shrines, Thinthakarala boldly challenged Lord Mahakala himself—praising the great ascetic deity's ashes and skull-bowl as kin to a penniless gambler's life! Amused by such fearless wit and utter freedom from awe, Bhairava granted him the grace of his court and arranged his marriage with Kalavati, the celestial nymph cursed for praising earthly love—turning a ragged dicer into a guest of heaven.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXI — Story of Thinthakarala",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-gambler-who-outwitted-yama",
+    "title": "Kuttanikapata, the Gambler Who Outwitted Yama",
+    "author": "Vikram and Betal",
+    "content": "When the master gambler Kuttanikapata died and stood before Yama, god of the dead, his ledger was dark with crooked throws—yet hidden on one page gleamed a single gold coin he had once given spontaneously to a wandering sage. Indra decreed: \"On account of your frauds you must suffer in hell; yet for that one pure gift you are allotted the throne of Indra for a single day. Choose which you will take first!\" Without blinking, Kuttanikapata replied: \"Give me my day as Indra first!\" Crowned in heaven for twenty-four hours, the shrewd player wasted no time on banquets. Summoning his fellow gamblers from the underworlds and all the obedient deities before the throne, he issued two royal decrees: first, carry us instantaneously to bathe in every sacred river across earth, heaven, and the distant continents; second, inspire every monarch on earth this very day to pour forth endless charity and gifts in our name! The gods carried out his sovereign command to the letter. Next morning, Chitragupta inspected the celestial accounts and stunned Yama with the news: by cleansing pilgrimages and universal alms performed on his single day of power, Kuttanikapata had wiped out every debt and earned immortality permanently!",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXI — Story of the Gambler Who Cheated Yama",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-painter-and-malayavati",
+    "title": "The Painter's Dream and Princess Malayavati",
+    "author": "Vikram and Betal",
+    "content": "Once, a court painter named Nagarasvamin realized too late on a festival morning that he had forgotten his customary portrait gift for King Vikramaditya. Just as he despaired, a wandering stranger placed a painted scroll in his hand and vanished. Inside was a portrait of such luminous beauty that the king knew no mortal brush had conceived it. Gazing at the canvas before sleep, Vikramaditya dreamed he crossed the ocean to a shining city where Princess Malayavati—who abhorred all suitors—glimpsed him in an ascetic's courtyard and fell instantly in love, only for a palace watchman's gong to wake him at dawn. Refusing to lose a real truth seen in a dream, Vikrama took his warder's counsel, painted every tower and garden of that dreamed city upon linen, and hung the canvas in a charitable rest-house beside open kitchens for far-roaming bards. Months later, a dusty poet named Sanvarasiddhi stared at the wall in amazement: he alone knew Malayapura across the sea, where Princess Malayavati had vowed to enter the fire within six months if the stranger from her own dream never came. Sailing straight with the bard before the sixth moon waned, Vikramaditya stepped through the grieving crowd in time to claim her hand.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXII — Story of Malayavati",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-devasena-foot-ointment",
+    "title": "Devasena, the Yakshi, and the Magic Gourd",
+    "author": "Vikram and Betal",
+    "content": "During a wild boar hunt far from Ujjayini, King Vikramaditya galloped three hundred leagues upon his wind-swift steed until every attendant fell behind—except his humble foot-servant Devasena, standing calmly beside him in the forest. Astonished, the king asked how a man on foot could outrun horsemen. Devasena confessed: years earlier, spending a night in a lonely shrine on pilgrimage, he met a smiling hostess who suddenly stretched one lip to the sky and the other to the ground to test his nerve. Unflinching, he drew his dagger and challenged her right back; pleased by his courage, the Yakshini Vandhya gave him a magic ointment for his soles that carried him swiftly to holy waters and back to Ujjayini. Seeing Devasena exhausted, the king urged him to eat something nearby. Devasena bit into a strange wild gourd—and in an instant transformed into a coiled python! Refusing to abandon a loyal companion, Vikramaditya summoned his faithful Vetala Bhutaketu, rode straight to a friendly Bhilla chief's village, and obtained a rare forest herb from the chief's son that restored Devasena to human shape before they rode home together.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXIII — How Devasena Obtained the Magic Ointment",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-ekakikesarin-unaging-fruit",
+    "title": "King Ekakikesarin and the Unaging Monkey-Fruit",
+    "author": "Vikram and Betal",
+    "content": "When the Bhilla chief Ekakikesarin bowed before King Vikramaditya and healed his servant with a forest herb, the king marveled at the chieftain's serene, ageless bearing and asked his history. The Bhilla lord smiled and told of his youth as an ordinary woodcutter in a distant forest. One morning as he gathered fuel, a silent wild monkey stepped onto the trail, looked at him with pleading eyes, and beckoned him down an unfamiliar path. Following out of curiosity, the woodcutter saw the monkey climb a tall jambu tree where a female monkey hung tightly entangled in thick creepers. Putting down his bundle, the woodcutter climbed the boughs, cut away the choking vines with his axe, and lowered the captive gently to the ground. In silent gratitude, both apes clasped his feet; then the male bounded into the woods and returned holding a single luminous fruit. Returning home during a time of scarcity, the woodcutter shared that fruit with his wife, and from that hour neither sickness nor old age touched either of them. Centuries later, serving a frontier ruler by his sword and inheriting no lesser duty than mercy, he had waited twenty-seven hundred years simply to behold a righteous monarch—and returned to his mountain woods content.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXIV — Story of the Grateful Monkey",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-kesata-and-rupavati",
+    "title": "Kesata, Rupavati, and the Oath to a Rakshasa",
+    "author": "Vikram and Betal",
+    "content": "While travelling by the Narmada river, the handsome young Brahman Kesata met an anxious old stranger whose wedding procession had paused at the bank. Confessing that his own son was deformed and that the bride's proud father would cancel the ceremony on sight, the old man begged Kesata to stand in as substitute bridegroom, marry the fair Rupavati, and surrender her afterwards. Yielding out of kindness, Kesata agreed—only to be seized beside the evening water by a fierce Rakshasa. Pleading that he was bound by a word of honor to a stranger, Kesata swore a solemn oath to return that very midnight to be devoured. That evening Kesata married Rupavati amid joyful music, yet lay awake staring at the ceiling in gloom. Guessing a noble sorrow, Rupavati pretended to sleep, then slipped out silently behind him as he walked back through the dark to keep his vow to the Rakshasa. Moved by Kesata's truthfulness, the demon raised his claws—when Rupavati stepped forward, pleading: \"Eat me first, or grant me alms as a helpless woman!\" When the Rakshasa foolishly vowed that anyone refusing her alms would have his head split in two, she cried: \"Then give me my husband's life as my alms!\" Thus truth kept its bond and faithful wit conquered even death.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXIV — Story of Kesata and Rupavati",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-kusumayudha-and-garland-maker",
+    "title": "Kamalalochana and the Treacherous Messenger",
+    "author": "Vikram and Betal",
+    "content": "Told within King Vikramaditya's court to console a parted traveller: in Chandrapura, young Kamalalochana loved her father's gifted pupil Kusumayudha, but her father promised her hand to another house. Choosing courage over lamentation, she arranged for Kusumayudha to send a servant with a fast mule to meet her at dusk. Yet the treacherous servant galloped straight past his master's lodging to a foreign town, where he bluntly told the stranded girl: \"Your lover is too far to reach now—marry me instead.\" Quick-witted under shock, Kamalalochana smiled smoothly: \"Indeed, fate has delivered me to you.\" Delighted, the fool left her waiting in a city garden with the mule while he hurried off to the bazaar for wedding clothes. At once she slipped into a quiet street, found an upright old garland-maker, and told him everything. He sheltered her like his own daughter until weeks later, when Kusumayudha himself passed through that very town as a sorrowful guest. Guided by the garland-maker, the lovers reunited in joy, punished the faithless messenger, and remembered how presence of mind saves a captive faster than tears.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXIV — Story of Kusumayudha and Kamalalochana",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-chandrasvamin-magic-staff",
+    "title": "Chandrasvamin Who Rescued His Bride from the Pyre",
+    "author": "Vikram and Betal",
+    "content": "Before King Vikramaditya's court, a young Brahman named Chandrasvamin explained how he once recovered his own wife alive from her funeral pyre. While he was away in a neighbouring village, a wandering sorcerer cast covetous eyes upon his wife; struck by sudden fever, she passed away before dusk, and grief-stricken kinsmen placed her on the pyre beside the river. Returning through the darkness to see the flames rising, Chandrasvamin arrived just as that hypocritical ascetic danced toward the pyre swinging a skull-topped magic staff and beating a hollow drum. Scattering charmed ashes over the fire, the sorcerer extinguished the blaze, drew the bewildered woman up alive under his spell, and hurried away to a Ganges riverside cave where two other captive maidens sat guarded inside. Creeping close with his bow while the villain leaned his enchanted staff against the stone wall to boast of his triumph, Chandrasvamin leaped forward and hurled the skull-staff straight into the rushing Ganges. Stripped of every spell the moment the river swallowed his wand, the sorcerer perished by a single arrow—and Chandrasvamin led his wife and both rescued daughters safely home.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXIV — Story of Chandrasvamin",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-krishnasakti-and-khandavataka",
+    "title": "Krishnasakti's Vigil and the Rakshasa City",
+    "author": "Vikram and Betal",
+    "content": "Driven from his inheritance by greedy kinsmen in the Deccan, a proud Rajput named Krishnasakti marched to Ujjayini with five hundred followers and vowed to guard King Vikramaditya's palace gate for twelve long years. Eleven years slipped by in silent service. On a quiet night of the twelfth year, as Vikramaditya walked his palace incognito, he paused in the shadows and saw the guard reading a letter from his distant wife by a single candle: \"Hot, long, and trembling leave my sighs in your absence, my lord, yet life refuses to go.\" Touched to the heart, Vikramaditya summoned Krishnasakti the next morning and handed him a royal parchment granting him \"a small village named Khandavataka beyond the northern forest.\" Disappointed at receiving only a single village after eleven years' devotion, yet too honourable to murmur, Krishnasakti walked north alone through forest clearings until an awesome Rakshasa warned him that Khandavataka was a golden city abandoned to spirits. Entering boldly nonetheless, Krishnasakti mounted the jeweled throne. When fierce guardian spirits demanded his right, he held up King Vikramaditya's seal. Instantly the Rakshasas bowed low: \"Vikramaditya's decree binds earth and spirit alike!\" Thus a king who gave a realm called it a village—and reunited his faithful captain with home.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXIV — King Vikramaditya and the Warrior Krishnasakti",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-muladeva-and-warm-mangoes",
+    "title": "Muladeva Outwitted by a Child and Warm Mangoes",
+    "author": "Vikram and Betal",
+    "content": "When courtiers in Ujjayini claimed that no woman ever matched a clever man's cunning, Muladeva laughed aloud and recounted how Pataliputra taught him humility. Visiting that city with his friend Sasin to test its famed wits, Muladeva asked a washerwoman by a tank where travellers stayed; she smiled, \"Here the ducks stay on the banks, fish in the water, and bees in the lotuses—I know no house for travellers!\" Minutes later, Sasin chided a little boy sobbing over a steaming bowl of rice-pudding—until the boy grinned and explained his weeping kept the bowl cooling while clearing his breath! Chastened, the two strolled toward a mango grove, where a poised young lady perched on a bough. \"Throw us some fruit!\" they called. \"Would you like warm mangoes or cool ones?\" she asked mischievously. Hoping to trap her, Muladeva chose warm ones first. Down came ripe fruit into the road dust; the youths carefully blew the dust off before eating, only for the maiden to laugh down from the leaves: \"See—the dusty ones grew warm under your breath! Now catch the cool ones cleanly in your cloaks.\" Humbled and enchanted, Muladeva stayed four months as a student in her father's house simply to win that bright mind's hand.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXIV — Story of Muladeva, Part I",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-muladeva-son-two-riddles",
+    "title": "The Twelve-Year-Old Who Bound Muladeva with a Riddle",
+    "author": "Vikram and Betal",
+    "content": "On his wedding night in Pataliputra, Muladeva teased his clever mango-maiden bride, then slipped away to Ujjayini boasting he had left a ring as his sole parting gift—whereupon she calmly vowed a son of hers would bring him back bound by his own pride. Years later her son, raised in all the subtle sciences, marched into Ujjayini, beat Muladeva's companions cleanly at dice and gave the coins to the poor, and that night slid a soft heap of cotton beneath Muladeva's bedstead while he slept, carrying off the wooden frame before morning. Waking on cotton to discover his missing bedstead offered in the bazaar, Muladeva demanded its price. \"No silver,\" smiled the twelve-year-old boy. \"Only tell a true marvel I cannot explain, or grant me one that beats you!\" Muladeva spun a riddle of a king watering the Boar's bride with snake-chariots—and the boy effortlessly decoded rain from clouds falling on earth. Then the boy asked: \"What newborn child shook earth with his first step and strode into another world before growing old?\" Stung by defeat, Muladeva scoffed, \"False! Impossible!\" Instantly the crowd bore witness that Vishnu as the Dwarf stepped across earth and heaven—and Muladeva followed his triumphant son home to bow before his wife.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XVIII (Vishamasila), Chapter CXXIV — Story of Muladeva, Part II",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-bhimaparakrama-vetala-bridge",
+    "title": "Bhimaparakrama and the Vetala on the Riverbank",
+    "author": "Vikram and Betal",
+    "content": "Somadeva preserves another fearless encounter between prince, warrior, and Vetala in the great cycle leading to Ujjayini. Bhimaparakrama, devoted minister to Prince Mrigankadatta, awoke before dawn and confided a strange night vision: walking beside a deep river, he had been charged by a lion with claws like lightning; drawing his sword, he drove the beast across the water, severed its outstretched tongue, walked over it as a bridge, and watched the lion transform into a towering Vetala. \"Fearless hero,\" the spirit had declared in his dream, \"ask what you desire for your prince!\" When Bhimaparakrama asked who would wed his lord, the Vetala named Sasankavati, princess of Ujjayini, before vanishing into mist. Summoning his ten ministers in council, Mrigankadatta listened in silence, then recounted his own midnight dream of drinking an ocean formed from a single drop amidst five slain phantoms. His wisest counsellor Vimalabuddhi weighed both signs together: triumph awaited them in Ujjayini, yet trials first along every forest road. Thus reminded that courage and foresight walk hand in hand, the band girded their swords and set out toward the city of King Vikramaditya.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XII (Sasankavati), Chapter LVII — Bhimaparakrama and the Vetala",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-bhadrabahu-clever-mantragupta",
+    "title": "Mantragupta and the Proud Elephant of Varanasi",
+    "author": "Vikram and Betal",
+    "content": "To prove why policy outperforms blind warfare, Somadeva tells how King Bhadrabahu of Magadha longed to wed Princess Anangalila of Varanasi, whose hostile father trusted entirely in an unstoppable war-elephant named Bhadradanta. \"How can we break their pride?\" sighed the king. His sage minister Mantragupta smiled: \"Let courage rest awhile; intelligence crosses thicker walls than spears.\" Disguising himself as an austere wandering seer with six attentive pupils, Mantragupta travelled to Varanasi and camped silently outside its gates. One dark night he spotted the royal elephant-keeper's wife slipping away with stolen household treasure under armed escort. Tracing their hiding place, he returned quietly. Next day the frantic keeper stumbled past the hermitage in tears and swallowed poison; Mantragupta's pupils saved his life and led him to their silent master, who revealed in calm meditation the exact street where the stolen gold lay hidden. Overwhelmed with gratitude, the keeper invited the \"seer\" to an evening feast inside the elephant stables—where Mantragupta quietly freed the proud city from its false reliance on brute force. Stripped of his sole boast, Varanasi's king yielded gracefully to peace and alliance.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XII (Sasankavati), Chapter LVII — Story of King Bhadrabahu and Mantragupta",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-pushkaraksha-swans-manasa",
+    "title": "The Swans of Lake Manasa and the Fisherman's Net",
+    "author": "Vikram and Betal",
+    "content": "Told within the Vetala-frame cycle to show how steady devotion rescues what fortune threatens to sever: two mated swans once flew across the slopes toward Lake Manasa when a fowler's shaft struck the hen-swan down. Carrying the lifeless bird under his arm, the hunter grew startled by armed horsemen on the trail, sliced a bundle of grass to hide his prize, and crouched out of sight. Hidden inside those cut reeds grew a life-restoring mountain herb; touched by its sap, the hen-swan opened her wings, shook off the grass, and soared back toward the lake—only to find her grieving mate caught alongside an entire flock beneath a fisherman's net! Circling swiftly above the shore, she spied a bather's jewelled necklace resting upon dry clothes, lifted it in her beak, and trailed it low across the water until the greedy fisherman dropped his net-pole and scrambled up a high boulder after the prize. Immediately she swooped past a tall tree, pecked sharply beside a sleeping monkey's eyes, and startled the beast crashing down right through the taut net—freeing every captive wing to fly above the lake beneath a single lotus leaf.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XII (Sasankavati), Chapters LVII–LVIII — Story of Pushkaraksha and the Swans",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-srutadhi-cursed-as-dry-tree",
+    "title": "Srutadhi, the Greedy Son Reborn as a Dry Tree",
+    "author": "Vikram and Betal",
+    "content": "Exhausted after crossing a parched wilderness beside a still pond, Prince Mrigankadatta and his ministers lay down beneath a solitary withered tree. Near midnight, as bright moonlight washed over the bank, the travellers startled awake: green leaves unfurled along the dry branches, white blossoms opened in the air, and ripe sweet fruit rained down around them! Reaching to eat, they heard a human voice sigh from the trunk: \"Long ago in a bitter famine, my old father Damadhi and I wandered here nearly starved. Receiving five wild fruits from a stranger, my father—exhausted as he was—handed three to me and set only two aside before stepping into the pond to bathe. Driven by greed, I swallowed his two as well and feigned sleep against the bank. Returning to find his bowl empty and my eyes shut, he knew the truth and pronounced this sentence: 'Become a leafless tree beside these waters until on moonlit nights you yield fruit to weary strangers and learn what hunger shares.'\" Having nourished guests who needed aid more than himself, Srutadhi stepped free from the bark—and walked beside them onward in humility.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XII (Sasankavati), Chapter LVIII — Story of Srutadhi",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-kumudika-and-vikramasinha",
+    "title": "Kumudika's Devotion and King Vikramasinha",
+    "author": "Vikram and Betal",
+    "content": "King Vikramasinha, driven from his ancestral realm by five allied enemies, once rescued a mysterious lady named Kumudika as she prepared to mount a funeral pyre at dawn. Touched by her quiet loyalty, the exiled monarch accepted her counsel and hidden treasure, rallied an ally's host, defeated all five foes, and reclaimed his kingdom in triumph. Seated once more upon his ancestral throne, Vikramasinha turned gratefully to Kumudika: \"Ask whatever wish lies deepest in your heart, and my treasury and realm shall grant it!\" Remembering his old minister's warning that human motives run deeper than calm water, the king listened in silence as Kumudika bowed low and spoke without guile: \"Great King, my one sorrow is Sridhara, a scholar's son imprisoned in Ujjayini for a trivial fault. Because I saw your royal marks and knew your word never fails, I joined my wealth to your cause and awaited this day. Free him, and let me live beside the one I love.\" Honoring his promise even when pride tempted him otherwise, Vikramasinha rode with his banners to Ujjayini, secured Sridhara's liberty, and endowed the pair with royal gifts—learning that gratitude requires no claim over another's heart.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XII (Sasankavati), Chapter LIX — King Vikramasinha and Kumudika",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "vikram-suravarman-conquered-wrath",
+    "title": "Suravarman Who Conquered Wrath",
+    "author": "Vikram and Betal",
+    "content": "Before turning to the final tales of Ujjayini, Somadeva's minister Gomukha paused to ask a quiet question of restraint through the story of Suravarman, a gallant young captain under King Kuladhara. Returning unexpectedly after a hard campaign at the frontier, Suravarman stepped unarmed into his inner courtyard only to discover his own wife sitting close in secret intrigue with the very friend whom he had trusted like a brother. For one terrible heartbeat his hand closed around his hilt; all pride and wounded affection cried out for immediate vengeance. Then, steadying his breath, Suravarman thought clearly: \"What honour lies in slaying a man who has already destroyed his own faithfulness, or in staining my own soul by striking a helpless household? Let guilt carry its own burden; why should I saddle my own spirit with blood?\" Dropping his hand from the sword, he stepped into the doorway and spoke quietly: \"Go, both of you, unharmed. Only never cross my path or look upon this house again.\" Leaving behind the memory of betrayal rather than feeding anger into lifelong hatred, Suravarman lived in peace and honour—proving that mastery over wrath surpasses victories won on the field.",
+    "source": {
+      "tradition": "Indian Vikramaditya & Vetala Tradition (Kathasaritsagara)",
+      "book": "The Katha Sarit Sagara, or Ocean of the Streams of Story (Vol. II)",
+      "authorOrCompiler": "Somadeva Bhatta (Sanskrit, 11th century CE)",
+      "translator": "Charles Henry Tawney (1837–1922)",
+      "publication": "Baptist Mission Press, Calcutta, 1884",
+      "library": "Internet Archive (University of Toronto Libraries)",
+      "url": "https://archive.org/details/kathsaritsga02somauoft",
+      "storyRef": "Book XII (Sasankavati), Chapter LX — Story of Suravarman Who Spared His Guilty Wife",
+      "copyright": "Public Domain worldwide (Somadeva 11th c.; translator C. H. Tawney d. 1922 — US & India life+60 expired)",
+      "attributionNote": "Concise retelling from Somadeva's Kathasaritsagara, trans. C. H. Tawney (1884)."
+    },
+    "category": "mid"
   }
 ];

@@ -4,8 +4,8 @@ const STORIES_JAPANESE = [
     "id": "japanese-priest-halfway-iwashimizu",
     "title": "The Priest Who Went Halfway to Iwashimizu",
     "author": "Japanese Wisdom Stories",
-    "category": "mid",
-    "content": "In the Ninna Temple was a priest who had never worshipped at Iwashimizu, though he was then an old man; so once, when he felt sad at heart about it, he resolved to walk thither on pilgrimage all alone. He prayed at the Temple of Paradise and at the Kora shrines, and thinking that they were all he turned 52 back home again.\n\nThen, meeting a bystander, he said, 'I have at last accomplished what I have wished to do for many a year, and the grandeur of the temple surpassed even what I had heard! By the way, each pilgrim, I noticed, climbed the hill for some reason or other. I felt tempted to do the same; but, as my only object was to worship the Gods, I did not try to see the mountain also.'\n\nThus even in small matters it is best to have an experienced guide.",
+    "category": "flash",
+    "content": "In the Ninna Temple was a priest who had never worshipped at Iwashimizu, though he was then an old man; so once, when he felt sad at heart about it, he resolved to walk thither on pilgrimage all alone. He prayed at the Temple of Paradise and at the Kora shrines, and thinking that they were all he turned back home again.\n\nThen, meeting a bystander, he said, 'I have at last accomplished what I have wished to do for many a year, and the grandeur of the temple surpassed even what I had heard! By the way, each pilgrim, I noticed, climbed the hill for some reason or other. I felt tempted to do the same; but, as my only object was to worship the Gods, I did not try to see the mountain also.'\n\nThus even in small matters it is best to have an experienced guide.",
     "source": {
       "tradition": "Japanese Classical Literature & Buddhist Essays (Kamakura Period)",
       "book": "The Miscellany of a Japanese Priest (Translation of Tsurezuregusa)",
@@ -290,7 +290,7 @@ const STORIES_JAPANESE = [
     "title": "Tajima Shumé and the Devil of His Own Mind",
     "author": "Japanese Wisdom Stories",
     "category": "deep",
-    "content": "Once upon a time, a certain Rônin, Tajima Shumé by name, an able and well-read man, being on his travels to see the world, went up to Kiyôto by the Tôkaidô. One day, in the neighbourhood of Nagoya, in the province of Owari, he fell in with a wandering priest, with whom he entered into conversation. Finding that they were bound for the same place, they agreed to travel together, beguiling their weary way by pleasant talk on divers matters; and so by degrees, as they became more intimate, they began to speak without restraint about their private affairs; and the priest, trusting thoroughly in the honour of his companion, told him the object of his journey.\n\n[Footnote 72: The road of the Eastern Sea, the famous high-road leading from Kiyôto to Yedo. The name is also used to indicate the provinces through which it runs.]\n\n\"For some time past,\" said he, \"I have nourished a wish that has engrossed all my thoughts; for I am bent on setting up a molten image in honour of Buddha; with this object I have wandered through various provinces collecting alms and (who knows by what weary toil?) we have succeeded in amassing two hundred ounces of silver—enough, I trust, to erect a handsome bronze figure.\"\n\nWhat says the proverb? \"He who bears a jewel in his bosom bears poison.\" Hardly had the Rônin heard these words of the priest than an evil heart arose within him, and he thought to himself, \"Man's life, from the womb to the grave, is made up of good and of ill luck. Here am I, nearly forty years old, a wanderer, without a calling, or even a hope of advancement in the world. To be sure, it seems a shame; yet if I could steal the money this priest is boasting about, I could live at ease for the rest of my days;\" and so he began casting about how best he might compass his purpose. But the priest, far from guessing the drift of his comrade's thoughts, journeyed cheerfully on, till they reached the town of Kuana. Here there is an arm of the sea, which is crossed in ferry-boats, that start as soon as some twenty or thirty passengers are gathered together; and in one of these boats the two travellers embarked. About half-way across, the priest was taken with a sudden necessity to go to the side of the boat; and the Rônin, following him, tripped him up whilst no one was looking, and flung him into the sea. When the boatmen and passengers heard the splash, and saw the priest struggling in the water, they were afraid, and made every effort to save him; but the wind was fair, and the boat running swiftly under the bellying sails, so they were soon a few hundred yards off from the drowning man, who sank before the boat could be turned to rescue him.\n\nWhen he saw this, the Rônin feigned the utmost grief and dismay, and said to his fellow-passengers, \"This priest, whom we have just lost, was my cousin: he was going to Kiyôto, to visit the shrine of his patron; and as I happened to have business there as well, we settled to travel together. Now, alas! by this misfortune, my cousin is dead, and I am left alone.\"\n\nHe spoke so feelingly, and wept so freely, that the passengers believed his story, and pitied and tried to comfort him. Then the Rônin said to the boatmen—\n\n\"We ought, by rights, to report this matter to the authorities; but as I am pressed for time, and the business might bring trouble on yourselves as well, perhaps we had better hush it up for the present; and I will at once go on to Kiyôto and tell my cousin's patron, besides writing home about it. What think you, gentlemen?\" added he, turning to the other travellers.\n\nThey, of course, were only too glad to avoid any hindrance to their onward journey, and all with one voice agreed to what the Rônin had proposed; and so the matter was settled. When, at length, they reached the shore, they left the boat, and every man went his way; but the Rônin, overjoyed in his heart, took the wandering priest's luggage, and, putting it with his own, pursued his journey to Kiyôto.\n\nOn reaching the capital, the Rônin changed his name from Shumé to Tokubei, and, giving up his position as a Samurai, turned merchant, and traded with the dead man's money. Fortune favouring his speculations, he began to amass great wealth, and lived at his ease, denying himself nothing; and in course of time he married a wife, who bore him a child.\n\nThus the days and months wore on, till one fine summer's night, some three years after the priest's death, Tokubei stepped out on to the verandah of his house to enjoy the cool air and the beauty of the moonlight. Feeling dull and lonely, he began musing over all kinds of things, when on a sudden the deed of murder and theft, done so long ago, vividly recurred to his memory, and he thought to himself, \"Here am I, grown rich and fat on the money I wantonly stole. Since then, all has gone well with me; yet, had I not been poor, I had never turned assassin nor thief. Woe betide me! what a pity it was!\" and as he was revolving the matter in his mind, a feeling of remorse came over him, in spite of all he could do. While his conscience thus smote him, he suddenly, to his utter amazement, beheld the faint outline of a man standing near a fir-tree in the garden: on looking more attentively, he perceived that the man's whole body was thin and worn and the eyes sunken and dim; and in the poor ghost that was before him he recognized the very priest whom he had thrown into the sea at Kuana. Chilled with horror, he looked again, and saw that the priest was smiling in scorn. He would have fled into the house, but the ghost stretched forth its withered arm, and, clutching the back of his neck, scowled at him with a vindictive glare, and a hideous ghastliness of mien, so unspeakably awful that any ordinary man would have swooned with fear. But Tokubei, tradesman though he was, had once been a soldier, and was not easily matched for daring; so he shook off the ghost, and, leaping into the room for his dirk, laid about him boldly enough; but, strike as he would, the spirit, fading into the air, eluded his blows, and suddenly reappeared only to vanish again: and from that time forth Tokubei knew no rest, and was haunted night and day.\n\nAt length, undone by such ceaseless vexation, Tokubei fell ill, and kept muttering, \"Oh, misery! misery!—the wandering priest is coming to torture me!\" Hearing his moans and the disturbance he made, the people in the house fancied he was mad, and called in a physician, who prescribed for him. But neither pill nor potion could cure Tokubei, whose strange frenzy soon became the talk of the whole neighbourhood.\n\nNow it chanced that the story reached the ears of a certain wandering priest who lodged in the next street. When he heard the particulars, this priest gravely shook his head, as though he knew all about it, and sent a friend to Tokubei's house to say that a wandering priest, dwelling hard by, had heard of his illness, and, were it never so grievous, would undertake to heal it by means of his prayers; and Tokubei's wife, driven half wild by her husband's sickness, lost not a moment in sending for the priest, and taking him into the sick man's room.\n\nBut no sooner did Tokubei see the priest than he yelled out, \"Help! help! Here is the wandering priest come to torment me again. Forgive! forgive!\" and hiding his head under the coverlet, he lay quivering all over. Then the priest turned all present out of the room, put his mouth to the affrighted man's ear, and whispered—\n\n\"Three years ago, at the Kuana ferry, you flung me into the water; and well you remember it.\"\n\nBut Tokubei was speechless, and could only quake with fear.\n\n\"Happily,\" continued the priest, \"I had learned to swim and to dive as a boy; so I reached the shore, and, after wandering through many provinces, succeeded in setting up a bronze figure to Buddha, thus fulfilling the wish of my heart. On my journey homewards, I took a lodging in the next street, and there heard of your marvellous ailment. Thinking I could divine its cause, I came to see you, and am glad to find I was not mistaken. You have done a hateful deed; but am I not a priest, and have I not forsaken the things of this world? and would it not ill become me to bear malice? Repent, therefore, and abandon your evil ways. To see you do so I should esteem the height of happiness. Be of good cheer, now, and look me in the face, and you will see that I am really a living man, and no vengeful goblin come to torment you.\"\n\nSeeing he had no ghost to deal with, and overwhelmed by the priest's kindness, Tokubei burst into tears, and answered, \"Indeed, indeed, I don't know what to say. In a fit of madness I was tempted to kill and rob you. Fortune befriended me ever after; but the richer I grew, the more keenly I felt how wicked I had been, and the more I foresaw that my victim's vengeance would some day overtake me. Haunted by this thought, I lost my nerve, till one night I beheld your spirit, and from that time forth fell ill. But how you managed to escape, and are still alive, is more than I can understand.\"\n\n\"A guilty man,\" said the priest, with a smile, \"shudders at the rustling of the wind or the chattering of a stork's beak: a murderer's conscience preys upon his mind till he sees what is not. Poverty drives a man to crimes which he repents of in his wealth. How true is the doctrine of Môshi, that the heart of man, pure by nature, is corrupted by circumstances.\"\n\n[Footnote 73: Mencius.]\n\nThus he held forth; and Tokubei, who had long since repented of his crime, implored forgiveness, and gave him a large sum of money, saying, \"Half of this is the amount I stole from you three years since; the other half I entreat you to accept as interest, or as a gift.\"\n\nThe priest at first refused the money; but Tokubei insisted on his accepting it, and did all he could to detain him, but in vain; for the priest went his way, and bestowed the money on the poor and needy. As for Tokubei himself, he soon shook off his disorder, and thenceforward lived at peace with all men, revered both at home and abroad, and ever intent on good and charitable deeds.",
+    "content": "Once upon a time, a certain Rônin, Tajima Shumé by name, an able and well-read man, being on his travels to see the world, went up to Kiyôto by the Tôkaidô. One day, in the neighbourhood of Nagoya, in the province of Owari, he fell in with a wandering priest, with whom he entered into conversation. Finding that they were bound for the same place, they agreed to travel together, beguiling their weary way by pleasant talk on divers matters; and so by degrees, as they became more intimate, they began to speak without restraint about their private affairs; and the priest, trusting thoroughly in the honour of his companion, told him the object of his journey.\n\n\"For some time past,\" said he, \"I have nourished a wish that has engrossed all my thoughts; for I am bent on setting up a molten image in honour of Buddha; with this object I have wandered through various provinces collecting alms and (who knows by what weary toil?) we have succeeded in amassing two hundred ounces of silver—enough, I trust, to erect a handsome bronze figure.\"\n\nWhat says the proverb? \"He who bears a jewel in his bosom bears poison.\" Hardly had the Rônin heard these words of the priest than an evil heart arose within him, and he thought to himself, \"Man's life, from the womb to the grave, is made up of good and of ill luck. Here am I, nearly forty years old, a wanderer, without a calling, or even a hope of advancement in the world. To be sure, it seems a shame; yet if I could steal the money this priest is boasting about, I could live at ease for the rest of my days;\" and so he began casting about how best he might compass his purpose. But the priest, far from guessing the drift of his comrade's thoughts, journeyed cheerfully on, till they reached the town of Kuana. Here there is an arm of the sea, which is crossed in ferry-boats, that start as soon as some twenty or thirty passengers are gathered together; and in one of these boats the two travellers embarked. About half-way across, the priest was taken with a sudden necessity to go to the side of the boat; and the Rônin, following him, tripped him up whilst no one was looking, and flung him into the sea. When the boatmen and passengers heard the splash, and saw the priest struggling in the water, they were afraid, and made every effort to save him; but the wind was fair, and the boat running swiftly under the bellying sails, so they were soon a few hundred yards off from the drowning man, who sank before the boat could be turned to rescue him.\n\nWhen he saw this, the Rônin feigned the utmost grief and dismay, and said to his fellow-passengers, \"This priest, whom we have just lost, was my cousin: he was going to Kiyôto, to visit the shrine of his patron; and as I happened to have business there as well, we settled to travel together. Now, alas! by this misfortune, my cousin is dead, and I am left alone.\"\n\nHe spoke so feelingly, and wept so freely, that the passengers believed his story, and pitied and tried to comfort him. Then the Rônin said to the boatmen—\n\n\"We ought, by rights, to report this matter to the authorities; but as I am pressed for time, and the business might bring trouble on yourselves as well, perhaps we had better hush it up for the present; and I will at once go on to Kiyôto and tell my cousin's patron, besides writing home about it. What think you, gentlemen?\" added he, turning to the other travellers.\n\nThey, of course, were only too glad to avoid any hindrance to their onward journey, and all with one voice agreed to what the Rônin had proposed; and so the matter was settled. When, at length, they reached the shore, they left the boat, and every man went his way; but the Rônin, overjoyed in his heart, took the wandering priest's luggage, and, putting it with his own, pursued his journey to Kiyôto.\n\nOn reaching the capital, the Rônin changed his name from Shumé to Tokubei, and, giving up his position as a Samurai, turned merchant, and traded with the dead man's money. Fortune favouring his speculations, he began to amass great wealth, and lived at his ease, denying himself nothing; and in course of time he married a wife, who bore him a child.\n\nThus the days and months wore on, till one fine summer's night, some three years after the priest's death, Tokubei stepped out on to the verandah of his house to enjoy the cool air and the beauty of the moonlight. Feeling dull and lonely, he began musing over all kinds of things, when on a sudden the deed of murder and theft, done so long ago, vividly recurred to his memory, and he thought to himself, \"Here am I, grown rich and fat on the money I wantonly stole. Since then, all has gone well with me; yet, had I not been poor, I had never turned assassin nor thief. Woe betide me! what a pity it was!\" and as he was revolving the matter in his mind, a feeling of remorse came over him, in spite of all he could do. While his conscience thus smote him, he suddenly, to his utter amazement, beheld the faint outline of a man standing near a fir-tree in the garden: on looking more attentively, he perceived that the man's whole body was thin and worn and the eyes sunken and dim; and in the poor ghost that was before him he recognized the very priest whom he had thrown into the sea at Kuana. Chilled with horror, he looked again, and saw that the priest was smiling in scorn. He would have fled into the house, but the ghost stretched forth its withered arm, and, clutching the back of his neck, scowled at him with a vindictive glare, and a hideous ghastliness of mien, so unspeakably awful that any ordinary man would have swooned with fear. But Tokubei, tradesman though he was, had once been a soldier, and was not easily matched for daring; so he shook off the ghost, and, leaping into the room for his dirk, laid about him boldly enough; but, strike as he would, the spirit, fading into the air, eluded his blows, and suddenly reappeared only to vanish again: and from that time forth Tokubei knew no rest, and was haunted night and day.\n\nAt length, undone by such ceaseless vexation, Tokubei fell ill, and kept muttering, \"Oh, misery! misery!—the wandering priest is coming to torture me!\" Hearing his moans and the disturbance he made, the people in the house fancied he was mad, and called in a physician, who prescribed for him. But neither pill nor potion could cure Tokubei, whose strange frenzy soon became the talk of the whole neighbourhood.\n\nNow it chanced that the story reached the ears of a certain wandering priest who lodged in the next street. When he heard the particulars, this priest gravely shook his head, as though he knew all about it, and sent a friend to Tokubei's house to say that a wandering priest, dwelling hard by, had heard of his illness, and, were it never so grievous, would undertake to heal it by means of his prayers; and Tokubei's wife, driven half wild by her husband's sickness, lost not a moment in sending for the priest, and taking him into the sick man's room.\n\nBut no sooner did Tokubei see the priest than he yelled out, \"Help! help! Here is the wandering priest come to torment me again. Forgive! forgive!\" and hiding his head under the coverlet, he lay quivering all over. Then the priest turned all present out of the room, put his mouth to the affrighted man's ear, and whispered—\n\n\"Three years ago, at the Kuana ferry, you flung me into the water; and well you remember it.\"\n\nBut Tokubei was speechless, and could only quake with fear.\n\n\"Happily,\" continued the priest, \"I had learned to swim and to dive as a boy; so I reached the shore, and, after wandering through many provinces, succeeded in setting up a bronze figure to Buddha, thus fulfilling the wish of my heart. On my journey homewards, I took a lodging in the next street, and there heard of your marvellous ailment. Thinking I could divine its cause, I came to see you, and am glad to find I was not mistaken. You have done a hateful deed; but am I not a priest, and have I not forsaken the things of this world? and would it not ill become me to bear malice? Repent, therefore, and abandon your evil ways. To see you do so I should esteem the height of happiness. Be of good cheer, now, and look me in the face, and you will see that I am really a living man, and no vengeful goblin come to torment you.\"\n\nSeeing he had no ghost to deal with, and overwhelmed by the priest's kindness, Tokubei burst into tears, and answered, \"Indeed, indeed, I don't know what to say. In a fit of madness I was tempted to kill and rob you. Fortune befriended me ever after; but the richer I grew, the more keenly I felt how wicked I had been, and the more I foresaw that my victim's vengeance would some day overtake me. Haunted by this thought, I lost my nerve, till one night I beheld your spirit, and from that time forth fell ill. But how you managed to escape, and are still alive, is more than I can understand.\"\n\n\"A guilty man,\" said the priest, with a smile, \"shudders at the rustling of the wind or the chattering of a stork's beak: a murderer's conscience preys upon his mind till he sees what is not. Poverty drives a man to crimes which he repents of in his wealth. How true is the doctrine of Môshi, that the heart of man, pure by nature, is corrupted by circumstances.\"\n\nThus he held forth; and Tokubei, who had long since repented of his crime, implored forgiveness, and gave him a large sum of money, saying, \"Half of this is the amount I stole from you three years since; the other half I entreat you to accept as interest, or as a gift.\"\n\nThe priest at first refused the money; but Tokubei insisted on his accepting it, and did all he could to detain him, but in vain; for the priest went his way, and bestowed the money on the poor and needy. As for Tokubei himself, he soon shook off his disorder, and thenceforward lived at peace with all men, revered both at home and abroad, and ever intent on good and charitable deeds.",
     "source": {
       "tradition": "Japanese Traditional Storytelling & Moral Sermons (Edo Period)",
       "book": "Tales of Old Japan",
@@ -474,5 +474,480 @@ const STORIES_JAPANESE = [
       "copyright": "Public domain worldwide (published 1903; Yei Theodora Ozaki d. 1932 — US & India life+60 expired)",
       "attributionNote": "Traditional Japanese tale on the burden of endless years versus a meaningful mortal life."
     }
+  },
+  {
+    "id": "japanese-kyo-yu-gourd",
+    "title": "Kyo Yu's Gourd",
+    "author": "Japanese Wisdom Stories",
+    "content": "After the old Chinese sage Kyo Yu left every possession behind to dwell lightly in the mountains, a kindly friend pitied him and brought him a single hollow gourd to ladle drinking water from the stream.\n\nThat evening Kyo Yu scooped fresh water and hung the empty gourd on the branch of a nearby pine. When the night wind rose, the dry shell began knocking lightly against the bark — click, clack, click, clack.\n\nListening in the quiet moonlight, Kyo Yu sighed softly: \"Even this small gourd makes a noisy clatter in my mind!\" Rising, he tossed it into the stream and went back inside with empty hands — content to cup cool spring water straight from his palms.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 18: Kyo Yu's Gourd",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Classical Kamakura reflection recorded by Yoshida Kenko on lightness and shedding unnecessary clutter."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-honen-sleep",
+    "title": "Saint Honen's Answer on Sleep",
+    "author": "Japanese Wisdom Stories",
+    "content": "A serious young monk once approached the great priest Honen and confessed a persistent trouble: \"Master, whenever I sit chanting prayers, drowsiness overtakes me and I lose the blessing of my devotions. What austere discipline will keep me awake?\"\n\nHonen looked at him kindly and answered without hesitation: \"Pray while you are awake.\"\n\nKenko wrote admiringly that such plain words shine far brighter than complicated rules. Even better, Honen added to another questioner: if you still feel uncertain whether your quiet prayer finds Heaven when mind and breath grow calm, let your only certainty be sincere attention here and now — never forcing perfection in advance.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 39: The Rev. Honen's Maxims",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Short Zen-Pure Land teaching anecdote preserved in Tsurezuregusa."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-sleeping-priest-tree",
+    "title": "Asleep in the High Tree",
+    "author": "Japanese Wisdom Stories",
+    "content": "During the bustling May horse races at Kamo Shrine, so dense a crowd crushed around the course that a frail priest climbed high into the fork of a pine tree to watch from above.\n\nNo sooner had he settled upon a bough than weariness overcame him: his head nodded lower and lower until he was fast asleep, rocking precariously ten feet above the ground, waking just in time whenever he almost slipped off.\n\nBelow, the crowd roared with laughter. \"Look at that idiot priest snoring over a drop to break his neck!\" someone shouted.\n\nLooking down calmly from the branches, the priest replied: \"Laugh if you please — yet every single man and woman standing down there forgets how fast death can step beside them while they stare at races! Whose perch is really safer?\"\n\nSuddenly the jeering crowd fell silent. \"Why, he speaks the simple truth,\" they murmured, gazing quietly back at their own busy lives.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 41: At the Kamo Horse Races",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Kamakura anecdote by Yoshida Kenko reminding bystanders of hidden impermanence."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-bishop-nettle-tree",
+    "title": "Bishop Ryogaku and the Nettle Tree",
+    "author": "Japanese Wisdom Stories",
+    "content": "Bishop Ryogaku was a respected prelate, yet so quick-tempered that neighbours whispered behind their sleeves. Outside his temple gate grew a gnarled old nettle-tree (*enoki*), so villagers began jokingly referring to him as \"The Nettle-Tree Bishop.\"\n\n\"What disrespect!\" fumed Ryogaku when word reached his ears. Out came axes, and down crashed the innocent shade-tree! Still the townsfolk cheerfully dubbed him \"The Tree-Stump Bishop.\"\n\nBeside himself with rage, the Bishop hired laborers to dig out even the deepest roots, leaving only a muddy ditch full of rainwater along the path. Nodding amiably as they stepped round it, the villagers merely smiled and called him \"The Ditch-Side Bishop.\"",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 45: The Bishop of Nettle-Tree",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Classic humorous parable from Tsurezuregusa showing how fighting appearances only deepens them."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-old-nun-kusame",
+    "title": "The Old Nun's Charm",
+    "author": "Japanese Wisdom Stories",
+    "content": "On a mountain road in Tanba, a traveler walking behind an elderly nun heard her muttering softly at every third step: \"Kusame! Kusame! May he live long!\"\n\nCurious, he drew alongside and asked why a solitary pilgrim should keep repeating that word like a spell.\n\n\"Ah, sir,\" sighed the good old woman earnestly, \"people say a person sneezes when someone far away speaks ill of them — and a bad sneeze might steal their breath unless a blessing catches it in time! The young lord I nursed from childhood is now a high monk in the capital, and every time he might sneeze unattended, I walk here whispering blessings lest an ill wish touch him.\"\n\nAmazed by such simple, unselfish devotion — misguided yet luminous in tenderness — the traveler bowed silently as the little nun hurried up the road.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 47: An Aged Nun Saying Kusame",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Kenko's gentle vignette from Tsurezuregusa on humble devotion shining even through superstition."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-uji-water-wheel",
+    "title": "The Uji Water-Wheel",
+    "author": "Japanese Wisdom Stories",
+    "content": "When an Emperor wished to raise mountain river water into the gardens of his river-palace at Uji, grand engineers from the capital built a magnificent wooden water-wheel at huge expense. Everyone gathered admiring its carved spokes — yet when sluice-gates opened, the grand wheel groaned, shuddered, and refused to turn a single inch.\n\nSheepishly the officials sent for a plain local peasant-carpenter from nearby Uji village. Taking only his saw and mallet, the countryman reshaped a few rough paddles in an afternoon, dropped the simple wheel back into the current — and smoothly round it spun, pouring crystal water into every pond for years.\n\nWell may a person learn, wrote Kenko, that real mastery lives in quiet practice with the thing itself, not in grand reputations from afar.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 51: Making a Water-Wheel at Uji",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Tsurezuregusa anecdote praising practical craft and local experience over pretentious display."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-toasted-radishes",
+    "title": "The Magistrate's Toasted Radishes",
+    "author": "Japanese Wisdom Stories",
+    "content": "Morichika, High Judge of Tsukushi, had a lifelong faith in one humble remedy: eating two freshly toasted white radishes every morning as protection against all illness and ill fortune.\n\nYears later, when armed rebels surrounded his lonely mansion by night and Morichika faced certain death, two unfamiliar warriors suddenly vaulted into the courtyard, fought furiously at his side, and routed the attackers before bowing to take their leave.\n\n\"Who are you brave saviors?\" cried Morichika in astonishment. \"I have never seen your faces before!\"\n\n\"We are the two Toasted Radishes,\" they smiled gently, \"whom you have honoured with faithful trust every single morning for all these years\" — and stepping into the misty dark, vanished without a trace.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 68: Judge Morichika's Toasted Radishes",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Playful Kamakura tale recorded in Tsurezuregusa honoring simple faith and daily constancy."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-shosei-beans",
+    "title": "Shosei Shonin's Beans",
+    "author": "Japanese Wisdom Stories",
+    "content": "Shosei Shonin, a devout Tendai monk, was known throughout his monastery as \"The Boiled-Bean Saint\" because whenever someone showed him the black dot-mark on a bean-skin (*kuromame*), he bowed silently to remember his vows of purification.\n\nEven better was his farewell to possessions in old age. When he discovered that dried bean-pods rattled inside his sleeve, someone praised their homely sound — until Shosei sighed and gave even bean-pods away when they drew compliments to himself. When every ornament was gone, nothing stood between his plain life and peaceful silence.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 69: Shosei Shonin's Beans",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Brief Kamakura sketch from Tsurezuregusa on single-minded mindfulness."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-shoku-lame-horse",
+    "title": "Saint Shoku and the Lame Horse",
+    "author": "Japanese Wisdom Stories",
+    "content": "Priest Shoku of Koya Temple, though revered for learning, had a fiery temper. Walking down a steep path one afternoon, he met a servant boy urging forward a tired horse that stumbled on a bruised hoof.\n\n\"Fool!\" roared Shoku in righteous anger. \"Have you no pity for a lame animal?\"\n\nWithout raising his eyes or losing his calm, the stable-boy answered evenly: \"An animal with four legs may still stumble when the road is rough; a man of the Way ought never to lose his balance over a hot heart.\"\n\nStruck speechless by the boy's quiet mirror, Shoku bowed his shaved head low on the spot and apologized — remembering ever after that true gentleness judges its own anger first.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 106: Saint Shoku of Koya",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Classic Tsurezuregusa story on self-restraint and learning humility from a humble servant."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-two-boro-priests",
+    "title": "The Two Wandering Priests",
+    "author": "Japanese Wisdom Stories",
+    "content": "At Shukugawara stood a small temple where itinerant *boro-boro* begging monks gathered. One day a stranger stepped in and asked gravely: \"Does the honoured monk called Iro-oshi-bo dwell among you?\"\n\n\"I am he,\" replied an elderly mendicant calmly. \"And what name do you bear?\"\n\n\"I am Shirabonyu,\" answered the newcomer, his hand quiet at his sleeve. \"Not long ago my old teacher fell beneath your staff in a distant quarrel. Though we have renounced the world, a disciple cannot leave his master unavenged — come outside to the dry river-bed so none of the brothers be troubled.\"\n\nIro-oshi-bo nodded calmly without anger. \"Your resolve is just and fearless. Come, then — let us neither spare nor hold back a single stroke.\"\n\nTogether in silent courtesy the two monks walked down to the clear pebbles by the stream, drew their wooden staffs, and fought cleanly to the end without malice — leaving spectators amazed at courage so free from bitterness.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 115: The Boro-Boro Priests at Shukugawara",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Famous Kamakura story from Tsurezuregusa portraying austere samurai-monk honor and serene detachment."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-perseverance-youth",
+    "title": "The Trap of Eager Beginnings",
+    "author": "Japanese Wisdom Stories",
+    "content": "A student beginning a difficult art asked Yoshida Kenko why so many gifted beginners abandoned their study after two or three winters.\n\nBecause they think too well of themselves too soon, replied Kenko. A true apprentice begins clumsily and humbly, content to master a single plain stroke before imagining himself before an audience. Yet an impatient youth tries to copy the master's subtle flourishes at once, hates being seen practicing simple steps, and spends years hiding ignorance beneath clever talk — until grey hair finds him empty-handed.\n\nLearn one small thing faithfully when nobody is watching, and one day mastery greets you unasked.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 150: On Perseverance and Humble Practice",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Wisdom passage from Tsurezuregusa counseling patient groundwork over premature pride."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-preacher-horseback",
+    "title": "The Man Who Prepared Forever",
+    "author": "Japanese Wisdom Stories",
+    "content": "A country lad wished above all things to become an eloquent Buddhist preacher — yet felt ashamed of his rough rustic manners.\n\n\"First,\" he decided, \"a fine preacher must ride a horse gracefully when visiting noble patrons.\" So he spent ten years learning horsemanship. \"Next, he must be fit for refined banquets!\" So he studied singing, lute-playing, and court poetry for ten more years.\n\nBy the time he could gallop like a knight and compose flawless verses, old age crept into his bones, his teeth fell out, his voice grew thin — and he had never once opened a sutra to learn how to preach a single sermon.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 188: Preparing Too Late for the True Work",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Crisp satirical parable in Tsurezuregusa on postponing one's real work for lesser polish."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-nobutoki-bean-sauce",
+    "title": "Bean-Sauce by Torchlight",
+    "author": "Japanese Wisdom Stories",
+    "content": "When Hōjō Tokiyori was ruler of Japan in all his quiet humility, he once sent late at night for his trusted councillor Taira no Nobutoki. Putting on formal robes immediately, Nobutoki hurried through the silent gate — where he found the Regent seated alone beside a single plain charcoal brazier and an earthenware wine cup.\n\n\"Forgive me calling you at this hour,\" smiled Tokiyori warmly. \"I longed to share a cup of warm sake, yet felt lonely drinking without a friend. I sent boys searching the kitchen, and all they could find for our feast was a dab of leftover bean-paste scraped from a saucer.\"\n\nHolding up a splinter of pine for light, the Lord of the Empire scraped the plain miso carefully into two wooden bowls and passed one over with genuine delight — dining with his councillor far more happily than any feast of gold and pheasant.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 215: Taira no Nobutoki's Bean-Sauce Supper",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Historical Kamakura vignette in Tsurezuregusa celebrating frugality and unpretentious friendship."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-carving-the-carp",
+    "title": "Against Forced Cleverness",
+    "author": "Japanese Wisdom Stories",
+    "content": "A master chef famous across Kyoto for slicing raw carp cleanly on celebratory trays was once pressed at a banquet to display his art. Calmly laying his knife beside the dish, he answered: \"Every day I slice fish well enough — only never force a trick simply to please strangers.\"\n\nKenko praised that restraint as true refinement. In conversation, in art, and in virtue, nothing spoils grace faster than straining to seem clever or forcing a sharp jest. Leave something unspoken, move slowly, and natural beauty appears of itself.",
+    "source": {
+      "tradition": "Japanese Classical Essays & Wisdom Anecdotes (Kamakura Period)",
+      "book": "The Miscellany of a Japanese Priest: Being a Translation of Tsure-Zure Gusa",
+      "authorOrCompiler": "Yoshida Kenko (c. 1283–1350)",
+      "translator": "William N. Porter (1849–1929)",
+      "publication": "Humphrey Milford / Oxford University Press, London, 1914 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/miscellanyofjapa00yosh",
+      "storyRef": "Section 231: Against Forced Wit and Display",
+      "copyright": "Public domain worldwide (Yoshida Kenko d. 1350; William N. Porter d. 1929 — published 1914; US & India life+60 expired)",
+      "attributionNote": "Reflection from Tsurezuregusa praising quiet restraint over anxious showing off."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "japanese-badgers-money",
+    "title": "The Badger's Money",
+    "author": "Japanese Wisdom Stories",
+    "content": "Once in Hitachi lived a simple old hermit priest, neither learned nor wealthy, who chanted his prayers alone night and morning while kind villagers shared rice and patched his leaking thatch.\n\nOne freezing winter midnight a voice tapped softly outside: \"Your Reverence, let me warm myself by your coals!\" Opening the door, the priest found a shivering badger curled in the snow. Pitying its plight, he spread dry straw beside the hearth — and night after night all winter the shy creature returned to sleep quietly by the fire while the priest chanted softly over his beads.\n\nYears went by until one spring evening, noticing the old priest look wistfully toward his hearth, the badger asked his secret wish. \"Why, to offer three bright gold coins at the great temple before I die,\" smiled the priest — \"not that a poor hermit expects ever to hold three pieces of gold!\"\n\nVanishing without a sound, the badger slipped back months later and dropped three gleaming new gold pieces straight from distant mines across the threshold — asking only that the good priest never expose its hiding-place, so the wild creature might still creep indoors to warm its paws beside him through winter nights to come.",
+    "source": {
+      "tradition": "Japanese Traditional Folklore & Popular Teaching Sermons",
+      "book": "Tales of Old Japan",
+      "authorOrCompiler": "Traditional Japanese stories and Kyu-o's Shingaku sermons; compiled by A. B. Mitford (Lord Redesdale, 1837–1916)",
+      "translator": "Algernon Bertram Mitford",
+      "publication": "Macmillan & Co., London, 1871 (Project Gutenberg eBook #13015)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/13015",
+      "storyRef": "The Badger's Money (Tales of Old Japan)",
+      "copyright": "Public domain worldwide (A. B. Mitford d. 1916 — published 1871; US & India life+60 expired)",
+      "attributionNote": "Warm Japanese folk tale on mutual gratitude between a gentle hermit and a wild creature."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-grateful-foxes",
+    "title": "The Grateful Foxes",
+    "author": "Japanese Wisdom Stories",
+    "content": "Two friends gathering spring ferns on a hillside saw three village boys seize a helpless fox cub to sell for stew. Stepped forward the kinder merchant and paid five hundred cash — twice the boys' price — gently dabbed wild healing herb onto the cub's bruised paw, and released it back toward its trembling parents watching among the straw stacks.\n\nHis companion teased him for wasting good coin over a wild fox, until seeing his friend's earnest compassion made him apologize in shame.\n\nMonths later the merchant's beloved only son fell gravely ill, and doctors shook their heads: \"Only fresh fox's liver can save him!\" Yet the heartbroken father stood firm: \"Even though my son should die before my eyes, I will never cause an innocent fox to be killed!\"\n\nLate that night a quiet messenger arrived bearing the exact medicine on a clean tray, and the boy recovered miraculously by dawn. Waking weeping beside his wife, the merchant confessed what had visited him in sleep: the mother vixen had wept at his pillowside, whispering that she and her mate had sacrificed their own cub — the very creature he had once saved — to repay his mercy life for life.",
+    "source": {
+      "tradition": "Japanese Traditional Folklore & Popular Teaching Sermons",
+      "book": "Tales of Old Japan",
+      "authorOrCompiler": "Traditional Japanese stories and Kyu-o's Shingaku sermons; compiled by A. B. Mitford (Lord Redesdale, 1837–1916)",
+      "translator": "Algernon Bertram Mitford",
+      "publication": "Macmillan & Co., London, 1871 (Project Gutenberg eBook #13015)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/13015",
+      "storyRef": "The Grateful Foxes (Tales of Old Japan)",
+      "copyright": "Public domain worldwide (A. B. Mitford d. 1916 — published 1871; US & India life+60 expired)",
+      "attributionNote": "Poignant Edo-era moral tale on compassion and tragic gratitude."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-reclaiming-lost-soul",
+    "title": "Searching for the Lost Heart",
+    "author": "Japanese Wisdom Stories",
+    "content": "\"If a man loses a stray dog or a pet hen, he turns the neighborhood upside down until he finds it,\" taught the preacher Kiu-ō. \"Yet if he loses his own true heart, he never even thinks to look!\"\n\nSuppose a tortoiseshell cat stays out past supper: straight across the lane runs its owner peering under porches — \"Neighbour, has my kitten stepped inside?\" Yet when greed, anger, or pride carries off our own peace of mind, we blame parents, neighbours, or heaven itself instead of turning one quiet glance inward.\n\nRemember the farmer whose pampered son squandered his birthright in riotous taverns until the father reached for his seal to disinherit him forever. Up stood his quiet old wife weeping: \"Husband, fifty years we lived together and never have I asked one boon. If we cast off our own blood and adopt a stranger who ruins our home, how bitter will that sorrow be? Better let our own child beggar us, and let us walk out together seeking our lost boy with bare feet!\"\n\nSilently the old father slipped the seal back into his leather purse, tearing up the decree — for mercy waits patiently for every straying heart to come home.",
+    "source": {
+      "tradition": "Japanese Traditional Folklore & Popular Teaching Sermons",
+      "book": "Tales of Old Japan",
+      "authorOrCompiler": "Traditional Japanese stories and Kyu-o's Shingaku sermons; compiled by A. B. Mitford (Lord Redesdale, 1837–1916)",
+      "translator": "Algernon Bertram Mitford",
+      "publication": "Macmillan & Co., London, 1871 (Project Gutenberg eBook #13015)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/13015",
+      "storyRef": "Japanese Sermons: Kiu-ō, Vol. I, Sermon II (On Reclaiming Lost Souls)",
+      "copyright": "Public domain worldwide (A. B. Mitford d. 1916 — published 1871; US & India life+60 expired)",
+      "attributionNote": "Shingaku teaching discourse translated by A. B. Mitford blending everyday humor and parental love."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-bent-third-finger",
+    "title": "The Bent Third Finger",
+    "author": "Japanese Wisdom Stories",
+    "content": "Mencius once observed — and Kiu-ō retold to his crowded Tokyo hall — how strangely human beings measure harm.\n\nLook at your fourth finger, the little nameless one between middle and pinkie. You cannot grip a sword with it, scratch an itch with it, or test the heat of bathwater with it. If it curls crooked so it cannot straighten, it causes not one throb of pain — yet should you hear of a clever surgeon a thousand miles off who can set a bent finger right, you will pack sandals and travel mountains just so your hand does not look odd beside your neighbours'.\n\nWhat care we lavish upon a cut knee, a mild chill, or a crooked knuckle! Yet when the heart — true sovereign lord of the entire body — bends crooked with envy, spite, or cold selfishness, we shrug and leave it crippled year after year, simply because crooked hearts hide softly beneath clothes where neighbours cannot stare.",
+    "source": {
+      "tradition": "Japanese Traditional Folklore & Popular Teaching Sermons",
+      "book": "Tales of Old Japan",
+      "authorOrCompiler": "Traditional Japanese stories and Kyu-o's Shingaku sermons; compiled by A. B. Mitford (Lord Redesdale, 1837–1916)",
+      "translator": "Algernon Bertram Mitford",
+      "publication": "Macmillan & Co., London, 1871 (Project Gutenberg eBook #13015)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/13015",
+      "storyRef": "Japanese Sermons: Kiu-ō, Vol. I, Sermon III (On the Bent Third Finger)",
+      "copyright": "Public domain worldwide (A. B. Mitford d. 1916 — published 1871; US & India life+60 expired)",
+      "attributionNote": "Humorous Shingaku moral reflection comparing cosmetic vanity to inward neglect."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-mirror-and-bell",
+    "title": "Of a Mirror and a Bell",
+    "author": "Japanese Wisdom Stories",
+    "content": "Centuries ago, priests at Mugenzan Temple asked every devout woman in the district to donate an old bronze mirror to melt down into a great temple bell.\n\nHundreds of polished mirrors poured in, among them one precious family heirloom offered reluctantly by a young farmer's wife. Almost as soon as she placed it on the temple heap, regret stung her heart: she remembered the happy faces of her mother and grandmother reflected in that smooth metal, and silently wished she had kept it back.\n\nWhen the master founder heaped all mirrors into his glowing furnace, every mirror melted evenly into molten bronze — save one! That single mirror floated cold and unbroken on the bubbling fire, refusing to fuse until the ashamed giver learned how her secret stinginess held it apart. Overcome with remorse, she drowned herself in grief; yet before leaving the temple, the great Mugen-Kané bell earned a strange legend: whoever struck it wishing selfish gold gained wealth only by losing every joy of soul — while pure giving needed no bell at all.",
+    "source": {
+      "tradition": "Japanese Buddhist & Folk Legends",
+      "book": "Kwaidan: Stories and Studies of Strange Things",
+      "authorOrCompiler": "Traditional Japanese legends; retold by Lafcadio Hearn (Koizumi Yakumo, 1850–1904)",
+      "translator": "Lafcadio Hearn",
+      "publication": "Houghton, Mifflin and Company, Boston, 1904 (Project Gutenberg eBook #1210)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1210",
+      "storyRef": "Kwaidan: Of a Mirror and a Bell",
+      "copyright": "Public domain worldwide (Lafcadio Hearn d. 1904 — published 1904; US & India life+60 expired)",
+      "attributionNote": "Lafcadio Hearn's retelling of the Enshu temple legend contrasting half-hearted offerings with pure detachment."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-mimi-nashi-hoichi",
+    "title": "Hōïchi the Earless",
+    "author": "Japanese Wisdom Stories",
+    "content": "Blind Hōïchi lived at Amidaji Temple by the Straits of Shimonoseki, famed across western Japan for chanting the tragic fall of the Heiké warriors upon his biwa lute.\n\nOne summer night while the priest was away, a stern armored samurai stepped out of the garden mist and led Hōïchi to a silent, grand hall where unseen lords wept aloud at his song of Dan-no-ura. Night after night he stole out at the stranger's call, growing paler until a temple acolyte followed him through the rain — and found the blind musician sitting alone amidst mossy Heiké gravestones, strumming furiously while blue ghost-fires flickered around his knees!\n\nDetermined to save his friend, the priest painted sacred sutra-script over every inch of Hōïchi's skin, charging him to sit dead silent when midnight came — invisible to ghostly eyes. That night the fierce retainer groped through the dark porch, finding no human form anywhere until he spotted two uncovered ears: the hasty acolyte had forgotten to paint behind them!\n\nTorn away in silence without one cry from Hōïchi, those ears broke the haunting forever — leaving \"Hōïchi the Earless\" famous across the provinces for calm courage that outlasted terror.",
+    "source": {
+      "tradition": "Japanese Buddhist & Folk Legends",
+      "book": "Kwaidan: Stories and Studies of Strange Things",
+      "authorOrCompiler": "Traditional Japanese legends; retold by Lafcadio Hearn (Koizumi Yakumo, 1850–1904)",
+      "translator": "Lafcadio Hearn",
+      "publication": "Houghton, Mifflin and Company, Boston, 1904 (Project Gutenberg eBook #1210)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1210",
+      "storyRef": "Kwaidan: The Story of Mimi-Nashi-Hōïchi",
+      "copyright": "Public domain worldwide (Lafcadio Hearn d. 1904 — published 1904; US & India life+60 expired)",
+      "attributionNote": "Concise retelling of one of Japan's best-known traditional tales in Lafcadio Hearn's Kwaidan."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-jikininki",
+    "title": "Jikininki",
+    "author": "Japanese Wisdom Stories",
+    "content": "Traveling through misty Mino mountains, the Zen master Musō Kokushi sought shelter in a lonely hilltop hermitage whose aged priest turned him coldly away toward the valley village below.\n\nWelcomed kindly at the headman's house after a death in the family, Musō stayed behind alone while all villagers fled the valley before midnight according to ancient custom, leaving the monk to chant quiet prayers beside the corpse. In the dead hush of night a vast, silent shadow slipped through the room, devoured corpse and temple offerings alike, and dissolved into darkness.\n\nDawn brought weeping thanks from the returning villagers — and climbing back up the lonely hill to question the rude hermit, Musō heard his trembling confession. Centuries before, he had been the sole priest serving those scattered hills, chanting solemn funeral rites purely as a trade for rice and robes without a spark of compassion or faith. For that hollow piety he had been reborn as a *jikininki* — condemned to hunger endlessly over the graves he once neglected.\n\nPleading softly for merciful prayers to free him, the phantom and his rotting hut melted into mountain grass beside an ancient moss-grown priest's stone, leaving Musō kneeling in silence beneath the pine wind.",
+    "source": {
+      "tradition": "Japanese Buddhist & Folk Legends",
+      "book": "Kwaidan: Stories and Studies of Strange Things",
+      "authorOrCompiler": "Traditional Japanese legends; retold by Lafcadio Hearn (Koizumi Yakumo, 1850–1904)",
+      "translator": "Lafcadio Hearn",
+      "publication": "Houghton, Mifflin and Company, Boston, 1904 (Project Gutenberg eBook #1210)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1210",
+      "storyRef": "Kwaidan: Jikininki",
+      "copyright": "Public domain worldwide (Lafcadio Hearn d. 1904 — published 1904; US & India life+60 expired)",
+      "attributionNote": "Buddhist cautionary legend of empty ritual versus sincere compassion, retold by Lafcadio Hearn."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-story-o-tei",
+    "title": "The Promise of O-Tei",
+    "author": "Japanese Wisdom Stories",
+    "content": "Betrothed in childhood in old Echizen, young physician Nagao Chōsei knelt weeping at the bedside of his gentle fifteen-year-old bride O-Tei, sinking fast with fever.\n\n\"Do not grieve,\" whispered O-Tei serenely. \"With this fragile body I could only bring you sorrow — let us part kindly now, for I believe we shall meet again upon this earth.\" Gently Nagao dipped his brush and wrote a solemn pledge to marry her should she ever return, sealing the slip inside the family shrine beside her wooden memorial tablet.\n\nSeventeen long years passed. Traveling on duty far in Ikao, Nagao stopped at a mountain inn where a young serving girl glided softly in with warm tea. One glance at her serene face stopped his breath — every turn of head, every quiet movement revived his lost youth.\n\n\"Forgive my boldness,\" faltered Nagao gently, \"from what town do you come, and what is your name?\"\n\nLooking up, the girl answered instantly in the unforgotten voice of seventeen years ago: \"My name is O-Tei, and you are Nagao Chōsei of Echigo. Because of the sealed promise beside my tablet, I came back.\" Before his eyes she fainted softly; waking with no memory of that old life, she married Nagao in quiet joy — love remembering deeper than memory itself.",
+    "source": {
+      "tradition": "Japanese Buddhist & Folk Legends",
+      "book": "Kwaidan: Stories and Studies of Strange Things",
+      "authorOrCompiler": "Traditional Japanese legends; retold by Lafcadio Hearn (Koizumi Yakumo, 1850–1904)",
+      "translator": "Lafcadio Hearn",
+      "publication": "Houghton, Mifflin and Company, Boston, 1904 (Project Gutenberg eBook #1210)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1210",
+      "storyRef": "Kwaidan: The Story of O-Tei",
+      "copyright": "Public domain worldwide (Lafcadio Hearn d. 1904 — published 1904; US & India life+60 expired)",
+      "attributionNote": "Tender Japanese tale of devotion beyond forgetfulness from Kwaidan."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-riki-baka",
+    "title": "Riki the Simple",
+    "author": "Japanese Wisdom Stories",
+    "content": "Neighbors in Tokyo called him *Riki-Baka* — Simple Riki — for though tall and strong at sixteen, his gentle mind had stayed happy at the age of two, delighting to ride a wooden broomstick up and down the sunny lane with ringing laughter.\n\nEveryone loved harmless Riki, even the writer whose dusty gate he trotted past every morning, until illness swept him quietly away one autumn leaving his poor mother mourning by his small cedar woodmarker.\n\nMonths later, two messengers in silk livery knocked timidly at the widow's door. In a wealthy noble household across town, a newborn heir had opened tiny clenched fists revealing two clear ink-like characters stamped naturally across his palm: *Riki-Baka*! Consulting wise monks, the startled family learned of the simple, pure-hearted lad recently buried at Zendōji.\n\n\"Give us a pinch of clay from his grave,\" requested the servants bowing low with a generous gift for the lonely mother, \"not out of anger — only to wash away the old nickname from our child's tender palm while honoring the gentle spirit who came to us.\"",
+    "source": {
+      "tradition": "Japanese Buddhist & Folk Legends",
+      "book": "Kwaidan: Stories and Studies of Strange Things",
+      "authorOrCompiler": "Traditional Japanese legends; retold by Lafcadio Hearn (Koizumi Yakumo, 1850–1904)",
+      "translator": "Lafcadio Hearn",
+      "publication": "Houghton, Mifflin and Company, Boston, 1904 (Project Gutenberg eBook #1210)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1210",
+      "storyRef": "Kwaidan: Riki-Baka",
+      "copyright": "Public domain worldwide (Lafcadio Hearn d. 1904 — published 1904; US & India life+60 expired)",
+      "attributionNote": "Compassionate Tokyo sketch by Lafcadio Hearn reflecting Japanese folk tenderness toward innocence and rebirth."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-urashima-taro",
+    "title": "Urashima Taro and the Jewel Box",
+    "author": "Japanese Wisdom Stories",
+    "content": "Gentle young fisherman Urashima Taro once saved a helpless sea-tortoise from teasing village boys on the beach of Tango, releasing it kindly back into the waves.\n\nNext morning the giant tortoise rose from blue water and bore Urashima deep beneath the ocean to the luminous Dragon Palace, where the grateful Sea King's lovely daughter welcomed him in endless spring. Three blissful years slipped past before homesickness stirred his heart: \"Let me return just once to visit my aged mother!\"\n\nReluctantly the Princess placed a lacquered jewel box tied with red silk cord into his hand: \"Keep this token safely, yet never untie the cord — or you shall never step back inside our palace!\"\n\nStepping back onto Tango beach, Urashima rubbed his eyes in bewilderment: new pines shaded unfamiliar huts, his cottage had vanished, and an old villager scratched his grey beard hearing his father's name — \"Why, Urashima Taro drowned three hundred years ago!\" Shattered with loneliness, the young fisher broke his vow and lifted the box lid. Out drifted three soft wisps of purple mist over the tide — and instantly Urashima's dark hair bleached snowy white as three centuries reclaimed him on the sand.",
+    "source": {
+      "tradition": "Japanese Classical Folklore",
+      "book": "Japanese Fairy Tales",
+      "authorOrCompiler": "Traditional Japanese folktales; compiled and retold by Yei Theodora Ozaki (1870–1932)",
+      "translator": "Yei Theodora Ozaki",
+      "publication": "A. L. Burt Company, New York, 1908 (Project Gutenberg eBook #4018)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4018",
+      "storyRef": "Story of Urashima Taro, the Fisher Lad",
+      "copyright": "Public domain worldwide (Yei Theodora Ozaki d. 1932 — published 1908; US & India life+60 expired)",
+      "attributionNote": "Classic Japanese legend of kindness, nostalgia, and the swiftness of time, compiled by Yei Theodora Ozaki."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "japanese-mirror-matsuyama",
+    "title": "The Mirror of Matsuyama",
+    "author": "Japanese Wisdom Stories",
+    "content": "In peaceful Echigo long ago, a merchant returned from Kyoto bringing his beloved wife a marvel unseen in rural villages: a polished metal mirror. Putting it carefully aside, the joyful mother treasured it until grave sickness struck her down. Calling her weeping little daughter to her bedside, she whispered: \"Keep this mirror hidden under your pillow; whenever loneliness grips you, look inside its glass, and there you will see me always!\"\n\nAfter her mother passed away, the girl knelt quietly every morning gazing into the bright bronze disk, comforted by the gentle, familiar eyes smiling back at her. Years later, when her father married again, a jealous stepmother spied her kneeling before the mirror and accused her wildly of hiding an image to cast magic spells.\n\nDeeply pained, the father questioned his daughter, who silently drew out her dead mother's gift and whispered how looking at her own face helped her see her mother's tender likeness and remember every kind lesson she had left behind.\n\nTears blinded both father and stepmother; bowing deeply, the remorseful stepmother begged forgiveness — and from that morning onward cherished her stepdaughter with genuine love.",
+    "source": {
+      "tradition": "Japanese Classical Folklore",
+      "book": "Japanese Fairy Tales",
+      "authorOrCompiler": "Traditional Japanese folktales; compiled and retold by Yei Theodora Ozaki (1870–1932)",
+      "translator": "Yei Theodora Ozaki",
+      "publication": "A. L. Burt Company, New York, 1908 (Project Gutenberg eBook #4018)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4018",
+      "storyRef": "The Mirror of Matsuyama: A Story of Old Japan",
+      "copyright": "Public domain worldwide (Yei Theodora Ozaki d. 1932 — published 1908; US & India life+60 expired)",
+      "attributionNote": "Beloved Japanese tale celebrating filial memory, gentleness, and quiet reconciliation."
+    },
+    "category": "mid"
   }
 ];

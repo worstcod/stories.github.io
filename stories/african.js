@@ -474,5 +474,480 @@ const STORIES_AFRICAN = [
       "copyright": "Public domain worldwide (published 1910; James A. Honey d. 1924 — US & India life+60 expired)",
       "attributionNote": "Southern African animal tale explaining why ants tirelessly carry burdens in single file."
     }
+  },
+  {
+    "id": "african-efik-magic-drum",
+    "title": "The King's Magic Drum",
+    "author": "African Folktales",
+    "content": "In olden times King Efriam Duke of Calabar owned a wonderful drum. Whenever enemies threatened war, he invited them into his compound and beat the drum; instantly long tables appeared piled high with roast fish, yams, soup, and palm wine, so rivals feasted and went home in peace. Only one secret taboo guarded the gift: if the drum's owner ever stepped over a stick on the path, the feast turned foul and three hundred masked Egbo spirits would burst out with whips.\n\nOne morning a palm nut fell from the tree where Tortoise was cutting lunch, and the queen gave the stray nut to her crying child. Seeing his chance, Tortoise accused the palace of theft and refused cloth, brass rods, or palm oil until the king reluctantly yielded his magic drum — saying nothing of its dangerous condition.\n\nTortoise carried the prize home in triumph. Soon he stopped farming altogether, grew idle and boastful, and drank too much palm wine. Staggering home one evening from a feast, he stepped carelessly across a fallen branch in the dark.\n\nNext morning, when he summoned all the hungry animals and beat the drum to show off, armed Egbo spirits poured forth and whipped host and guests alike! Humiliated, Tortoise gave the drum back and sought refuge under a magical foo-foo tree — until someone broke its taboo too, turning all the forest into thorny tie-tie palm where tortoises still shelter today.",
+    "source": {
+      "tradition": "West African Folklore (Efik / Ibibio, Southern Nigeria)",
+      "book": "Folk Stories from Southern Nigeria, West Africa",
+      "authorOrCompiler": "Traditional Efik and Ibibio oral tales; recorded and edited by Elphinstone Dayrell (1869–1917)",
+      "translator": "Elphinstone Dayrell",
+      "publication": "Longmans, Green and Co., London, 1910 (Project Gutenberg eBook #34655)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34655",
+      "storyRef": "Story IV: The King's Magic Drum",
+      "copyright": "Public domain worldwide (Elphinstone Dayrell d. 1917 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Efik/Ibibio cautionary tale on greed, boasting, and hidden taboos from Southern Nigeria."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-efik-disobedient-daughter",
+    "title": "The Girl Who Married a Skull",
+    "author": "African Folktales",
+    "content": "Proud Afiong of Cobham Town turned away every honest suitor her parents brought, declaring she would marry only the handsomest stranger alive.\n\nHearing of her vanity in Spirit Land, a Skull resolved to win her. Calling on his friends, he borrowed a fine head from one, strong shoulders from another, graceful limbs from a third, and handsome skin from a fourth, until he strode into Cobham market looking like a prince.\n\nDazzled at first sight, Afiong ignored her parents' pleas and followed him home toward his distant country. Along the road, one by one his friends reclaimed what belonged to them — first the legs, then the strong arms, then the smooth skin — until Afiong found herself beside a hollow white Skull.\n\nIn Spirit Land the Skull's kindly mother took pity on the frightened bride and warned her to slip away at dawn, entrusting her to the gentle breeze after storms passed. Carried safely back outside her own parents' compound, Afiong was welcomed home with tears, dancing, and forgiveness — wiser at last about smooth appearances.",
+    "source": {
+      "tradition": "West African Folklore (Efik / Ibibio, Southern Nigeria)",
+      "book": "Folk Stories from Southern Nigeria, West Africa",
+      "authorOrCompiler": "Traditional Efik and Ibibio oral tales; recorded and edited by Elphinstone Dayrell (1869–1917)",
+      "translator": "Elphinstone Dayrell",
+      "publication": "Longmans, Green and Co., London, 1910 (Project Gutenberg eBook #34655)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34655",
+      "storyRef": "Story VIII: The Disobedient Daughter Who Married a Skull",
+      "copyright": "Public domain worldwide (Elphinstone Dayrell d. 1917 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Traditional Efik/Ibibio tale warning young listeners against vanity and judging by outward show."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-efik-worms-underground",
+    "title": "Why the Worms Live Underneath the Ground",
+    "author": "African Folktales",
+    "content": "When King Eyo ruled over both people and beasts in Calabar, he gave grand feasts in his palaver house where guests stood to make proud speeches after drinking palm wine.\n\nOne evening the chief of the driver ants boasted loudly that his warriors feared nothing on earth, not even the elephant — and poured particular scorn upon the earthworms, calling them soft, helpless wrigglers.\n\nStung by the insult, the worms demanded satisfaction. King Eyo appointed the third morning for both nations to settle the dispute fairly on the open road.\n\nAt dawn the driver ants marched out in endless living columns, scouts ahead and millions massed in tight brown ribbons behind. When the two sides met, the worms struck bravely at first, yet were quickly overwhelmed by countless sharp pincers until the few battered survivors burrowed deep beneath the cool soil for safety.\n\nEver since King Eyo's judgment, worms stay safely hidden underground — and even after warm rain brings them up for air, they dive back beneath the earth the moment footsteps draw near.",
+    "source": {
+      "tradition": "West African Folklore (Efik / Ibibio, Southern Nigeria)",
+      "book": "Folk Stories from Southern Nigeria, West Africa",
+      "authorOrCompiler": "Traditional Efik and Ibibio oral tales; recorded and edited by Elphinstone Dayrell (1869–1917)",
+      "translator": "Elphinstone Dayrell",
+      "publication": "Longmans, Green and Co., London, 1910 (Project Gutenberg eBook #34655)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34655",
+      "storyRef": "Story XIII: Why the Worms Live Underneath the Ground",
+      "copyright": "Public domain worldwide (Elphinstone Dayrell d. 1917 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Efik/Ibibio explanatory tale contrasting proud strength with survival."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-efik-elephant-small-eyes",
+    "title": "Why Worms Are Blind and Elephants Have Small Eyes",
+    "author": "African Folktales",
+    "content": "In days when King Ambo's feasts fed the whole animal kingdom, giant Elephant used to gobble far more than his share — while boasting eyes as huge as calabash bowls.\n\nCunning Tortoise decided to teach the glutton a lesson. Slipping roasted palm kernels and dried shrimps into his pouch, he visited Elephant's house, shut one eye tight, and began crunching loudly with delight.\n\n\"What delicious thing are you eating?\" asked hungry Elephant.\n\n\"My own right eyeball!\" sighed Tortoise, squinting painfully. \"Hurts a little, yet tastes sweeter than honey!\"\n\nGreedy Elephant begged Tortoise to scoop out one of his own huge eyes so he might taste such a delicacy. Tortoise climbed up, deftly removed one eye, and popped roasted kernels and shrimps straight into Elephant's mouth — which tasted so good that Elephant soon demanded the second eye be scooped out too!\n\nNow totally blind, Elephant blundered roaring through the forest until humble little Worm wriggled politely past. \"Good friend,\" begged Elephant, \"I have mislaid my eyes. Lend me yours until next market-day!\" Flattered to oblige a giant, Worm handed over his tiny eyes. Once inside Elephant's huge sockets, the flesh closed tight forever — leaving Worm blind beneath the earth and giant Elephant squinting through tiny eyes ever since.",
+    "source": {
+      "tradition": "West African Folklore (Efik / Ibibio, Southern Nigeria)",
+      "book": "Folk Stories from Southern Nigeria, West Africa",
+      "authorOrCompiler": "Traditional Efik and Ibibio oral tales; recorded and edited by Elphinstone Dayrell (1869–1917)",
+      "translator": "Elphinstone Dayrell",
+      "publication": "Longmans, Green and Co., London, 1910 (Project Gutenberg eBook #34655)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34655",
+      "storyRef": "Story XIV: The Elephant and the Tortoise; or, Why the Worms Are Blind and Why the Elephant Has Small Eyes",
+      "copyright": "Public domain worldwide (Elphinstone Dayrell d. 1917 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Traditional Efik/Ibibio trickle story on greed and misplaced flattery."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-efik-hawk-chickens",
+    "title": "Why a Hawk Kills Chickens",
+    "author": "African Folktales",
+    "content": "Long ago a sharp-eyed hawk hovering high above a farmyard caught sight of a handsome young hen pecking grain near her parents' fence. Swooping down gently onto the rail, he whistled his finest courtship song, paid her father a generous bride-price of golden corn, and carried his bride home.\n\nBefore many weeks passed, however, a bold young rooster from her native village discovered where she lived. Coming softly at dawn, he flapped his wings and crowed so sweetly that the young hen forgot her vows and strutted joyfully homeward behind him.\n\nHigh in the clouds, Hawk missed nothing. Furious, he flew straight to Calabar to lay his complaint before the king.\n\nSummoning the hen's parents, the king ordered them to repay every grain of corn they had accepted as dowry. \"Alas, we are too poor!\" they pleaded. \"Our stores are empty!\"\n\nThen the king delivered judgment: since the family could neither keep their promise nor return the bride-price, Hawk might carry off any young chick of the rooster's brood whenever he found one unprotected — which is why hens still gather their chicks beneath their wings whenever a shadow sweeps across the yard.",
+    "source": {
+      "tradition": "West African Folklore (Efik / Ibibio, Southern Nigeria)",
+      "book": "Folk Stories from Southern Nigeria, West Africa",
+      "authorOrCompiler": "Traditional Efik and Ibibio oral tales; recorded and edited by Elphinstone Dayrell (1869–1917)",
+      "translator": "Elphinstone Dayrell",
+      "publication": "Longmans, Green and Co., London, 1910 (Project Gutenberg eBook #34655)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34655",
+      "storyRef": "Story XV: Why a Hawk Kills Chickens",
+      "copyright": "Public domain worldwide (Elphinstone Dayrell d. 1917 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Traditional Efik/Ibibio fable explaining a familiar sight through broken marriage custom."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-efik-thunder-lightning",
+    "title": "Why Thunder and Lightning Live in the Sky",
+    "author": "African Folktales",
+    "content": "Long ago Thunder and Lightning lived right upon the earth among townsfolk. Thunder was a grave old mother sheep, and Lightning was her hot-tempered son, a ram.\n\nWhenever young Ram flew into a rage, he charged wildly through the lanes — scorching roofs, snapping mango trees, trampling cornfields, and frightening everyone half out of their wits. Behind him ran old Mother Sheep, rumbling in her deep voice to scold him and call him back, yet Ram never minded a word she said.\n\nAt first the king moved mother and son to the lonely edge of town. Still the angry ram set dry grass blazing and burned whole farms. At last, losing patience with daily petitions from ruined villagers, the king banished both Mother Sheep and her fiery son off the earth altogether and ordered them to dwell high in the sky.\n\nThere they still abide: whenever Ram strikes out in temper, you see the flash down here on earth and hear old Mother Sheep thundering behind him to hold back — though when she has wandered too far to hear, silent lightning flickers alone across the dark.",
+    "source": {
+      "tradition": "West African Folklore (Efik / Ibibio, Southern Nigeria)",
+      "book": "Folk Stories from Southern Nigeria, West Africa",
+      "authorOrCompiler": "Traditional Efik and Ibibio oral tales; recorded and edited by Elphinstone Dayrell (1869–1917)",
+      "translator": "Elphinstone Dayrell",
+      "publication": "Longmans, Green and Co., London, 1910 (Project Gutenberg eBook #34655)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34655",
+      "storyRef": "Story XIX: The Story of the Lightning and the Thunder",
+      "copyright": "Public domain worldwide (Elphinstone Dayrell d. 1917 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Traditional Efik/Ibibio nature myth recorded in Southern Nigeria."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-efik-bush-cow-elephant",
+    "title": "Why the Bush Cow and the Elephant Are Enemies",
+    "author": "African Folktales",
+    "content": "Bush Cow and Elephant could never agree on which of them was stronger. Whenever boastful Elephant trumpeted about his size, tough little Bush Cow lowered his horns in fury, until both brought their quarrel before the head chief.\n\n\"Let there be an open trial,\" ruled the chief. \"Meet at the market square on market-day so all people may judge fairly.\"\n\nInstead of waiting until the square opened, angry Bush Cow trotted out at daybreak along the main footpath, roaring and pawing red dust into the air, stopping every frightened trader to ask whether they had passed \"the Big One.\"\n\nWhen Elephant crashed through the trees trumpeting in answer, both beasts charged headlong right across the crowded highway — tearing bushes, flattening baskets, and scattering market-goers in terror.\n\nA chattering monkey leaped from tree to tree into town and warned the chief that the road was blocked by war. Out strode the enraged chief with poisoned arrows, striking both brawlers for breaking the king's peace. Since neither beast lived to win the match, elephants and bush cows remain bitter rivals — though nowadays they keep their fights hidden deep inside the forest.",
+    "source": {
+      "tradition": "West African Folklore (Efik / Ibibio, Southern Nigeria)",
+      "book": "Folk Stories from Southern Nigeria, West Africa",
+      "authorOrCompiler": "Traditional Efik and Ibibio oral tales; recorded and edited by Elphinstone Dayrell (1869–1917)",
+      "translator": "Elphinstone Dayrell",
+      "publication": "Longmans, Green and Co., London, 1910 (Project Gutenberg eBook #34655)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34655",
+      "storyRef": "Story XX: Why the Bush Cow and the Elephant Are Bad Friends",
+      "copyright": "Public domain worldwide (Elphinstone Dayrell d. 1917 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Efik/Ibibio cautionary tale on pride, broken peace, and public order."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-efik-cock-two-towns",
+    "title": "The Cock Who Divided Two Brothers",
+    "author": "African Folktales",
+    "content": "Half-brothers Ekpo and Etim ruled neighboring towns in wealth and harmony. Ekpo doted on a bold pet cock that flew onto his dinner table every day to peck beside his plate.\n\nA poor, envious busybody named Ama Ukwa hated seeing the brothers prosper together. One evening, when Ekpo hosted a joyful banquet for Etim, the tame cock hopped onto Etim's dish; Etim playfully bade a servant tie the bird safely at his house until morning. During the night, cunning Ama Ukwa crept out, twisted the story into an insult at Ekpo's gate, and told Etim his brother was marching with spears to seize his household.\n\nBy sunrise both towns met armed for battle, spilling blood across the clearing until the neighboring chiefs sent Egbo drums between the lines to halt the slaughter.\n\nThree days later at the council tree, the brothers told their tales side by side and saw at once how Ama Ukwa's whispered lies had armed them against their own kin. Refusing every ransom from his grieving father, the council executed the mischief-maker — and Ekpo sacrificed his beloved pet cock so no trifle might ever divide two brothers again.",
+    "source": {
+      "tradition": "West African Folklore (Efik / Ibibio, Southern Nigeria)",
+      "book": "Folk Stories from Southern Nigeria, West Africa",
+      "authorOrCompiler": "Traditional Efik and Ibibio oral tales; recorded and edited by Elphinstone Dayrell (1869–1917)",
+      "translator": "Elphinstone Dayrell",
+      "publication": "Longmans, Green and Co., London, 1910 (Project Gutenberg eBook #34655)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34655",
+      "storyRef": "Story XXI: The Cock Who Caused a Fight Between Two Towns",
+      "copyright": "Public domain worldwide (Elphinstone Dayrell d. 1917 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Traditional Efik/Ibibio story warning against envious talebearers who sow discord."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-swahili-lioness-antelope",
+    "title": "The Lioness and the Antelope",
+    "author": "African Folktales",
+    "content": "A fierce lioness once caught a young antelope alone on the open plain and stood ready to tear him apart. Quick-witted Antelope never trembled; instead he smiled warmly and called out, \"Welcome, cousin! Welcome home! Come rest by our house — my mother has prepared a feast of good meat for you!\"\n\nStartled and rather pleased by such polite hospitality, the lioness followed him back to his lair. Antelope darted inside and called to his mother in a clear loud voice so the lioness heard every word: \"Mother, cook plenty of meat at once — here is the very guest I promised!\"\n\nOut ran his brave mother, shouting boldly as though greeting a delicacy: \"Just what I wished for! Have you brought me a plump lioness's liver to eat?\" Hearing those terrifying words, the lioness spun round and bolted across the grass for her life!\n\nNext morning a passing snake teased her for fleeing two harmless antelopes, and offered to go back tied tail-to-tail with her so he could watch her feast. Still nervous, the lioness agreed. No sooner did Antelope see the pair trotting up than he shouted cheerfully: \"What's this, Uncle Snake? You promised to bring me a fat lioness — why bring such a skinny one?\" Terrified anew, the lioness bounded off across sharp stones, dragging the foolish snake behind her until nothing of him remained.",
+    "source": {
+      "tradition": "East African Folklore (Swahili / Zanzibar Coast)",
+      "book": "Swahili Tales, as Told by Natives of Zanzibar",
+      "authorOrCompiler": "Traditional Swahili oral storytellers of Zanzibar; collected and translated by Edward Steere (1828–1882)",
+      "translator": "Bishop Edward Steere",
+      "publication": "Bell and Daldy, London, 1870 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/swahilitalesasto00stee",
+      "storyRef": "The Lioness and the Antelope (pp. 435–438)",
+      "copyright": "Public domain worldwide (Edward Steere d. 1882 — published 1870; US & India life+60 expired)",
+      "attributionNote": "Swahili folk tale of quick-witted bluff defeating brute strength."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-swahili-cheat-and-porter",
+    "title": "The Three Words and the Fourth",
+    "author": "African Folktales",
+    "content": "A notorious cheat went into the Zanzibar bazaar, bought a heavy crate of delicate glassware, and hailed a porter. \"Brother,\" he purred, \"choose your reward: either ordinary coins today, or three pearls of worldly wisdom to guide your whole life.\"\n\nThinking himself sharp enough to gain rare knowledge, the porter hoisted the heavy crate. A third of the way down the dusty lane, sweat poured down his neck. \"Master,\" he panted, \"this load is crushing — give me the first word of wisdom!\"\n\n\"Never believe anyone who tells you slavery is better than freedom!\" declared the merchant.\n\nGlancing sideways, the porter realized he had struck a bargain with a skinflint, yet plodded patiently onward. Two-thirds home, he asked for the second word. \"Never believe anyone who says poverty is better than riches!\" came the smug reply.\n\nAt the merchant's very threshold, the weary porter stopped and requested his third jewel of wisdom before setting the load down. \"Never believe anyone who tells you hunger is better than a full belly!\"\n\n\"Step clear then, master!\" called the porter — lifted the heavy crate high overhead, and let it crash straight onto the cobblestones. As the cheat howled over his shattered glass, the porter bowed calmly: \"And if anyone ever tells you a single glass inside that box isn't broken — never believe him either!\"",
+    "source": {
+      "tradition": "East African Folklore (Swahili / Zanzibar Coast)",
+      "book": "Swahili Tales, as Told by Natives of Zanzibar",
+      "authorOrCompiler": "Traditional Swahili oral storytellers of Zanzibar; collected and translated by Edward Steere (1828–1882)",
+      "translator": "Bishop Edward Steere",
+      "publication": "Bell and Daldy, London, 1870 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/swahilitalesasto00stee",
+      "storyRef": "The Cheat and the Porter (Mtu Ayari na Hamali, pp. 411–414)",
+      "copyright": "Public domain worldwide (Edward Steere d. 1882 — published 1870; US & India life+60 expired)",
+      "attributionNote": "Swahili humorous tale turning a stingy trickster's empty proverbs back upon himself."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-swahili-hasseebu-snakes",
+    "title": "Hasseebu and the King of the Snakes",
+    "author": "African Folktales",
+    "content": "Left poor after his learned physician father died, kind-hearted Hasseebu went cutting firewood with four rough woodcutters. Sheltering under a cliff during a storm, Hasseebu tapped a hollow rock and uncovered an underground pit brimming with wild honey.\n\nFor months he climbed down daily to scoop honey while his comrades sold jars in town. When the pit stood nearly empty, the false friends pulled up the last bucket — and left Hasseebu trapped below, telling his grieving mother a lion had devoured him.\n\nNearly starving in the dark, Hasseebu noticed light filtering through a crack, dug free, and wandered into an underground hall ruled by the King of the Snakes. Hearing his sorrowful tale, the serpent king sheltered him kindly, and only asked one oath before sending him home: never bathe in crowded public baths, for the Sultan lay ill and a wicked Vizier sought the Serpent King's flesh as a cure — and Hasseebu bore a telltale mark upon his chest.\n\nDays after returning home to his joyful mother, Hasseebu forgot his vow, bathed in the city, and was dragged and beaten until he led soldiers back to the cavern. Seeing his scarred back, the noble Serpent King forgave him instantly and whispered a dying secret: \"Boil my flesh; give the treacherous Vizier the deadly first skimming, drink the second to gain all medical wisdom, and heal your Sultan with the third.\" So justice found the cruel Vizier, while Hasseebu lived as a healer remembered for mercy.",
+    "source": {
+      "tradition": "East African Folklore (Swahili / Zanzibar Coast)",
+      "book": "Swahili Tales, as Told by Natives of Zanzibar",
+      "authorOrCompiler": "Traditional Swahili oral storytellers of Zanzibar; collected and translated by Edward Steere (1828–1882)",
+      "translator": "Bishop Edward Steere",
+      "publication": "Bell and Daldy, London, 1870 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/swahilitalesasto00stee",
+      "storyRef": "The Story of Hasseebu Kareem ed Deen and the King of the Snakes (pp. 331–361)",
+      "copyright": "Public domain worldwide (Edward Steere d. 1882 — published 1870; US & India life+60 expired)",
+      "attributionNote": "Condensed version of the classic Swahili moral narrative recorded in nineteenth-century Zanzibar."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-angola-young-leopard-goat",
+    "title": "The Young Leopard and the Young Goat",
+    "author": "African Folktales",
+    "content": "While Mother Leopard was away hunting and Mother Goat was foraging far off, a little spotted leopard cub wandered out into the sunlit grass and met a playful young kid.\n\nThey gazed at each other in innocent wonder, sniffed noses gently, and spent the whole morning praising one another — the goat admiring the cub's bright golden spots, the leopard admiring the goat's neat white coat and budding horns — wrestling and laughing like brothers until noon.\n\nRunning home hungry, the young kid told his mother proudly of his wonderful new spotted friend. Mother Goat turned cold with fright: \"My child! Never step near him again! His kind eat ours whenever they grow hungry!\"\n\nMeanwhile the leopard cub ran cheerfully back to his den and boasted of the sweet little goat he had played with. His mother cuffed his ears in astonishment: \"Foolish cub! Why let tomorrow's dinner walk away? Go catch him next time!\"\n\nNext morning the young goat stood prudently outside his own kraal. Across the clearing the young leopard called warmly for another game. \"No,\" answered the little kid gently from behind the thorn-fence. \"I have heard my mother's counsel, and I see you have heard yours too.\"",
+    "source": {
+      "tradition": "Central African Folklore (Kimbundu / Luanda, Angola)",
+      "book": "Folk-Tales of Angola",
+      "authorOrCompiler": "Traditional Kimbundu storytellers; collected and translated by Héli Chatelain (1859–1908)",
+      "translator": "Héli Chatelain",
+      "publication": "American Folk-Lore Society / Houghton, Mifflin and Co., 1894 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/folktalesofango00chat",
+      "storyRef": "Tale XXIV: Young Leopard and Young Goat",
+      "copyright": "Public domain worldwide (Héli Chatelain d. 1908 — published 1894; US & India life+60 expired)",
+      "attributionNote": "Kimbundu fable from Angola showing how inherited suspicion divides innocent companionship."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-angola-lion-wolf",
+    "title": "Why the Lion Does Not Trust the Wolf",
+    "author": "African Folktales",
+    "content": "Once Lion called a great council of forest creatures to carve and share an antelope fairly among all present. Wolf stepped forward eagerly to play chief advisor.\n\n\"Great King,\" murmured Wolf smoothly, \"first lay aside the fattest haunch for our beloved uncle!\" Lion looked startled — \"Which uncle?\" — \"Why, yourself, my lord! Your mother's brother!\" \"Good,\" smiled Lion. \"Next lay aside the shoulder for our honoured elder!\" — \"Which elder?\" — \"Yourself again, Sire!\" — \"And who takes the tender rib-meat?\" — \"Yourself, of course!\" Until Wolf had smoothly reserved every single savory cut for Lion — hoping quietly that Lion would reward him well in secret later.\n\nJust then Lion caught sight of Jackal sitting silent in the grass and asked how *he* would divide the feast. Quietly Jackal pushed half toward Lion's hungry elders and guests, and left modest portions for the rest.\n\nTurning back in anger, Lion struck deceitful Wolf across the shoulders with his heavy paw: \"You flatterer! You would make me eat alone while the whole clan starves, just to lick the drippings!\" And from that day Lion chased Wolf far from his table.",
+    "source": {
+      "tradition": "Central African Folklore (Kimbundu / Luanda, Angola)",
+      "book": "Folk-Tales of Angola",
+      "authorOrCompiler": "Traditional Kimbundu storytellers; collected and translated by Héli Chatelain (1859–1908)",
+      "translator": "Héli Chatelain",
+      "publication": "American Folk-Lore Society / Houghton, Mifflin and Co., 1894 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/folktalesofango00chat",
+      "storyRef": "Tale XXVII: Lion and Wolf",
+      "copyright": "Public domain worldwide (Héli Chatelain d. 1908 — published 1894; US & India life+60 expired)",
+      "attributionNote": "Angolan Kimbundu fable warning rulers against sycophantic counselors."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-angola-house-hog-boar",
+    "title": "The House-Hog and the Wild Boar",
+    "author": "African Folktales",
+    "content": "Long ago Hog lived freely in the woodland beside his cousin Wild Boar. One dry season, tired of grubbing bitter roots out of stony soil, Hog announced he was moving into the human village.\n\n\"Do not go near the huts!\" warned Wild Boar earnestly. \"People feed animals well only until they hate them with the knife.\"\n\n\"Nonsense,\" scoffed Hog. \"In the village I shall eat soft porridge scraps and roasted corn husks every day instead of tough forest bark!\"\n\nOff trotted Hog. Sure enough, the villagers built him a cozy pen, poured sweet swill into his trough morning and night, and let him grow sleek and fat — until his little piglets were weaned and the feast-day arrived. When the butcher gripped him by the ear, poor Hog squealed frantically out to the distant woods:\n\n\"Cousin Boar warned me never to go to the village — yet I went for soft food, and now I pay with my life!\"",
+    "source": {
+      "tradition": "Central African Folklore (Kimbundu / Luanda, Angola)",
+      "book": "Folk-Tales of Angola",
+      "authorOrCompiler": "Traditional Kimbundu storytellers; collected and translated by Héli Chatelain (1859–1908)",
+      "translator": "Héli Chatelain",
+      "publication": "American Folk-Lore Society / Houghton, Mifflin and Co., 1894 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/folktalesofango00chat",
+      "storyRef": "Tale XXXVI: House-Hog and Wild Boar",
+      "copyright": "Public domain worldwide (Héli Chatelain d. 1908 — published 1894; US & India life+60 expired)",
+      "attributionNote": "Short Kimbundu animal fable contrasting easy comfort with hard-won freedom."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-angola-young-man-skull",
+    "title": "The Young Man and the Boastful Tongue",
+    "author": "African Folktales",
+    "content": "A cocky young hunter walking along a forest trail stumbled upon a bleached human skull resting beside a tree root. Laughing loudly, he tapped it with his staff: \"Well, old fellow, what brought *you* to sit alone out here in the brush?\"\n\nTo his amazement, a cold voice answered from inside the bone: \"Talking brought me here!\"\n\nThrilled by the marvel instead of alarmed, the youth sprinted straight back to the chief's courtyard shouting before the whole village: \"Come witness a talking skull! If it speaks not one word before you all, chop off my own foolish head!\"\n\nOut marched the skeptical chief, elders, and hunters to the forest trail. The young man poked the skull boldly with his stick: \"Speak now! What brought you here?\"\n\nDead silence. Again he kicked it, begging aloud before the frowning crowd. Not a whisper stirred the moss. At a nod from the chief, the boaster lost his own head — and as the villagers turned away, the skull murmured quietly to the dust below: \"Just as I told you — talking too much brought me here.\"",
+    "source": {
+      "tradition": "Central African Folklore (Kimbundu / Luanda, Angola)",
+      "book": "Folk-Tales of Angola",
+      "authorOrCompiler": "Traditional Kimbundu storytellers; collected and translated by Héli Chatelain (1859–1908)",
+      "translator": "Héli Chatelain",
+      "publication": "American Folk-Lore Society / Houghton, Mifflin and Co., 1894 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/folktalesofango00chat",
+      "storyRef": "Tale XLV: The Young Man and the Skull",
+      "copyright": "Public domain worldwide (Héli Chatelain d. 1908 — published 1894; US & India life+60 expired)",
+      "attributionNote": "Classic West-Central African Kimbundu tale about the peril of reckless boasting."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-angola-builders-haste",
+    "title": "Ability and Haste",
+    "author": "African Folktales",
+    "content": "Two builders lived side by side in a Kimbundu village. One was named Mr. Ability; the other, Mr. Haste.\n\nWhen dry season arrived, Mr. Haste boasted how soon his work would stand finished: he sank shallow posts, bound roof-poles loosely with weak vines, and slapped thin thatch overhead so he could lounge in the shade while his neighbour still cut sturdy hardwood trunks.\n\nMr. Ability measured patiently, drove deep posts into solid earth, notched every rafter squarely, and lashed triple layers of thick dry grass from eaves to ridge.\n\nThen came the heavy rains with howling wind and thunder. In a single night, torrents tore loose Mr. Haste's flimsy thatch and flattened his leaning walls into mud. Sheltering dry and warm beside his hearth while the storm raged outside, Mr. Ability opened his door and made room for his shivering neighbor — reminding him that patient skill lasts long after hurried boasting blows away.",
+    "source": {
+      "tradition": "Central African Folklore (Kimbundu / Luanda, Angola)",
+      "book": "Folk-Tales of Angola",
+      "authorOrCompiler": "Traditional Kimbundu storytellers; collected and translated by Héli Chatelain (1859–1908)",
+      "translator": "Héli Chatelain",
+      "publication": "American Folk-Lore Society / Houghton, Mifflin and Co., 1894 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/folktalesofango00chat",
+      "storyRef": "Tale XLVIII: Builders of Ability and Haste",
+      "copyright": "Public domain worldwide (Héli Chatelain d. 1908 — published 1894; US & India life+60 expired)",
+      "attributionNote": "Kimbundu teaching tale from Angola celebrating craftsmanship over hasty shortcuts."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-angola-past-and-future",
+    "title": "The Past and the Future",
+    "author": "African Folktales",
+    "content": "Two travelers walking at dusk fell into an argument over which sees further: memory looking back over years already lived, or hope peering ahead into tomorrow.\n\n\"The Past is solid stone,\" argued the elder. \"You can hold every road you walked, every friend you trusted, every harvest you reaped. Tomorrow is thin mist — no hunter eats meat he has not killed.\"\n\n\"Yet a walker who stares only backward over his shoulder stumbles into the pit right in front of his sandals!\" answered the younger. \"Every seed planted today trusts rain that has not yet fallen.\"\n\nUnable to agree, they laid their riddle before an old village sage weaving mats beneath a baobab tree. Smiling without pausing his hands, the elder lifted one woven reed: \"The Past is the firm root beneath the soil; the Future is the young shoot reaching toward daylight. Cut either one away, and the whole tree dies.\"",
+    "source": {
+      "tradition": "Central African Folklore (Kimbundu / Luanda, Angola)",
+      "book": "Folk-Tales of Angola",
+      "authorOrCompiler": "Traditional Kimbundu storytellers; collected and translated by Héli Chatelain (1859–1908)",
+      "translator": "Héli Chatelain",
+      "publication": "American Folk-Lore Society / Houghton, Mifflin and Co., 1894 (Internet Archive)",
+      "library": "Internet Archive",
+      "url": "https://archive.org/details/folktalesofango00chat",
+      "storyRef": "Tale XLIX: The Past and the Future",
+      "copyright": "Public domain worldwide (Héli Chatelain d. 1908 — published 1894; US & India life+60 expired)",
+      "attributionNote": "Concise Angolan wisdom dialogue weighing memory and foresight."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-sa-monkeys-fiddle",
+    "title": "The Monkey's Charmed Fiddle",
+    "author": "African Folktales",
+    "content": "Driven from his barren hills by hunger, Monkey went to work for his old uncle, who paid him at parting with two enchanted gifts: a bow and arrow that never missed its mark, and a charmed fiddle whose tune forced every listener to dance.\n\nTurning homeward, Monkey met hungry Wolf, pitied him, and shot a plump deer with his bow. Instead of thanking his friend, envious Wolf begged for the magic bow. When Monkey refused, Wolf accused him loudly before passing Jackal of having stolen the bow himself!\n\nHauled before the animal court of Lion, sly Jackal pocketed the game and testified against innocent Monkey, hoping to win the bow for himself later. Condemned to hang, Monkey asked only one final favour: to play a single farewell tune on his little fiddle.\n\nAt the very first notes of \"Cockcrow,\" paws twitched across the courtroom. Faster and faster whirled Wolf, Jackal, and even Lion and his young queen until exhausted dancers collapsed gasping! \"Withdraw the false sentence and restore my bow!\" cried Monkey above the strings. \"I confess! I confess!\" gasped Wolf, while Lion roared his pardon. Giving them one last merry flourish, Monkey tucked his bow under his arm and bounded high into a camel-thorn tree — leaving the whole court scattering far over the plains.",
+    "source": {
+      "tradition": "Southern African Folklore (Khoikhoi / San traditions)",
+      "book": "South-African Folk-Tales",
+      "authorOrCompiler": "Traditional Khoikhoi and San storytellers; compiled by James A. Honey (d. 1924)",
+      "translator": "James A. Honey (with earlier colonial recordings)",
+      "publication": "Baker & Taylor Company, New York, 1910 (Project Gutenberg eBook #38339)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/38339",
+      "storyRef": "The Monkey's Fiddle (pp. 31–36)",
+      "copyright": "Public domain worldwide (James A. Honey d. Jan 1924 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Beloved Khoikhoi/South-African trickster tale pairing music, false accusation, and joyful justice."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-sa-jackal-and-wolf",
+    "title": "The Stolen Fat",
+    "author": "African Folktales",
+    "content": "Jackal and dull-witted Wolf once hired themselves out together as farm-hands to an old farmer.\n\nIn the middle of the night, greedy Jackal crept silently into the larder, scooped out the whole jar of fresh sheep's fat to his own heart's content, and then smeared a thick spoonful across the tip of sleeping Wolf's bushy tail.\n\nAt daybreak the farmer saw his empty fat-jar and marched straight out with a heavy whip, accusing Jackal first.\n\n\"How could a lean fellow like me steal your fat, master?\" cried Jackal innocently, wiping his mouth. \"Look instead at Wolf's greasy tail — there is your thief!\"\n\nThe angry farmer glanced once at Wolf's glistening tail and chased poor Wolf down the lane with his stick, while clever Jackal trotted cheerfully back inside for breakfast.",
+    "source": {
+      "tradition": "Southern African Folklore (Khoikhoi / San traditions)",
+      "book": "South-African Folk-Tales",
+      "authorOrCompiler": "Traditional Khoikhoi and San storytellers; compiled by James A. Honey (d. 1924)",
+      "translator": "James A. Honey (with earlier colonial recordings)",
+      "publication": "Baker & Taylor Company, New York, 1910 (Project Gutenberg eBook #38339)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/38339",
+      "storyRef": "Jackal and Wolf (pp. 71–72)",
+      "copyright": "Public domain worldwide (James A. Honey d. Jan 1924 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Concise Southern African trickster anecdote recorded by James A. Honey."
+    },
+    "category": "flash"
+  },
+  {
+    "id": "african-sa-dance-for-water",
+    "title": "The Dance for Water",
+    "author": "African Folktales",
+    "content": "In a terrible drought when rivers cracked dry, Lion, Elephant, Jackal, and all the animals held council and agreed to tread the dry river-bed together by dancing until hidden springs rose to the surface. Lazy Rabbit laughed and refused to lift a paw.\n\nAll day the animals danced until cool clear water welled up! Deciding Rabbit should not taste a drop of what he had not helped earn, they marched to rest — only to discover Rabbit's fresh tracks by the spring next morning, while Rabbit mocked them from the bushes.\n\nUp stepped slow old Tortoise: \"Smear my shell with black beeswax, and I will lie like a stepping-stone at the water's edge!\"\n\nThat evening Rabbit sneered happily at the thoughtful stone — stepped down with his left paw, and stuck fast! Thumping Tortoise in fury with his other paws, head, and tail, Rabbit glued himself tightly until Tortoise carried him straight before the whole council. Charged with death, Rabbit sighed: \"Do anything — only never dash me against a stone by my tail!\" Out stepped mighty Lion, gripped Rabbit firmly by the tail, and swung hard — when Rabbit's white skin slipped cleanly off in Lion's paw, and clever Rabbit bounded away free!",
+    "source": {
+      "tradition": "Southern African Folklore (Khoikhoi / San traditions)",
+      "book": "South-African Folk-Tales",
+      "authorOrCompiler": "Traditional Khoikhoi and San storytellers; compiled by James A. Honey (d. 1924)",
+      "translator": "James A. Honey (with earlier colonial recordings)",
+      "publication": "Baker & Taylor Company, New York, 1910 (Project Gutenberg eBook #38339)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/38339",
+      "storyRef": "The Dance for Water, or Rabbit's Triumph (pp. 79–83)",
+      "copyright": "Public domain worldwide (James A. Honey d. Jan 1924 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Southern African trickster classic combining communal labor, Tortoise's beeswax trap, and Rabbit's escape."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-sa-zebra-stallion",
+    "title": "The Zebra Stallion and the Baboon",
+    "author": "African Folktales",
+    "content": "Year after year aggressive Baboons crowded round the desert waterhole, pelting the thirsty Zebra mares with stones whenever they tried to drink.\n\nWhen one mare gave birth to a sturdy young stallion foal, all the mares took turns nursing him until he grew strong and swift. Then at the height of the dry season, the young Zebra Stallion led the entire herd calmly back down to the waterhole.\n\nOut rushed the Baboon leader to block their path. Stepping boldly forward, the stallion called him out: \"Open your mouth, gum-eater's child, and show what feeds you!\" Smiling smugly, Baboon opened his jaws and showed bitter tree-gum inside.\n\n\"Now look at mine!\" said the stallion — revealing fresh, sweet milk. Suddenly greedy Baboon lunged forward and licked milk off the stallion's tongue! Furious at the insult, the Zebra Stallion seized Baboon by the shoulders and pressed him hard onto a flat sun-baked boulder until he howled — which is why Baboons still wear bald patches on their backs and drink after zebras pass.",
+    "source": {
+      "tradition": "Southern African Folklore (Khoikhoi / San traditions)",
+      "book": "South-African Folk-Tales",
+      "authorOrCompiler": "Traditional Khoikhoi and San storytellers; compiled by James A. Honey (d. 1924)",
+      "translator": "James A. Honey (with earlier colonial recordings)",
+      "publication": "Baker & Taylor Company, New York, 1910 (Project Gutenberg eBook #38339)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/38339",
+      "storyRef": "The Zebra Stallion (pp. 122–123)",
+      "copyright": "Public domain worldwide (James A. Honey d. Jan 1924 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Traditional Khoikhoi/Nama animal tale explaining community care and respect."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-sa-when-lion-could-fly",
+    "title": "When Lion Could Fly",
+    "author": "African Folktales",
+    "content": "Long ago, people say, Lion possessed wings and flew through the air, so that not a creature upon the veldt could escape him. Leaving two white crows behind to guard the bones of his prey — for Lion hated seeing any bone broken — he soared off daily to hunt.\n\nOne afternoon Great Frog hopped bravely into Lion's kraal, snapped every bone cleanly in two, and declared: \"How long shall all earth perish before one tyrant? Tell your master he may find me waiting at yonder pool!\"\n\nOut in the hunting-field, Lion leaped suddenly to soar after game — and plunged straight into the grass! His wings had lost their lift. Raging back home, he heard the crows' tale and crept fiercely toward the pool. Seeing Great Frog crouched peacefully on the mudbank, Lion sprang forward — only to hear a cool \"Ho!\" as Frog dived cleanly under water and surfaced on the far bank.\n\nSince that day, Lion stalks softly on all four feet — and the white crows fell dumb forever after refusing to betray where silent power hid.",
+    "source": {
+      "tradition": "Southern African Folklore (Khoikhoi / San traditions)",
+      "book": "South-African Folk-Tales",
+      "authorOrCompiler": "Traditional Khoikhoi and San storytellers; compiled by James A. Honey (d. 1924)",
+      "translator": "James A. Honey (with earlier colonial recordings)",
+      "publication": "Baker & Taylor Company, New York, 1910 (Project Gutenberg eBook #38339)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/38339",
+      "storyRef": "When Lion Could Fly (pp. 124–125)",
+      "copyright": "Public domain worldwide (James A. Honey d. Jan 1924 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Southern African Khoikhoi fable about pride humbled by quiet courage."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-sa-lion-wiser-mother",
+    "title": "The Lion Who Thought Himself Wiser Than His Mother",
+    "author": "African Folktales",
+    "content": "A young lion, newly grown and proud of his golden mane, set out to roam the veld. His aged mother called after him tenderly: \"Be careful, my son! Tear the bull, scatter the herd, outrun the ostrich — only beware of one slender creature walking upright on two legs! He looks weak, yet holds strange cunning.\"\n\n\"How could a bare upright twig frighten the King of Beasts?\" laughed the young lion, and wandered off scornfully.\n\nSoon he met a huge bull ox and asked if *he* were Man. \"No!\" shivered the ox, \"he yokes me every morning!\" Next he met a swift horse, and then a towering elephant — each trembling at the mere name of upright Man. More curious than fearful, the proud cub hid beside the wagon-trail until an ox-driver strolled quietly past with a flintlock rifle over his shoulder.\n\nOut bounded the young lion with a roar! Calmly the hunter raised his smoking stick; thunder cracked, and stinging shot tore across the cub's shoulder before he could even spring! Limping bleeding back to his mother's den, the humbled prince confessed: \"Oh mother, I never knew his teeth could bite from across the hill!\" — learning too late why elders' warnings travel farther than young pride.",
+    "source": {
+      "tradition": "Southern African Folklore (Khoikhoi / San traditions)",
+      "book": "South-African Folk-Tales",
+      "authorOrCompiler": "Traditional Khoikhoi and San storytellers; compiled by James A. Honey (d. 1924)",
+      "translator": "James A. Honey (with earlier colonial recordings)",
+      "publication": "Baker & Taylor Company, New York, 1910 (Project Gutenberg eBook #38339)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/38339",
+      "storyRef": "The Lion Who Thought Himself Wiser Than His Mother (pp. 126–128)",
+      "copyright": "Public domain worldwide (James A. Honey d. Jan 1924 — published 1910; US & India life+60 expired)",
+      "attributionNote": "Southern African tale cautioning youth against dismissing the hard-won counsel of elders."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-xhosa-demane-demazana",
+    "title": "Demane and Demazana",
+    "author": "African Folktales",
+    "content": "Orphaned twins Demane and Demazana hid inside a high rocky cave from a fierce Zim monster who hunted lone travelers in the hills. Every morning Demane went out hunting, warning his sister never to roast meat indoors lest smoke draw their enemy — and whenever he returned, he sang a secret song so she might drop down the vine-ladder.\n\nOne afternoon Demazana grew careless and broiled wild bird over smoky wood. Sniffing the breeze, the Zim crept beneath the cave mouth and tried imitating Demane's sweet song in his deep gravel throat. \"No!\" called Demazana boldly. \"My brother speaks softly, not like thunder!\" Off ran the Zim to a witch-doctor who burned his throat with hot iron until he mimicked the brother's gentle note — and tricking Demazana into opening, carried her off in a sack.\n\nReturning to an empty cave, clever Demane tracked the Zim with a swarm of wild honeybees inside his gourd. Offering to share sweet honey while the monster slept, he let the bees loose into the sack, freed his sister quietly while replacing her inside with fierce bees and hornets, and hid nearby until the outraged Zim opened the bag and fled into a swamp where his head still forms the buzzing hive!",
+    "source": {
+      "tradition": "Southern African Folklore (AmaXhosa tradition)",
+      "book": "Kaffir Folk-Lore: A Selection from the Traditional Tales Current Among the People Living on the Eastern Border of the Cape Colony",
+      "authorOrCompiler": "Traditional Xhosa oral storytellers; collected by George McCall Theal (1837–1919)",
+      "translator": "George McCall Theal",
+      "publication": "W. Swan Sonnenschein & Co., London, 1882 / 1886 (Project Gutenberg eBook #71335)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/71335",
+      "storyRef": "The Story of Demane and Demazana (pp. 118–121)",
+      "copyright": "Public domain worldwide (George McCall Theal d. 1919 — published 1882/1886; US & India life+60 expired)",
+      "attributionNote": "Traditional AmaXhosa tale of twin devotion, patience, and quick-witted rescue."
+    },
+    "category": "mid"
+  },
+  {
+    "id": "african-xhosa-five-heads",
+    "title": "Mpunzanyana and the Chief of Five Heads",
+    "author": "African Folktales",
+    "content": "A father sent his proud elder daughter Mpunzikazi over the river to marry a powerful neighbouring chief. Refusing company or counsel from her elders, Mpunzikazi marched arrogantly across the trail alone — shooing away a little mouse, a friendly frog, and a little old woman in a pit who politely asked to guide her.\n\nArriving at the great kraal, she cooked porridge for her unseen husband. At dusk a gale shook the hut poles, and in glided Makanda Mahlanu — a terrifying five-headed serpent! Shrieking in terror, Mpunzikazi bolted out into the dark and perished through her own proud heart.\n\nMonths later her gentle younger sister Mpunzanyana set out with a modest bridal party, greeted the mouse politely, shared crumbs with the frog, stopped kindly to help the old woman bathe her sore back, and listened attentively to every friendly hint along the path: \"Be calm; never show fear when the five heads enter; serve your husband with courage.\"\n\nWhen dusk fell and the five-headed chief roared into the trembling hut, Mpunzanyana did not flinch — she bowed calmly and offered warm millet bread. Moved by her fearless gentleness, Makanda Mahlanu shed his monstrous enchantment, stood upright as a noble king, and honoured Mpunzanyana all her days.",
+    "source": {
+      "tradition": "Southern African Folklore (AmaXhosa tradition)",
+      "book": "Kaffir Folk-Lore: A Selection from the Traditional Tales Current Among the People Living on the Eastern Border of the Cape Colony",
+      "authorOrCompiler": "Traditional Xhosa oral storytellers; collected by George McCall Theal (1837–1919)",
+      "translator": "George McCall Theal",
+      "publication": "W. Swan Sonnenschein & Co., London, 1882 / 1886 (Project Gutenberg eBook #71335)",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/71335",
+      "storyRef": "The Story of Five Heads (pp. 48–55)",
+      "copyright": "Public domain worldwide (George McCall Theal d. 1919 — published 1882/1886; US & India life+60 expired)",
+      "attributionNote": "Adapted from AmaXhosa folklore showing how humility, courtesy to small creatures, and steady courage transform fear."
+    },
+    "category": "mid"
   }
 ];

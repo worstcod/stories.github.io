@@ -473,5 +473,480 @@ const STORIES_JATAKA = [
       "copyright": "Public Domain (US, India, and worldwide; Shedlock d. 1935, Cowell d. 1903, Chalmers d. 1938, Rouse d. 1950, Francis d. 1924)",
       "attributionNote": "Cross-referenced with E. B. Cowell (ed.), The Jataka, Cambridge University Press (1895–1907), Smithsonian Digital Library & Internet Archive."
     }
+  },
+  {
+    "id": "jataka-the-quarrel-of-the-quails",
+    "title": "The Quarrel of the Quails",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "A great flock of quails once lived together in a sunny forest, guided by the wisest bird among them. Nearby, a cunning fowler learned to imitate their leader's soft assembly whistle. Whenever he called, hundreds of trusting quails fluttered onto one meadow, where he flung a wide net cleanly over them all and carried them off to market.\n\nSeeing the danger, the wise leader gathered the flock and taught a quiet secret: \"Next time the net falls over you, do not struggle apart! Let each quail poke one head through a mesh, lift together in unison, fly straight to the nearest thorn-bush, drop the net over the thorns, and slip safely underneath.\"\n\nDay after day the clever plan worked wonders. As soon as the heavy net dropped, the united quails rose together like one broad cloud, hung the net neatly upon thorny branches, and returned singing while the baffled fowler spent till sundown untangling empty twine. \"Only wait until they start quarrelling,\" muttered the fowler darkly to his scolding wife; \"then I shall bring home dinner!\"\n\nSoon after, while settling down for morning grain, one clumsy quail accidentally stepped on another's head. Sharp words snapped; friends took sides; pride flared through the flock. When the fowler flung his net that afternoon, one group shouted, \"Lift first yourselves!\" while the other sneered back, \"We lifted all the weight last time!\" Neither side pulled together—and down came the net upon them all, teaching what small quarrels cost when shared danger stands overhead.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1912",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/62514",
+      "storyRef": "Ch. VII, The Quarrel of the Quails (Sammodamana-Jataka, No. 33)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #62514)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's Jataka Tales (1912), PG #62514."
+    }
+  },
+  {
+    "id": "jataka-wise-and-foolish-merchant",
+    "title": "The Wise and the Foolish Merchant",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Two merchants once prepared five hundred loaded ox-wagons apiece to cross a vast, waterless desert. One was thrifty and cautious; the other was young, hurried, and sure of his own cleverness. Since water and grass along the desert trail could never support a thousand wagons at once, the elder invited the younger to choose who went first.\n\nEager for untouched grass, unbroken roads, and first choice of market prices, the young merchant pushed hastily out ahead with great clay jars brimming with water. Midway across the burning sands, desert demons disguised themselves as laughing travellers riding mud-splashed carts piled with wet water-lilies, dripping hair, and cool grasses. \"Why drag heavy water-jars forward?\" they smiled kindly. \"Just beyond those dunes we crossed rushing pools and cool lotus ponds!\" Blinded by wishful relief, the foolish merchant smashed his precious water-jars to lighten the oxen—only to find miles of blazing sand ahead until every man and ox collapsed helpless at nightfall.\n\nFollowing patiently days later, the cautious elder merchant encountered the exact same dripping demons in white carts. Quietly noticing not a cloud in the cloudless sky, dry desert wind, and zero real rain for leagues around, he ordered his drivers to guard every drop of water carefully without smashing a single jar. Guiding his caravan into circular camp every night behind drawn-up wagons and calm torches, the wise merchant crossed safely, gathered the abandoned cargo, and traded at leisure.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1912",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/62514",
+      "storyRef": "Ch. X, The Wise and the Foolish Merchant (Apannaka-Jataka, No. 1)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #62514)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's Jataka Tales (1912), PG #62514."
+    }
+  },
+  {
+    "id": "jataka-princes-and-water-sprite",
+    "title": "The Princes and the Water-Sprite",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "When an ambitious queen tried to claim the throne for her youngest boy, Sun Prince, over his two elder half-brothers, Star Prince and Moon Prince, the anxious king sent his older sons quietly away to dwell safely in the forest—and affectionate young Sun Prince slipped faithfully after them to share their exile.\n\nWeary under midday heat beside a cool woodland pond, the eldest sent Sun Prince down to fetch water—not knowing the pond belonged to a watchful water-sprite permitted to capture anyone stepping in unless they answered one question truly: *\"What is true goodness—what are the good spirits like?\"* Calling \"They shine like sun and moon!\" Sun Prince vanished beneath the water. Searching next, Moon Prince answered \"They are bright as open sky!\" and disappeared likewise.\n\nWalking carefully down alone, Star Prince halted well above the wet reeds after spotting only downward footprints and none returning. Confronting the angry sprite calmly from the high bank, Star Prince answered the riddle steadily:\n\n*\"True good souls fear doing evil to any living thing, shrink from shameless deeds, and keep kindness in heart without harm.\"* Pleased by wisdom matched with courage, the sprite offered to release one brother alive. Without hesitating, Star Prince asked for young Sun Prince first—explaining quietly that he had sworn to guard his stepbrother lest anyone accuse him later of abandoning a younger child. Touched by selfless fairness, the water-sprite freed both princes warmly onto the bank.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1912",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/62514",
+      "storyRef": "Ch. XIII, The Princes and the Water-Sprite (Devadhamma-Jataka, No. 6)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #62514)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's Jataka Tales (1912), PG #62514."
+    }
+  },
+  {
+    "id": "jataka-carpenters-grateful-elephant",
+    "title": "The Carpenters and the Grateful Elephant",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "A friendly guild of carpenters once lived beside a green river bordering royal forests, rowing upriver to shape sturdy house beams each dawn. One afternoon a huge bull elephant limped painfully up to their riverbank holding up one swollen foot pierced deep by a sharp acacia splinter. Gently kneeling beside him, the workmen drew out the splinter with careful cords, washed the sore with warm water, and dressed it tenderly until it healed clean.\n\nGrateful beyond words, the loyal elephant became the carpenters' daily helper—hauling fallen timber to the river, holding heavy adzes politely in his trunk, and eating small portions each carpenter happily shared from his lunch bowl. Growing old years later, the elephant quietly brought his magnificent snow-white calf to the yard to repay every debt of kindness before walking gently back into silent forest shade.\n\nAs years passed, the strong white elephant grew famous throughout the kingdom, until a neighbouring monarch admired him—and later a rival king threatened the city after a young queen's father died. Stepping bravely into battle bearing an infant prince upon his head while citizens watched breathlessly, the loyal elephant calmly scattered hostile spears without cruelty until foes surrendered cleanly—proving how one unselfish kindness shown to a wounded stranger builds strength across generations.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1912",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/62514",
+      "storyRef": "Ch. XIV, The King's White Elephant (Alinacitta-Jataka, No. 156)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #62514)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's Jataka Tales (1912), PG #62514."
+    }
+  },
+  {
+    "id": "jataka-ox-who-envied-the-pig",
+    "title": "The Ox Who Envied the Pig",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Two faithful farm oxen, Big Red and Little Red, pulled heavy wooden carts up dusty hills all day for simple dry grass and plain oat straw, while nearby in a shady pen slept a fat pig named Munika fed endlessly upon warm rice porridge and leftover dainties.\n\nGrowling tiredly one evening over his rough manger, Little Red sighed to his elder brother: \"How unfair life is! We carry every load through rain and noon sun and chew dry straw, while lazy Munika sleeps in cool mud and gobbles honey-sweet porridge all day!\"\n\nBig Red looked calmly at his impatient brother and shook his wise head gently: \"Do not envy Munika's soft trough for one breath, little brother! He is eating the food of death—being fattened only for the farmer's daughter's looming wedding feast! Chew your simple straw cheerfully, work lightly with an unburdened heart, and live many sunny seasons.\"\n\nOnly a few mornings later wedding drums beat across the courtyard, and Little Red peeked quietly over the wooden fence to see the plump pig carried off toward the kitchen fire. Walking back to his rough straw rack without another grumble, the young ox learned quietly that quick luxuries often carry hidden costs plain bread never pays.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1912",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/62514",
+      "storyRef": "Ch. XV, The Ox Who Envied the Pig (Munika-Jataka, No. 30)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #62514)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's Jataka Tales (1912), PG #62514."
+    }
+  },
+  {
+    "id": "jataka-grannies-blackie",
+    "title": "Grannie's Blackie",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "A poor old grandmother once received a newborn jet-black bull calf in payment for a modest debt, raised him tenderly like a grandson on scraps and wild grass, and named him Blackie. Gentle with village children yet strong as a mountain boulder, Blackie loved his frail old grandmother dearly and longed for some way to ease her hard, aching days.\n\nOne muddy monsoon morning a rich merchant's five hundred heavily laden trade wagons sank axle-deep in thick river mire outside town, while exhausted teams of hired oxen strained and slipped helplessly under stinging whips. Offering a gleaming sack of two thousand silver pieces to anyone whose cattle could drag the convoy free, the desperate merchant noticed broad-shouldered young Blackie grazing nearby.\n\nAsking the village children who owned so sturdy a bull, the merchant went humbly to old Granny's door to hire him. \"Ask Blackie gently,\" smiled Granny kindly; \"he is my own good child and never works for rough words.\" Stepping calmly forward when spoke to politely with love, Blackie braced his mighty hooves—refusing to pull when the merchant snapped harsh orders, yet leaning forward patiently the instant the merchant called him respectfully *\"Son\"* and *\"Friend.\"* One by one Blackie hauled every single mired wagon clear onto dry stone!\n\nRewarded with a heavy leather pouch of glittering silver pieces slung gently around his glossy neck, proud Blackie ignored his cheering playmates along the lane and trotted straight home through Granny's low door—laying the coins gratefully at her worn feet so she might rest peacefully for life.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1912",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/62514",
+      "storyRef": "Ch. XVI, Grannie's Blackie (Kanha-Jataka, No. 29)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #62514)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's Jataka Tales (1912), PG #62514."
+    }
+  },
+  {
+    "id": "jataka-girl-monkey-string-of-pearls",
+    "title": "The Girl Monkey and the String of Pearls",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "While the royal court bathed happily beside the shady palace lotus lake one warm afternoon, a careless maid nodded off to sleep beside the queen's open jewel chest—watched silently from an overhanging mango branch by an envious young monkey. Waiting until the guard's breathing grew steady, the monkey slipped silently down, snatched the queen's priceless string of white pearls, hid it deep inside a hollow oak trunk, and sat innocently picking fruit overhead.\n\nWaking in panic to see the empty casket, the palace guards combed roads and arrested suspects far and wide—except one sharp-eyed chief guard who paused calmly beneath the trees and reasoned quietly: \"High stone gates stayed bolted all afternoon; no stranger entered here, yet hundreds of wild monkeys live right overhead!\"\n\nInstead of shaking branches blindly or accusing loud suspects, the clever officer ordered strings of bright, sparkling red and blue glass beads hung cheaply along low garden bushes at nightfall. Next sunrise, squealing with delight, every monkey in the royal grove scrambled down to drape gleaming coloured beads around its neck—save one solitary young monkey sitting smugly aloft refusing to touch bright glass.\n\n\"Look at your cheap trinkets!\" she jeered at last from pride, dangling the queen's genuine pearls out of her hiding hole to boast. Stepping quietly from behind the trunk below, the patient guard recovered the stolen necklace without harming a creature—knowing loud vanity betrays what cleverness tries hardest to hide.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. I, The Girl Monkey and the String of Pearls (Mahasara-Jataka, No. 92)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-tricky-wolf-and-the-rats",
+    "title": "The Tricky Wolf and the Rats",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Near a bustling woodland colony of plump forest rats lived a lazy wolf who hit upon a cunning way to win effortless suppers. Planting himself conspicuously beside their burrows just at sunset, he stood balanced painfully upon his two hind legs with both front paws lifted gently and his jaws stretched wide toward cool evening air.\n\nCurious and kind-hearted, the Big Chief of the Rats trotted closer to ask why he stood so strangely. \"Alas, good friends,\" sighed the hypocrite in meek tones, \"my lame forepaws ache whenever they touch hard dirt, and I have sworn off coarse food to live gently upon pure evening breezes alone!\"\n\nTouched by such gentle humility, the tender-hearted Chief led the entire tribe morning and evening past the wolf to bring cheerful sympathy—never noticing that each evening as the long file turned back underground, the sly wolf quietly snapped up the very last straggler at the tail end and licked his whiskers smooth before anyone looked round.\n\nDay by day the rat clan dwindled mysteriously until the watchful Chief finally grew suspicious of pious words paired with shrinking numbers. Ordering all young rats to dart swiftly ahead the next afternoon while he himself walked last of all, the Chief saw the \"lame\" wolf drop smoothly onto four lightning paws and lunge straight at his neck! Dodging cleanly aside, the fearless Chief sprang straight at the impostor's throat—teaching his clan never to judge saintliness by soft speeches when the count keeps dropping.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. III, The Tricky Wolf and the Rats (Bilara-Jataka, No. 128)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-woodpecker-turtle-and-deer",
+    "title": "The Woodpecker, the Turtle, and the Deer",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Beside a mirror-clear forest lake lived three devoted companions—a nimble spotted deer browsing tall ferns, a patient lake turtle, and a watchful woodpecker nesting overhead. One evening a hunter laid a stout leather snare beside the drinking trail, trapping the trusting deer fast by the ankle in twilight.\n\nAt the deer's sharp distress call, both friends sped without hesitation. \"Gnaw that tough leather quickly while you have teeth!\" cried the woodpecker to the gentle turtle. \"I will delay the hunter at dawn!\" Flying straight to the hunter's village cottage before sunrise, the clever bird flapped fiercely straight across the startled hunter's face at the front door, sending the superstitious woodsman scurrying back inside to pause—and repeated the exact same wing-beat when he slipped cautiously out the back door!\n\nRacing back to the lakeside as the sun climbed high, the woodpecker found the brave turtle bleeding at the gums having chewed through every leather strand save one final thong. With one desperate leap the freed deer bounded safely into deep thicket—leaving the exhausted turtle lying helpless on open grass where the arriving hunter swiftly scooped him into a tied hemp sack and hung it from a bough.\n\nRefusing to leave a loyal comrade behind, the brave deer stepped boldly back into clear view just beyond arrow-range, pretending limp fatigue to lure the greedy hunter racing deep into dense timber—then circled swiftly back like wind to slash open the hanging sack with his antlers, dropping the turtle safely back into cool water before vanishing together.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. IV, The Woodpecker, Turtle, and Deer (Kurunga-Miga-Jataka, No. 206)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-penny-wise-monkey",
+    "title": "The Penny-Wise Monkey",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Marching through a border woodland during wet winter storms against his wiser advisers' caution, an ambitious king paused to camp beside a quiet grove where royal grooms poured dry roasted peas out upon flat stones to feed tired war-horses.\n\nDown from the wet canopy scrambled a cheeky wild monkey, stuffing both cheeks and scooping as many roasted peas as his two small fists could carry back up onto a high mango branch to feast comfortably in dry shade. Yet just as he settled down over his generous heap, a single lonely pea slipped between his clenched fingers and bounced straight down into tall jungle grass below.\n\nUnable to stand losing even one tiny pea from his abundance, the foolish monkey threw aside every handful already safely in his grasp and scrambled headfirst down the trunk to poke wildly through damp weeds—finding neither the single lost pea nor returning in time before the waiting horses gobbled up every last fallen pea from his branch above! Climbing gloomily back onto his bare bough empty-handed, the monkey sat muttering miserably over his own foolish trade.\n\nSitting beside his tent canvas watching the entire comedy unfold, the ambitious king suddenly burst out laughing—calling off his needless, risky border war on the spot rather than imitate a monkey throwing away whole kingdoms chasing one loose pea.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. VIII, The Penny-Wise Monkey (Kalaya-Mutthi-Jataka, No. 176)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-otters-and-the-wolf",
+    "title": "The Otters and the Wolf",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Two fishing otters, one patrolling deep currents and the other guarding shallow sandbars along a sparkling river, spotted a huge silver fish gliding downstream together. Diving side by side into foaming surf, the two struggled shoulder to shoulder against its powerful thrashing tail until both exhausted swimmers hauled the giant prize proudly onto sandy gravel.\n\nInstead of feasting cheerfully together, vanity broke them apart over the carving. \"I seized it first—I want the sweet head-half!\" insisted one sharply. \"Without my help it would have dragged you downstream—the head belongs to me!\" snapped the other. Back and forth their loud quarrel echoed down the riverbank.\n\nTrotting silently out from tall grass came a smooth-spoken grey wolf who smiled gravely like an impartial judge. \"Lord Judge!\" cried both breathless otters together. \"Divide this fish fairly between us!\"\n\nNodding solemnly, the wolf neatly sliced off the bony head and laid it before one otter, chopped off the dry tail and dropped it neatly before the other—and scooped up the entire thick, gleaming middle fillet into his own jaws! \"Take head and tail peacefully without another quarrel,\" advised the wolf over his shoulder as he trotted briskly away to feast with his delighted mate, leaving two stunned otters staring down at empty bones.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. XI, The Otters and the Wolf (Dabbhapuppha-Jataka, No. 400)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-hawks-and-their-friends",
+    "title": "The Hawks and Their Friends",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Before nesting upon a lonely island in a wilderness lake, wise Mother Hawk insisted Father Hawk go out and build genuine friendships along every shore: with the clever Kingfisher to the east, the patient Turtle on the southern shoal, and the great Lion hunting the northern ridge. Smiling dutifully, the Father Hawk forged warm bonds with all three before their nestlings hatched.\n\nOne evening luckless villagers camped hungry under their nesting tree and lit a smoky driftwood fire to drive off biting gnats—spotted by a flicker above that woke the tiny unfledged chicks. Rubbing eager hands over their lucky find, the campers piled fresh logs on the fire intending to climb up at dawn for a feast.\n\nSwift as night wind, Father Hawk sped east to wake loyal Kingfisher, who skimmed across the lake and beat cold water with tired wings hour after hour, dousing the stubborn fire repeatedly until near midnight his eyes turned red with exhaustion. Then faithful Turtle stepped patiently ashore, rolling wet mud silently onto glowing embers and tugging trailing creepers until baffled climbers splashed noisily into deep water—only to relight dry kindling in stubborn anger before sunrise!\n\nAt the final desperate hour before dawn, loyal Lion answered Father Hawk's distant cry with one earth-shaking roar from the beach, sending terrified campers flying into midnight bushes and never looking back—proving kindness planted gently in calm seasons blossoms into fortress walls during dark hours.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. XIII, The Hawks and Their Friends (Maha-Ukkusa-Jataka, No. 486)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-brave-little-bowman",
+    "title": "The Brave Little Bowman",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Smallest and most crooked-backed citizen in the city, an archer of matchless aim knew well that proud royal captains laugh at a giant heart packed inside a tiny frame. Finding a towering, broad-shouldered ditch-digger with kind eyes and little ambition, the little archer struck a fair bargain: let the tall labourer enlist as palace champion with the tiny archer tucked humbly behind as his \"page,\" and both would split monthly wages equally while the little bowman handled every true danger.\n\nAppointed eagerly by the impressed monarch, the odd pair soon faced terror: a fierce man-eating tiger prowled royal roads. Marching side by side into dark woods, the little bowman felled the tiger smoothly with one silent shaft—yet stood modestly silent while his tall companion accepted gold rewards and cheering crowds. Soon after, when a raging wild buffalo blocked trade lanes, one unerring arrow again dropped the beast dead, while the giant boasted louder at every feast—until at last vanity swelled so huge that the giant sneered at his tiny partner: \"I need no crooked dwarf anymore!\"\n\nDays later hostile armies besieged the city, and the frightened king dispatched his famous tall \"champion\" forward on a decorated war-elephant. Shaking so violently at drawn swords that he slid weeping down the elephant's side crying *\"Save me!\"* the terrified braggart fled across fields—while tiny little bowman climbed steadily onto the elephant, rallied stunned soldiers, drove invaders back to their borders, and won lifelong honour grounded in true skill rather than size.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. XIV, The Brave Little Bowman (Bhimasena-Jataka, No. 80)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-wise-goat-and-the-wolf",
+    "title": "The Wise Goat and the Wolf",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Living safely inside a high mountain cavern after losing careless companions to a cunning wolf pair prowling the cliffs below, one sharp-eyed mother goat frustrated every ambush—until the hungry male wolf devised a smooth deception.\n\nStretching stiffly motionless behind tall boulders as though cold in death, he sent his mate weeping sadly up to the cave entrance: \"Kind neighbour! Look below where my poor husband has passed away! I have no kin nearby—will you step gently down to help me bury him?\"\n\nUnmoved by sudden sweetness from lifelong hunters, the wise goat answered calmly: \"How safe it feels right inside my stone ledge after losing so many kin to your family!\" Yet pressed with sweet tears at last, she stepped down slowly on one quiet condition: \"Walk ahead of me along the path.\" Climbing down behind the wolf while watching carefully, the alert goat caught the \"corpse\" twitching impatiently and lift his hungry head above a boulder to see why dinner delayed—and instantly bounded cleanly back up the cliff before a fang could snap.\n\nDays later the desperate wolves sent a second shameless message: \"Joy! Your kind visit cured my poor mate completely—come share a friendly feast today!\" Smiling softly from her safe height, the wise goat accepted warmly: \"What a delightful idea! I shall arrive gladly—bringing my two good friends Old Gray and Young Tan, plus big Four-Eyes the shepherd's watchdog, and each shall bring his mate!\" Hearing those fierce hound names, the two wolves vanished over the ridge before noon.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. XVIII, The Wise Goat and the Wolf (Traditional Pali Fable (More Jataka Tales))",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-prince-wicked-grateful-animals",
+    "title": "Prince Wicked and the Grateful Animals",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Cruel and harsh to servants everywhere inside his father's palace, arrogant Prince Wicked once got caught in a raging monsoon river storm—where his silent guards happily swam ashore without warning him, leaving their hated prince clinging terrified to a drifting log beside a shivering snake, a soaked rat, and a drenched parrot swept from flooded banks.\n\nHearing faint human cries echoing through black rain, a compassionate poor hermit plunged bravely into rushing floods, towed the heavy log ashore, lit a warm fire, and dried the trembling snake, rat, and parrot carefully first since they were weakest—only for bitter Prince Wicked to sulk over waiting one minute behind wet beasts before departing with hollow promises of royal gold once crowned.\n\nYears later the poor hermit visited each guest he had rescued. Calling outside their woodland homes, grateful Snake uncovered a buried pot of shining gold, loyal Rat showed a hidden chest of silver coins, and affectionate Parrot offered his entire flock to harvest fragrant rice for his protector. Lastly, walking humbly into the capital when Prince Wicked rode out crowned upon his white elephant, the hermit merely smiled—until the newly crowned king spotted his rescuer and, ashamed of his own past terror, ordered guards to bind, whip, and behead the quiet stranger!\n\nCalmly repeating *\"Better to save humble forest creatures than an ungrateful prince,\"* the beaten hermit moved watching townsfolk to learn the truth—who drove out their cruel ruler and placed the compassionate hermit upon the throne, where Snake, Rat, and Parrot remained his lifelong treasured guests.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. XIX, Prince Wicked and the Grateful Animals (Saccankira-Jataka, No. 73)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-beauty-and-brownie",
+    "title": "Beauty and Brownie",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "As golden grain ripened across valley farms below the great forest, an aging stag leader warned his twin sons—thoughtful Beauty and carefree Brownie—that hungry deer wandering toward lush fields every harvest fell into hidden farmer snares. Dividing their great forest clan cleanly into two bands, he bade both sons guide their herds up toward quiet high mountain pastures until crops were harvested—leaving one crystal rule: *\"Travel only by silent night, and steer well clear of settled villages!\"*\n\nTaking the warning to heart, gentle Beauty moved slowly beneath stars, skirted quiet thickets far from noisy farm dogs and crossroads, rested hidden by day, and brought every single fawn and doe safely to high mountain grass—and weeks later led the entire unharmed herd cheerfully home once reaping ended.\n\nHotheaded young Brownie, by contrast, scoffed quietly at dark night travel and marched boldly every bright morning past noisy village wells, singing hedges, and open market lanes so his band might admire green meadows along the road. One by one lurking hunters spotted the bright procession by daylight until careless arrows claimed almost the entire herd—returning at harvest's end with scarcely a handful limping behind him. Quiet vigilance, sighed his grieving father, spares lives that boastful impatience throws away.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "More Jataka Tales: Retold by Ellen C. Babbitt",
+      "authorOrCompiler": "Ellen C. Babbitt (1870–1950), retold from Pali Jataka translations edited by E. B. Cowell",
+      "translator": "Retold faithfully by Ellen C. Babbitt from the Cambridge Jataka editions",
+      "publication": "New York: The Century Co., 1922",
+      "library": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7518",
+      "storyRef": "Ch. XX, Beauty and Brownie (Lakkhana-Jataka, No. 11)",
+      "copyright": "Public Domain (US & India; Ellen C. Babbitt d. Feb 23, 1950, life + 60 expired; PG #7518)",
+      "attributionNote": "Condensed from Ellen C. Babbitt's More Jataka Tales (1922), PG #7518."
+    }
+  },
+  {
+    "id": "jataka-dead-mouse-to-fortune",
+    "title": "Treasurer Little and the Dead Mouse",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Walking along a dusty Benares street toward the royal palace, wise Treasurer Little spotted a dead mouse on the cobblestones, checked the bright morning stars with a keen eye, and remarked aloud: \"Any alert youth with steady wits could build a thriving trade and support a family starting solely from that dead mouse!\"\n\nOverhearing those playful words, a clever penniless young man immediately picked up the mouse, sold it down the lane to a tavern-keeper for his hungry cat, and earned one copper farthing. Buying sweet dark molasses and carrying a jar of clear well water outside town gates toward dusk, he ladled cool sips warmly to thirsty forest flower-gatherers—who each handed him bright fresh blossoms in glad gratitude.\n\nNext rainy gale snapping branches across the royal garden, the alert youth offered to clear tangled limbs free if he might keep the wood; rallying laughing playground boys with crumbs of molasses, he stacked dry timber at the gate just in time to sell fuel to the king's passing potter. Later offering cool water to five hundred busy grass-mowers on a quiet understanding, he pooled five hundred fresh bundles of sweet hay the morning a horse caravan rode into town—and with modest profit hired a smart carriage down to harbour to secure a cargo ship on credit and sell shares honestly to waiting merchants! Counting two hundred thousand gleaming pieces by season's end, wise Treasurer Little wedded his joyful daughter to the resourceful youth who wasted no small chance.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "The Jataka, or Stories of the Buddha's Former Births, Vol. I (ed. E. B. Cowell)",
+      "authorOrCompiler": "Pali Jataka Commentary (Jatakatthavannana)",
+      "translator": "Robert Chalmers (1858–1938)",
+      "publication": "Cambridge: Cambridge University Press, 1895",
+      "library": "Internet Archive & Smithsonian Digital Library",
+      "url": "https://archive.org/details/jatakaorstorieso01cowe",
+      "storyRef": "Cullaka-Setthi-Jataka (No. 4), Vol. I",
+      "copyright": "Public Domain (US, India & worldwide; translator Robert Chalmers d. 1938; editor E. B. Cowell d. 1903)",
+      "attributionNote": "Condensed from Robert Chalmers's 1895 translation of Cowell's The Jataka, Vol. I."
+    }
+  },
+  {
+    "id": "jataka-makhadeva-grey-hair",
+    "title": "King Makhadeva's First Grey Hair",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Through long, just decades of peace in ancient Mithila, upright King Makhadeva lived cheerfully among sunlit halls, loyal friends, and serene prosperity—until one ordinary morning while his royal barber trimmed his thick dark locks, the servant paused, lifted a tiny pair of golden tongs, and carefully held out one single gleaming silver hair.\n\nGazing quietly at that slender white thread resting in his royal palm, Makhadeva felt time turn suddenly crystal clear, as if gentle messengers of passing years had stepped quietly into his throne room. Smiling calmly without sorrow or fear, he rewarded his faithful barber instantly with the revenue of an entire flourishing village!\n\nCalling his eldest son and assembled ministers into the hall that very afternoon, the monarch spoke clearly without melodrama: \"Look closely upon this single white messenger resting on my hair! My long harvest of human pleasures has ripened full and sweet; now belongs to calm reflection before winter snows arrive. Take the crown cleanly today with gentle rule—while I step peacefully into quiet mango groves to walk the unhurried hermit path.\" Unfettered by clutching crowns too late, Makhadeva proved real kingship knows when to step down with grace.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "The Jataka, or Stories of the Buddha's Former Births, Vol. I (ed. E. B. Cowell)",
+      "authorOrCompiler": "Pali Jataka Commentary (Jatakatthavannana)",
+      "translator": "Robert Chalmers (1858–1938)",
+      "publication": "Cambridge: Cambridge University Press, 1895",
+      "library": "Internet Archive & Smithsonian Digital Library",
+      "url": "https://archive.org/details/jatakaorstorieso01cowe",
+      "storyRef": "Makhadeva-Jataka (No. 9), Vol. I",
+      "copyright": "Public Domain (US, India & worldwide; translator Robert Chalmers d. 1938; editor E. B. Cowell d. 1903)",
+      "attributionNote": "Condensed from Robert Chalmers's 1895 translation of Cowell's The Jataka, Vol. I."
+    }
+  },
+  {
+    "id": "jataka-drinking-through-hollow-canes",
+    "title": "Drinking Water Through Hollow Canes",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Exploring unfamiliar valleys deep in the Himalayas during fierce summer drought, an immense troop of eighty thousand parched monkeys reached a tempting crystal forest lake—only for their alert leader to halt every single follower back from the muddy shore with one sharp warning cry!\n\nScanning wet silt carefully around the shimmering rim, the monkey chief spotted something chilling: countless small claw-prints and deer-hooves led cleanly *down* into the water, yet not a single footprint led safely *back out* onto grass! From sparkling blue depths suddenly surged a fearsome water-ogre laughing coldly: \"Clever eyes! Whoever dips one paw inside my lake belongs to my kettle—though die of thirst along the shore if you dare!\"\n\n\"We shall drink deeply of your clear water without wetting a single toe!\" called back the calm leader. Selecting tall bamboo canes sprouting along the bank, the wise monkey breathed an earnest wish of clear truth until every knot inside the reeds opened cleanly end-to-end like spotless green pipes.\n\nSeating his huge thirsty band calmly in circles well above the muddy edge, the leader lowered one hollow cane cleanly into cool lake water while every follower beside him followed suit—sipping sweet refreshment side-by-side without giving the baffled ogre a single step upon his shore. Careful observation before leaping, taught the troop safely homeward, turns deadly traps into harmless waterholes.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "The Jataka, or Stories of the Buddha's Former Births, Vol. I (ed. E. B. Cowell)",
+      "authorOrCompiler": "Pali Jataka Commentary (Jatakatthavannana)",
+      "translator": "Robert Chalmers (1858–1938)",
+      "publication": "Cambridge: Cambridge University Press, 1895",
+      "library": "Internet Archive & Smithsonian Digital Library",
+      "url": "https://archive.org/details/jatakaorstorieso01cowe",
+      "storyRef": "Nalapana-Jataka (No. 20), Vol. I",
+      "copyright": "Public Domain (US, India & worldwide; translator Robert Chalmers d. 1938; editor E. B. Cowell d. 1903)",
+      "attributionNote": "Condensed from Robert Chalmers's 1895 translation of Cowell's The Jataka, Vol. I."
+    }
+  },
+  {
+    "id": "jataka-peacock-dances-away-bride",
+    "title": "The Peacock Who Danced Away His Bride",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "In an ancient age when birds chose King Golden Mallard as their graceful ruler, the king's lovely daughter reached marriageable age and asked one gentle privilege: let her choose her own lifelong companion among all feathered tribes.\n\nMarshalling hummingbirds, swans, cranes, doves, and bright mountain songbirds across a broad sunlit granite ridge of the Himalayas, King Golden Mallard stood quietly aside while his daughter walked gracefully down the rows. Pausing captivated before the peacock's shimmering neck of sapphire blue and tail like painted starlight, the princess smiled softly and laid her choice upon him: *\"Let this be my husband!\"*\n\n\"Friend peacock,\" murmured the admiring assembly warmly, \"out of all birds under heaven, the princess has chosen you!\"\n\nDrunk instantly upon sudden pride instead of silent gratitude, the foolish peacock puffed his crest high, squawked loudly, *\"Wait—you have not yet seen how splendidly I dance!\"*—and whirling blindly across the open stone plateau, spread his dazzling feathers so shamelessly that he completely forgot dignity, manners, and modesty alike before king and court! Covered in blush and shock, King Golden Mallard stood up solemnly to revoke his promise cleanly: sweet plumage and bright voice mean nothing when loud vanity strips inner respect away—giving his relieved daughter humbly to a modest young swan instead.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "The Jataka, or Stories of the Buddha's Former Births, Vol. I (ed. E. B. Cowell)",
+      "authorOrCompiler": "Pali Jataka Commentary (Jatakatthavannana)",
+      "translator": "Robert Chalmers (1858–1938)",
+      "publication": "Cambridge: Cambridge University Press, 1895",
+      "library": "Internet Archive & Smithsonian Digital Library",
+      "url": "https://archive.org/details/jatakaorstorieso01cowe",
+      "storyRef": "Nacca-Jataka (No. 32), Vol. I",
+      "copyright": "Public Domain (US, India & worldwide; translator Robert Chalmers d. 1938; editor E. B. Cowell d. 1903)",
+      "attributionNote": "Condensed from Robert Chalmers's 1895 translation of Cowell's The Jataka, Vol. I."
+    }
+  },
+  {
+    "id": "jataka-baby-quail-act-of-truth",
+    "title": "The Baby Quail's Act of Truth",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "In a sheltered dry thicket of Magadha lay a tiny newborn quail chick—not yet strong enough to spread soft down-feathers in flight, nor steady enough to walk one step out of its woven nest—when a roaring, blinding jungle wildfire swept through tall grass like crashing crimson waves.\n\nChattering wildly in panic for life, flocks of full-grown birds exploded skyward out of burning branches—and even the baby quail's frightened parents darted desperately upward into smoky air, leaving their helpless chick tucked alone inside its brittle nest of twigs.\n\nStretching its fragile little neck calmly above rising sparks, the unfledged bird saw no friend, helper, or shelter left anywhere in the blazing wood. Searching instead silently inside its pure heart, the tiny creature remembered ancient kindness and truth—how compassion harms no being anywhere—and uttered a quiet *Act of Truth* straight into crackling smoke:\n\n*\"Wings have I that fly not; feet have I that walk not; parents have I who fled in fear! O roaring Fire—by the gentle power of truth within me, turn safely back from this small nest!\"* Even as those steady words fell soft against glowing embers, the towering wall of flame stopped abruptly sixteen lengths clear of the nest and went peacefully out like a torch dipped in cool mountain river.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "The Jataka, or Stories of the Buddha's Former Births, Vol. I (ed. E. B. Cowell)",
+      "authorOrCompiler": "Pali Jataka Commentary (Jatakatthavannana)",
+      "translator": "Robert Chalmers (1858–1938)",
+      "publication": "Cambridge: Cambridge University Press, 1895",
+      "library": "Internet Archive & Smithsonian Digital Library",
+      "url": "https://archive.org/details/jatakaorstorieso01cowe",
+      "storyRef": "Vattaka-Jataka (No. 35), Vol. I",
+      "copyright": "Public Domain (US, India & worldwide; translator Robert Chalmers d. 1938; editor E. B. Cowell d. 1903)",
+      "attributionNote": "Condensed from Robert Chalmers's 1895 translation of Cowell's The Jataka, Vol. I."
+    }
+  },
+  {
+    "id": "jataka-partridge-monkey-elephant-honor-age",
+    "title": "The Partridge, the Monkey, and the Elephant",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Living cheerfully together beneath a majestic giant banyan tree along Himalayan foothills, a tiny partridge, a nimble monkey, and a massive grey elephant grew fond of one another—yet noticed something missing whenever they ate or settled down to rest. Living together as rough equals without order or courtesy, they decided warmly to discover which friend was oldest so due respect and gentle precedence might bless their shared home.\n\nSitting peacefully around the spreading roots together, the three looked upward at the towering leafy crown. \"Friend Elephant,\" began the others politely, \"how tall was this banyan when you first remember it?\" Looking thoughtfully at thick limbs overhead, the great elephant smiled: \"When I was only a little calf walking straight past here, I stepped cleanly over this banyan as a tiny shrub whose topmost leaves just tickled my belly!\"\n\nNext the monkey scratched his chin grinning: \"Why, when I was small and sat right here in the moss, I needed only stretch out my neck without lifting off the ground to nibble the very top sprout!\"\n\nLastly, tiny speckled Partridge smiled quietly up at both giant companions. \"Friends,\" chirped he softly, \"long ago I ate sweet wild banyan figs beside an ancient grove far yonder, flew here to rest, and dropped their tiny seed right into this warm earth—whence this entire towering giant sprang!\" Humbly bowing before the smallest friend's gentle seniority, huge Elephant and Monkey placed wise Partridge first in care and kindness forever.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "The Jataka, or Stories of the Buddha's Former Births, Vol. I (ed. E. B. Cowell)",
+      "authorOrCompiler": "Pali Jataka Commentary (Jatakatthavannana)",
+      "translator": "Robert Chalmers (1858–1938)",
+      "publication": "Cambridge: Cambridge University Press, 1895",
+      "library": "Internet Archive & Smithsonian Digital Library",
+      "url": "https://archive.org/details/jatakaorstorieso01cowe",
+      "storyRef": "Tittira-Jataka (No. 37), Vol. I",
+      "copyright": "Public Domain (US, India & worldwide; translator Robert Chalmers d. 1938; editor E. B. Cowell d. 1903)",
+      "attributionNote": "Condensed from Robert Chalmers's 1895 translation of Cowell's The Jataka, Vol. I."
+    }
+  },
+  {
+    "id": "jataka-pit-of-glowing-coals",
+    "title": "Stepping Over the Pit of Glowing Coals",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Open-handed across all Benares stood the young Lord High Treasurer, who kept six joyful alms-pavilions open at every city gate so no traveller or ascetic ever walked away hungry. One bright morning, just as dainty breakfast was laid out in his courtyard, a serene solitary sage (*Pacceka Buddha*) emerging quietly from seven days of still meditation approached his doorstep calmly holding an empty alms-bowl.\n\nRising eagerly to serve him first, the Treasurer sent his steward forward—only for a blast of scorching heat to hurl the terrified servant stumbling backward down the steps! Right across the narrow mansion courtyard yawned a roaring, eighty-cubit abyss brimming with white-hot glowing acacia coals, conjured suddenly out of thin air by dark Mara himself hovering smugly overhead to stop generosity in its tracks and starve the peaceful guest.\n\nAs panicked servants bolted from the fiery rim, the Treasurer stepped cleanly up to the scorching edge carrying his steaming rice-bowl himself without trembling. Looking straight upward at hovering Mara, he spoke steady and calm: *\"Let this pit burn deep as hell itself—never shall fear turn back a promised kindness!\"*\n\nPlacing one calm foot firmly forward straight above blinding flames rather than leave his guest empty-handed, the fearless giver felt cool fragrance touch his sole—as a pure white giant lotus blossomed straight up from the fiery pit to bear his steady steps safely across until the glowing bowl rested gently in the smiling hermit's hands.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "The Jataka, or Stories of the Buddha's Former Births, Vol. I (ed. E. B. Cowell)",
+      "authorOrCompiler": "Pali Jataka Commentary (Jatakatthavannana)",
+      "translator": "Robert Chalmers (1858–1938)",
+      "publication": "Cambridge: Cambridge University Press, 1895",
+      "library": "Internet Archive & Smithsonian Digital Library",
+      "url": "https://archive.org/details/jatakaorstorieso01cowe",
+      "storyRef": "Khadirangara-Jataka (No. 40), Vol. I",
+      "copyright": "Public Domain (US, India & worldwide; translator Robert Chalmers d. 1938; editor E. B. Cowell d. 1903)",
+      "attributionNote": "Condensed from Robert Chalmers's 1895 translation of Cowell's The Jataka, Vol. I."
+    }
+  },
+  {
+    "id": "jataka-gardener-and-his-blunt-spade",
+    "title": "The Gardener and His Blunt Spade",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Poor peasant gardener *Kuddala* owned precisely one modest worldly possession—a worn, blunt iron digging spade with which he coaxed pumpkins, leafy greens, and cucumbers from a small patch outside Benares to feed himself sparsely day by day.\n\nLonging sincerely for inner quiet, he carefully hid his blunt spade inside a thatch roof and walked cheerfully off to live simply as a forest hermit. Weeks later, however, sitting beneath silent leaves, fond memories of neat garden furrows crept back over his heart until attachment pulled him straight back out of solitude to dig pumpkins once more! Again he hid the tool and walked away; six separate times greed for his single battered iron spade coaxed him down from quiet freedom back into anxious labour!\n\nOn the seventh attempt, waking sharply to how foolishly one worthless scrap of iron owned his whole soul, Kuddala walked down to the deep rushing Ganges carrying his old spade in both hands. Fearing his own longing eyes might mark where it sank and dive in later to fish it out, the gardener spun round, squeezed both eyes shut tight, whirled the blunt spade three times overhead like an elephant, and hurled it cleanly out into deep current—before letting out a deafening lion's shout into blue sky: *\"I have conquered! I have conquered!\"*\n\nPassing near the riverbank atop his elephant after crushing frontier rebels, Benares's astonished monarch asked whom this ragged hermit had overcome. *\"Sire,\"* laughed peaceful Kuddala brightly, *\"a hundred thousand battlefield triumphs vanish like smoke until a person conquers small clinging inside his own chest!\"*",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "The Jataka, or Stories of the Buddha's Former Births, Vol. I (ed. E. B. Cowell)",
+      "authorOrCompiler": "Pali Jataka Commentary (Jatakatthavannana)",
+      "translator": "Robert Chalmers (1858–1938)",
+      "publication": "Cambridge: Cambridge University Press, 1895",
+      "library": "Internet Archive & Smithsonian Digital Library",
+      "url": "https://archive.org/details/jatakaorstorieso01cowe",
+      "storyRef": "Kuddala-Jataka (No. 70), Vol. I",
+      "copyright": "Public Domain (US, India & worldwide; translator Robert Chalmers d. 1938; editor E. B. Cowell d. 1903)",
+      "attributionNote": "Condensed from Robert Chalmers's 1895 translation of Cowell's The Jataka, Vol. I."
+    }
+  },
+  {
+    "id": "jataka-fish-king-prays-for-rain",
+    "title": "The Fish King's Prayer for Rain",
+    "author": "Jataka Tales",
+    "category": "mid",
+    "content": "Once a merciless scorching drought struck the whole kingdom of Kosala. Harvests shrivelled in red dust; wide lakes shrank to dry cracked pans; and a once-shaded lotus pond near Savatthi dried downward until its trapped fishes and trembling tortoises huddled helplessly beneath thin black mud—where keen-eyed crows and sharp-beaked herons swooped hourly to pluck them out and swallow them alive.\n\nBuried silently in shrinking ooze among his panicking kinsfolk, the wise King of the Fishes realized no hiding place could outlast another sunless dawn unless heaven itself opened mercy over the parched earth.\n\nStruggling bravely upward out of thick black mud, gleam-eyed like washed rubies beneath blinding noon glare, the great fish lifted his gaze peacefully toward clear empty sky and spoke aloud to Pajjunna, Lord of Rainclouds, with neither anger nor bargaining, offering solely his spotless truth: *\"Lord of the Rain! My heart breaks to watch helpless brothers torn before my eyes! Born among creatures where large routinely prey upon small, never once since birth have I eaten even a crumb of another living fish or stolen a breath of life! By the silent truth of harmlessness kept unbroken, look kindly down—thunder and pour cooling water so these helpless lives breathe freely once more!\"*\n\nBefore his gentle voice faded across dry reeds, dark cloud-banks swelled swiftly across eastern horizons—bursting into warm, steady torrents that brimmed every dry pond to its grassy brim and scattered predatory crows across clean rain-washed sky.",
+    "source": {
+      "tradition": "Buddhist Jataka Tradition (Pali Canon, Khuddaka Nikaya)",
+      "book": "The Jataka, or Stories of the Buddha's Former Births, Vol. I (ed. E. B. Cowell)",
+      "authorOrCompiler": "Pali Jataka Commentary (Jatakatthavannana)",
+      "translator": "Robert Chalmers (1858–1938)",
+      "publication": "Cambridge: Cambridge University Press, 1895",
+      "library": "Internet Archive & Smithsonian Digital Library",
+      "url": "https://archive.org/details/jatakaorstorieso01cowe",
+      "storyRef": "Maccha-Jataka (No. 75), Vol. I",
+      "copyright": "Public Domain (US, India & worldwide; translator Robert Chalmers d. 1938; editor E. B. Cowell d. 1903)",
+      "attributionNote": "Condensed from Robert Chalmers's 1895 translation of Cowell's The Jataka, Vol. I."
+    }
   }
 ];
