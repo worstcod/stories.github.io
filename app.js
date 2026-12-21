@@ -62,7 +62,7 @@ let state = {
   activeThemes: [],
   activeMoods: [],
   activeAuthorTypes: [],
-  activeViews: [], // "featured", "recent", "picks", "read-history"
+  activeViews: [], // "recent", "read-history"
   unreadOnly: false,
   balancedRandom: true,
   fullscreen: false,
@@ -70,7 +70,7 @@ let state = {
   readingHistory: {}, // { [storyId]: { readAt, method } }
   readStories: [],    // Synchronized array of read IDs
   recentStoryIds: [], // Last 5 displayed random/discovery IDs
-  theme: "light", // "light", "inverted"
+  theme: "light",     // "light", "ambient", "inverted"
   fontStyle: "serif", // "serif", "sans", "mono"
   expandedAuthors: {} // Tracks which accordions are open
 };
@@ -142,7 +142,7 @@ function syncReadStoriesArray() {
 
 function loadStateFromLocalStorage() {
   const savedTheme = safeStorageGet(STORAGE_KEYS.THEME);
-  if (savedTheme === "light" || savedTheme === "inverted") {
+  if (savedTheme === "light" || savedTheme === "ambient" || savedTheme === "inverted") {
     state.theme = savedTheme;
   }
   const savedFont = safeStorageGet(STORAGE_KEYS.FONT);
@@ -206,76 +206,97 @@ function loadStateFromLocalStorage() {
   }
 }
 
-function updateThemeColorMeta(isInverted) {
+function applyThemeMode(themeMode) {
+  const root = document.documentElement;
+  const body = document.body;
+  const themeToggle = document.getElementById("theme-toggle");
+  const mode = (themeMode === "ambient" || themeMode === "inverted") ? themeMode : "light";
+  state.theme = mode;
+
+  root.classList.remove("ambient-mode", "inverted-mode");
+  body.classList.remove("ambient-mode", "inverted-mode");
+  if (mode === "ambient") {
+    root.classList.add("ambient-mode");
+    body.classList.add("ambient-mode");
+  } else if (mode === "inverted") {
+    root.classList.add("inverted-mode");
+    body.classList.add("inverted-mode");
+  }
+
+  if (root.style) {
+    root.style.colorScheme = mode === "inverted" ? "dark" : "light";
+  }
+
   const metaThemeColor = document.querySelector('meta[name="theme-color"]');
   if (metaThemeColor) {
-    metaThemeColor.setAttribute("content", isInverted ? "#1a1a1a" : "#faf8f5");
+    const colorMap = { light: "#faf8f5", ambient: "#f5ebd0", inverted: "#1a1a1a" };
+    metaThemeColor.setAttribute("content", colorMap[mode]);
+  }
+
+  if (themeToggle) {
+    const labels = {
+      light: "[ THEME: LIGHT ]",
+      ambient: "[ THEME: AMBIENT ]",
+      inverted: "[ THEME: DARK ]"
+    };
+    themeToggle.textContent = labels[mode];
   }
 }
 
 function initThemeAndFont() {
-  const body = document.body;
   const themeToggle = document.getElementById("theme-toggle");
-  
-  // Apply initial theme
-  if (state.theme === "inverted") {
-    body.classList.add("inverted-mode");
-    themeToggle.textContent = "[ LIGHT MODE ]";
-    updateThemeColorMeta(true);
-  } else {
-    body.classList.remove("inverted-mode");
-    themeToggle.textContent = "[ DARK MODE ]";
-    updateThemeColorMeta(false);
-  }
-  
-  // Apply initial font
+  const themeOrder = ["light", "ambient", "inverted"];
+
+  applyThemeMode(state.theme);
   updateActiveFont();
 
-  // Listeners
-  themeToggle.addEventListener("click", () => {
-    if (state.theme === "light") {
-      state.theme = "inverted";
-      body.classList.add("inverted-mode");
-      themeToggle.textContent = "[ LIGHT MODE ]";
-      updateThemeColorMeta(true);
-    } else {
-      state.theme = "light";
-      body.classList.remove("inverted-mode");
-      themeToggle.textContent = "[ DARK MODE ]";
-      updateThemeColorMeta(false);
-    }
-    safeStorageSet(STORAGE_KEYS.THEME, state.theme);
-    showToast(`Theme set to ${state.theme} contrast`);
-  });
+  if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+      const nextTheme = themeOrder[(themeOrder.indexOf(state.theme) + 1) % themeOrder.length];
+      applyThemeMode(nextTheme);
+      safeStorageSet(STORAGE_KEYS.THEME, state.theme);
+      const names = { light: "Light paper", ambient: "Yellow ambient", inverted: "Dark contrast" };
+      showToast(`Theme: ${names[state.theme]}`);
+    });
+  }
 }
 
 function initFontCycle() {
   const cycleBtn = document.getElementById("font-cycle-btn");
   if (!cycleBtn) return;
-  
-  // Initialize button text
-  cycleBtn.textContent = `[ ${state.fontStyle.toUpperCase()} ]`;
-  
+
+  cycleBtn.textContent = `[ FONT: ${state.fontStyle.toUpperCase()} ]`;
+
   const fonts = ["serif", "sans", "mono"];
   cycleBtn.addEventListener("click", () => {
     const currentIdx = fonts.indexOf(state.fontStyle);
     const nextIdx = (currentIdx + 1) % fonts.length;
     state.fontStyle = fonts[nextIdx];
-    cycleBtn.textContent = `[ ${state.fontStyle.toUpperCase()} ]`;
+    cycleBtn.textContent = `[ FONT: ${state.fontStyle.toUpperCase()} ]`;
     updateActiveFont();
     safeStorageSet(STORAGE_KEYS.FONT, state.fontStyle);
-    showToast(`Font switched to ${state.fontStyle}`);
+    showToast(`Font: ${state.fontStyle.toUpperCase()}`);
   });
 }
 
 function updateActiveFont() {
   const root = document.documentElement;
+  const body = document.body;
+  root.classList.remove("font-mode-serif", "font-mode-sans", "font-mode-mono");
+  body.classList.remove("font-mode-serif", "font-mode-sans", "font-mode-mono");
+
   if (state.fontStyle === "serif") {
     root.style.setProperty("--font-active-reading", "var(--font-reading-serif)");
+    root.classList.add("font-mode-serif");
+    body.classList.add("font-mode-serif");
   } else if (state.fontStyle === "sans") {
     root.style.setProperty("--font-active-reading", "var(--font-reading-sans)");
+    root.classList.add("font-mode-sans");
+    body.classList.add("font-mode-sans");
   } else {
     root.style.setProperty("--font-active-reading", "var(--font-reading-mono)");
+    root.classList.add("font-mode-mono");
+    body.classList.add("font-mode-mono");
   }
 }
 
@@ -741,9 +762,7 @@ function getFilteredStories() {
       }
       if (state.activeViews.length > 0) {
         const matchesView =
-          (state.activeViews.includes("featured") && meta.isFeatured) ||
           (state.activeViews.includes("recent") && Boolean(meta.addedDate)) ||
-          (state.activeViews.includes("picks") && meta.isEditorsPick) ||
           (state.activeViews.includes("read-history") && isStoryRead(story.id));
         if (!matchesView) return false;
       }
@@ -1006,8 +1025,6 @@ function loadStory(storyId, options = {}) {
   const tagsList = [];
   if (isDailyStory) tagsList.push(`WISDOM OF THE DAY · ${getLocalDateKey()}`);
   if (meta) {
-    if (meta.isEditorsPick) tagsList.push("EDITOR'S PICK");
-    else if (meta.isFeatured) tagsList.push("FEATURED");
     tagsList.push(meta.region);
     tagsList.push(meta.authorType);
     if (meta.moods.length > 0) tagsList.push(meta.moods[0]);
@@ -1279,8 +1296,6 @@ function selectRandomEligibleStory(eligiblePool, options = {}) {
       const m = STORY_META[s.id];
       if (!m) return true;
       return (
-        m.isEditorsPick ||
-        m.isFeatured ||
         m.moods.includes("Thought-provoking") ||
         m.moods.includes("Inspiring") ||
         m.themes.includes("Wisdom") ||

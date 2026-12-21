@@ -1,6 +1,15 @@
 // RetroStories Service Worker — Offline-First E-Ink Archive
 
-const CACHE_NAME = "retrostories-pwa-v3";
+const CACHE_NAME = "retrostories-pwa-v4";
+
+const NETWORK_FIRST_PATHS = new Set([
+  "/",
+  "/index.html",
+  "/style.css",
+  "/app.js",
+  "/story-meta.js",
+  "/manifest.webmanifest"
+]);
 
 const CORE_ASSETS = [
   "./",
@@ -54,6 +63,19 @@ self.addEventListener("activate", (event) => {
   );
 });
 
+function networkFirst(event, cacheKeyRequest) {
+  const key = cacheKeyRequest || event.request;
+  return fetch(event.request)
+    .then((networkRes) => {
+      if (networkRes && networkRes.ok) {
+        const clone = networkRes.clone();
+        caches.open(CACHE_NAME).then((cache) => cache.put(key, clone));
+      }
+      return networkRes;
+    })
+    .catch(() => caches.match(key, { ignoreSearch: true }).then((cached) => cached || Response.error()));
+}
+
 function staleWhileRevalidate(event, cacheKeyRequest) {
   const key = cacheKeyRequest || event.request;
   const networkUpdate = fetch(event.request)
@@ -86,11 +108,13 @@ self.addEventListener("fetch", (event) => {
   if (!isSameOrigin && !isGoogleFonts) return;
 
   if (event.request.mode === "navigate") {
-    event.respondWith(
-      staleWhileRevalidate(event, "./index.html").then((res) => {
-        return res || caches.match("./index.html");
-      })
-    );
+    event.respondWith(networkFirst(event, "./index.html"));
+    return;
+  }
+
+  const normalizedPath = url.pathname.replace(/^\/stories\.github\.io/, "");
+  if (isSameOrigin && NETWORK_FIRST_PATHS.has(normalizedPath)) {
+    event.respondWith(networkFirst(event));
     return;
   }
 

@@ -81,112 +81,6 @@ const FACET_OPTIONS = {
   authorTypes: ["Traditional", "Named author"]
 };
 
-// Manually curated timeless classics across all 18 collections (Featured Stories — no fabricated analytics)
-const FEATURED_STORY_IDS = new Set([
-  "osho-empty-boat",
-  "osho-this-too-shall-pass",
-  "osho-lost-key",
-  "zen-ashida-a-cup-of-tea",
-  "zen-muddy-road",
-  "zen-is-that-so",
-  "zen-ashida-the-moon-cannot-be-stolen",
-  "jk-the-cage",
-  "sadhguru-bull-and-pheasant",
-  "sadhguru-scraped-buddha-10",
-  "aesop-wind-and-sun",
-  "aesop-crow-pitcher",
-  "aesop-scraped-the-hare-and-the-tortoise",
-  "nasruddin-tale-1",
-  "nasruddin-tale-4",
-  "nasruddin-tale-5",
-  "jataka-the-hare-that-was-not-afraid-to-die",
-  "jataka-the-banyan-deer",
-  "jataka-the-parrot-that-fed-his-parents",
-  "panchatantra-the-monkey-and-the-crocodile",
-  "panchatantra-the-blue-jackal",
-  "panchatantra-right-mind-and-wrong-mind",
-  "vikram-king-vikrama-and-the-betal",
-  "vikram-king-rupsen-and-virvar",
-  "sufi-moses-and-shepherd",
-  "sufi-chinese-and-greek-artists",
-  "sufi-merchant-and-parrot",
-  "taoist-butterfly-dream",
-  "taoist-cook-ting",
-  "taoist-hui-tzu-great-tree",
-  "taoist-three-in-the-morning",
-  "hasidic-if-not-higher",
-  "hasidic-bontzye-shweig",
-  "african-anansi-pot-wisdom",
-  "african-efik-sun-moon-sky",
-  "african-efik-tortoise-elephant-hippo",
-  "japanese-urashima-taro",
-  "japanese-tongue-cut-sparrow",
-  "japanese-withered-trees-blossom",
-  "japanese-mirror-matsuyama",
-  "bible-torah-good-samaritan",
-  "bible-torah-prodigal-son",
-  "bible-torah-david-and-goliath",
-  "bible-torah-joseph-forgives-brothers",
-  "bible-torah-solomons-judgment",
-  "mahabharata-ekalavya",
-  "mahabharata-savitri-and-satyavan",
-  "mahabharata-yaksha-questions",
-  "mahabharata-king-shibi-and-dove",
-  "ramayana-rama-accepts-exile",
-  "ramayana-shabari-devotion",
-  "ramayana-jatayus-sacrifice",
-  "ramayana-bharata-ramas-sandals",
-  "upanishad-nachiketa-door-of-death",
-  "upanishad-two-birds-same-tree",
-  "upanishad-satyakama-truth"
-]);
-
-// Curated editorial highlights emphasizing literary craft & philosophical depth
-const EDITORS_PICK_IDS = new Set([
-  "osho-empty-boat",
-  "zen-ashida-the-moon-cannot-be-stolen",
-  "zen-ashida-no-water-no-moon",
-  "zen-ashida-the-last-poem-of-hoshin",
-  "jk-devil-and-friend",
-  "sadhguru-the-fruit-of-silence",
-  "aesop-wind-and-sun",
-  "nasruddin-tale-61",
-  "jataka-the-banyan-deer",
-  "jataka-the-king-who-saw-the-truth",
-  "jataka-fish-king-prays-for-rain",
-  "panchatantra-shell-neck-slim-and-grim",
-  "panchatantra-right-mind-and-wrong-mind",
-  "panchatantra-slow-the-weaver",
-  "vikram-madhumaloti-and-her-suitors",
-  "vikram-suravarman-conquered-wrath",
-  "sufi-chinese-and-greek-artists",
-  "sufi-moses-and-shepherd",
-  "sufi-luqman-and-master",
-  "taoist-cook-ting",
-  "taoist-carpenter-shih-oak",
-  "taoist-hun-tun-chaos",
-  "taoist-swimmer-luliang",
-  "hasidic-if-not-higher",
-  "hasidic-bontzye-shweig",
-  "hasidic-seventh-candle",
-  "african-anansi-pot-wisdom",
-  "african-sa-lion-wiser-mother",
-  "japanese-priest-halfway-iwashimizu",
-  "japanese-master-tree-climber",
-  "japanese-mirror-matsuyama",
-  "bible-torah-ruth-and-naomi",
-  "bible-torah-david-spares-saul",
-  "bible-torah-persistent-widow",
-  "mahabharata-mudgala-refuses-heaven",
-  "mahabharata-ashtavakra-janaka",
-  "mahabharata-yaksha-questions",
-  "ramayana-hatred-ends-with-death",
-  "ramayana-guha-ferryman-king",
-  "upanishad-yajnavalkya-and-maitreyi",
-  "upanishad-janashruti-and-raikva",
-  "upanishad-aruni-yajnavalkya-inner-controller"
-]);
-
 // Git-verified commit timestamps for imported stories; older legacy stories retain addedDate: null
 const STORY_BATCH_1_DATE = "2026-12-21T02:29:12+05:30";
 const STORY_BATCH_2_DATE = "2026-12-21T09:38:51+05:30";
@@ -931,12 +825,7 @@ function buildStoryMetadataIndex(stories) {
     const wordCount = (st.content || "").trim().split(/\s+/).filter(Boolean).length;
     const lengthCategory = st.category || (wordCount < 150 ? "flash" : wordCount <= 500 ? "mid" : "deep");
     const addedDate = resolveAddedDate(st);
-    const isFeatured = Boolean(st.isFeatured || FEATURED_STORY_IDS.has(st.id));
-    const isEditorsPick = Boolean(st.isEditorsPick || EDITORS_PICK_IDS.has(st.id));
 
-    // Expose explicit discovery flags safely without inventing missing source/date fields
-    st.isEditorsPick = isEditorsPick;
-    st.isFeatured = isFeatured;
     if (addedDate) st.addedDate = addedDate;
 
     map[st.id] = {
@@ -947,9 +836,7 @@ function buildStoryMetadataIndex(stories) {
       themes: Array.isArray(st.themes) && st.themes.length ? st.themes : inferThemes(st),
       moods: Array.isArray(st.moods) && st.moods.length ? st.moods : inferMoods(st),
       authorType: st.authorType || inferAuthorType(st),
-      addedDate,
-      isFeatured,
-      isEditorsPick
+      addedDate
     };
   });
 

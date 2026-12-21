@@ -1,26 +1,38 @@
-@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=VT323&family=Inter:wght@400;500;600;700&display=swap');
-
 :root {
-  /* Elegant Minimalist E-Ink Color Palette */
-  --bg-color: #faf8f5;         /* Soft paper background */
-  --text-color: #1a1a1a;       /* Charcoal black */
+  color-scheme: light;
+  /* Minimalist E-Ink Color Palette */
+  --bg-color: #faf8f5;         /* Crisp paper background */
+  --text-color: #1a1a1a;       /* Charcoal black ink */
   --border-color: #1a1a1a;     /* Solid line border */
-  --active-bg: #eceae3;        /* Hover and active states */
+  --active-bg: #eceae3;        /* Active / subtle surface */
   --card-bg: #ffffff;          /* Modals and sidebar headers */
   
-  /* Typography Variables */
-  --font-pixel: 'VT323', monospace;
-  --font-ui: 'Courier Prime', monospace;
-  --font-reading-serif: 'EB Garamond', serif;
-  --font-reading-mono: 'Courier Prime', monospace;
-  --font-reading-sans: 'Inter', sans-serif;
+  /* Cross-Platform Typography Stacks */
+  --font-pixel: 'VT323', 'Courier New', monospace;
+  --font-ui: 'Courier Prime', 'Roboto Mono', 'Courier New', monospace;
+  --font-reading-serif: 'EB Garamond', 'Noto Serif', Georgia, 'Times New Roman', Times, serif;
+  --font-reading-mono: 'Courier Prime', 'Roboto Mono', 'SFMono-Regular', 'Courier New', Courier, monospace;
+  --font-reading-sans: 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
   --font-active-reading: var(--font-reading-serif);
 
   --border-width: 1px;
 }
 
+/* Warm Yellow Ambient Reading Mode (Soft Warm Parchment) */
+:root.ambient-mode,
+body.ambient-mode {
+  color-scheme: light;
+  --bg-color: #f5ebd0;
+  --text-color: #241d12;
+  --border-color: #2b2216;
+  --active-bg: #e9d9b0;
+  --card-bg: #fbf3dc;
+}
+
 /* Inverted / Dark Contrast Mode */
-.inverted-mode {
+:root.inverted-mode,
+body.inverted-mode {
+  color-scheme: dark;
   --bg-color: #1a1a1a;
   --text-color: #f5f3f0;
   --border-color: #f5f3f0;
@@ -38,9 +50,12 @@
   display: none !important;
 }
 
-body {
+html, body {
   background-color: var(--bg-color);
   color: var(--text-color);
+}
+
+body {
   font-family: var(--font-ui);
   line-height: 1.6;
   min-height: 100vh;
@@ -49,6 +64,21 @@ body {
   flex-direction: column;
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
   overflow-x: hidden;
+}
+
+.font-mode-serif .story-body,
+.font-mode-serif .story-body p {
+  font-family: var(--font-reading-serif);
+}
+
+.font-mode-sans .story-body,
+.font-mode-sans .story-body p {
+  font-family: var(--font-reading-sans);
+}
+
+.font-mode-mono .story-body,
+.font-mode-mono .story-body p {
+  font-family: var(--font-reading-mono);
 }
 
 :focus-visible {
@@ -102,11 +132,19 @@ header.app-header {
   align-items: center;
   transition: background-color 0.15s, color 0.15s;
   user-select: none;
+  touch-action: manipulation;
   text-decoration: none;
   white-space: nowrap;
 }
 
-.pixel-btn:hover {
+@media (hover: hover) {
+  .pixel-btn:hover {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+  }
+}
+
+.pixel-btn:active {
   background-color: var(--text-color);
   color: var(--bg-color);
 }
@@ -203,12 +241,20 @@ header.app-header {
   font-size: 1.05rem;
   padding: 0.22rem 0.65rem;
   cursor: pointer;
+  touch-action: manipulation;
   transition: background-color 0.15s, color 0.15s;
 }
 
-.cat-tab:hover, .cat-tab.active {
+.cat-tab.active {
   background-color: var(--text-color);
   color: var(--bg-color);
+}
+
+@media (hover: hover) {
+  .cat-tab:hover {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+  }
 }
 
 /* Collapsible Faceted Multi-Filter Drawer */
@@ -259,12 +305,20 @@ header.app-header {
   font-size: 0.76rem;
   padding: 0.18rem 0.5rem;
   cursor: pointer;
+  touch-action: manipulation;
   transition: background-color 0.12s, color 0.12s;
 }
 
-.filter-chip:hover, .filter-chip.active {
+.filter-chip.active {
   background-color: var(--text-color);
   color: var(--bg-color);
+}
+
+@media (hover: hover) {
+  .filter-chip:hover {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+  }
 }
 
 /* Discovery & Random Action Bar */
@@ -842,11 +896,16 @@ footer.app-footer {
   .mobile-sidebar-toggle {
     display: block;
     position: fixed;
-    top: 15px;
-    right: 15px;
-    bottom: auto;
+    bottom: 16px;
+    right: 16px;
+    top: auto;
     left: auto;
     z-index: 1000;
+    box-shadow: 2px 2px 0 var(--border-color);
+  }
+
+  .toast-msg.show {
+    bottom: 68px;
   }
 }
 

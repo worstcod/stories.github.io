@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#faf8f5">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -17,6 +18,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Crect x='5' y='6' width='22' height='20' fill='%23faf8f5'/%3E%3Cline x1='16' y1='6' x2='16' y2='26' stroke='%231a1a1a' stroke-width='2'/%3E%3Cline x1='8' y1='11' x2='14' y2='11' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Cline x1='8' y1='15' x2='14' y2='15' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Cline x1='18' y1='11' x2='24' y2='11' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Cline x1='18' y1='15' x2='24' y2='15' stroke='%231a1a1a' stroke-width='1.5'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=VT323&family=Inter:wght@400;500;600;700&display=swap">
   <title>RetroStories | An E-Ink Story Archive</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -29,9 +31,9 @@
       <p>ELDER WISDOM ARCHIVE // B&amp;W EDITION</p>
     </div>
     <div class="header-controls">
-      <button class="pixel-btn small" id="theme-toggle" title="Toggle dark e-ink mode">[ DARK MODE ]</button>
+      <button class="pixel-btn small" id="theme-toggle" title="Cycle reading mode: Light, Yellow Ambient, Dark">[ THEME: LIGHT ]</button>
       <button class="pixel-btn small" id="open-sources-btn" title="View story sources">[ SOURCES ]</button>
-      <button class="pixel-btn small" id="font-cycle-btn" title="Cycle font style">[ FONT ]</button>
+      <button class="pixel-btn small" id="font-cycle-btn" title="Cycle font style: Serif, Sans, Mono">[ FONT: SERIF ]</button>
       <button class="pixel-btn small" id="fullscreen-toggle-btn" title="Toggle full-screen reading mode (F)" aria-pressed="false">[ FULL SCREEN ]</button>
       <button class="pixel-btn small" id="open-submit-btn" title="Submit a new story">[ ADD STORY ]</button>
       <button class="pixel-btn small" id="subscribe-notify-btn" title="Subscribe to daily stories">[ DAILY STORY ]</button>
@@ -88,9 +90,7 @@
     </div>
     <div class="discovery-pills" id="discovery-pills" aria-label="Discovery views">
       <button class="cat-tab active" type="button" data-view="all" aria-pressed="true">ALL STORIES</button>
-      <button class="cat-tab" type="button" data-view="featured" aria-pressed="false">FEATURED STORIES</button>
       <button class="cat-tab" type="button" data-view="recent" aria-pressed="false">RECENTLY ADDED</button>
-      <button class="cat-tab" type="button" data-view="picks" aria-pressed="false">EDITOR'S PICKS</button>
       <button class="cat-tab" type="button" data-view="unread" aria-pressed="false">UNREAD</button>
       <button class="cat-tab" type="button" data-view="read-history" aria-pressed="false">RECENTLY READ</button>
     </div>
